@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "public": ".pt-preview-public",
+    "ignore": [
+      "firebase.json",
+      ".*",
+      "**/node_modules/**"
+    ],
+    "cleanUrls": false
+  }
+}

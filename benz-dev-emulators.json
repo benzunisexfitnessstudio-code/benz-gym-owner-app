@@ -1,0 +1,28 @@
+{
+  "firestore": {
+    "rules": "member-history-development/firestore.rules.transaction-draft"
+  },
+  "emulators": {
+    "auth": {
+      "host": "127.0.0.1",
+      "port": 9299
+    },
+    "firestore": {
+      "host": "127.0.0.1",
+      "port": 8280,
+      "websocketPort": 9250
+    },
+    "hub": {
+      "host": "127.0.0.1",
+      "port": 4480
+    },
+    "logging": {
+      "host": "127.0.0.1",
+      "port": 4580
+    },
+    "ui": {
+      "enabled": false
+    },
+    "singleProjectMode": true
+  }
+}

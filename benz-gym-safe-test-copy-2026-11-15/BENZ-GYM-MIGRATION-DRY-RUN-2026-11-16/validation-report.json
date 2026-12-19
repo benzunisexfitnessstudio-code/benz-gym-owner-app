@@ -1,0 +1,39 @@
+{
+  "status": "DRY_RUN_VALIDATION_PASSED",
+  "sourceSnapshotSHA256": "af5acbac9e3c0a89d6f63073d2ca8e35e93473a97409531ea9968d681540a096",
+  "originalFirestoreDocuments": 416,
+  "finalPermanentProfiles": 129,
+  "membershipMappings": 164,
+  "membershipDocuments": 164,
+  "paymentDocumentsPreserved": 178,
+  "expenseDocumentsPreserved": 25,
+  "duesClosureDocumentsPreserved": 14,
+  "plansPreserved": 16,
+  "attendanceDocumentsPreserved": 14,
+  "attendanceStateDocumentsPreserved": 2,
+  "staffAccessDocumentsPreserved": 3,
+  "BENZ470Memberships": 2,
+  "BENZ556Memberships": 2,
+  "BENZ523ProfileExcluded": true,
+  "BENZ575ProfileExcluded": true,
+  "BENZ567ProfileExcluded": true,
+  "SrihariMembershipsMappedToBENZ470": [
+    "5d4a747e-1025-48c5-b28b-96065d544dfa",
+    "73b0eb1f-7957-473b-8522-17bc66153d16"
+  ],
+  "SrihariPaymentReferences": [
+    "07618957-b59f-4560-8253-8e3a8e5720e2",
+    "30031d61-916c-4236-b1e0-0fab7553a886"
+  ],
+  "phoneIndexCandidates": 114,
+  "phoneCollisionsNotIndexed": {},
+  "counterLastNumber": 581,
+  "nextExpectedPermanentMemberId": "BENZ582",
+  "originalFinancialCollectionsUnchanged": true,
+  "originalMembershipFieldsPreserved": true,
+  "embeddedProfileHistoryMatchesOriginalMemberships": true,
+  "sourceFilesModified": false,
+  "firestoreWritesPerformed": false,
+  "hostingDeploymentPerformed": false,
+  "executionApproved": false
+}

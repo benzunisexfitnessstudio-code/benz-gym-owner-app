@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>BENZ GYM Emulator Connection Test</title>
+</head>
+<body style="background:#111;color:#eee;font:16px Arial;padding:25px">
+<h2>BENZ GYM — Emulator Connection Test</h2>
+<pre id="result">Connecting...</pre>
+
+<script type="module">
+import {initializeApp} from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js';
+import {getAuth,connectAuthEmulator} from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
+import {initializeFirestore,doc,getDoc} from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js';
+
+const output=document.getElementById('result');
+const log=(message)=>output.textContent+='\n'+message;
+
+try {
+  const app=initializeApp({
+    apiKey:'demo-api-key',
+    authDomain:'demo-benz-gym-test.firebaseapp.com',
+    projectId:'demo-benz-gym-test',
+    appId:'1:123456789:web:benzgymtest'
+  });
+
+  const auth=getAuth(app);
+  connectAuthEmulator(
+    auth,
+    'https://9199-cs-27773786078-default.cs-asia-southeast1-cash.cloudshell.dev',
+    {disableWarnings:true}
+  );
+  log('Authentication emulator configured.');
+
+  const db=initializeFirestore(app,{
+    host:'8180-cs-27773786078-default.cs-asia-southeast1-cash.cloudshell.dev',
+    ssl:true,
+    experimentalForceLongPolling:true
+  });
+  log('Firestore emulator configured.');
+
+  try {
+    await getDoc(doc(db,'gymData','memberIdCounter','items','main'));
+    log('Firestore request completed.');
+  } catch(error) {
+    log('Firestore response: '+error.code+' — '+error.message);
+  }
+
+  log('Project ID: '+app.options.projectId);
+  log('TEST PAGE COMPLETED');
+} catch(error) {
+  log('CONNECTION ERROR: '+error.message);
+}
+</script>
+</body>
+</html>

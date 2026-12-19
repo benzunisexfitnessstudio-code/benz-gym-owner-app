@@ -1,0 +1,497 @@
+BENZ GYM — PERMANENT MEMBER MAPPING AUDIT
+Source: 15 November 2026 backup only
+=================================================================
+Profiles: 132
+Live membership mappings: 164
+Backup member records: 164
+Backup-only memberships listed separately: 1
+Unique mapping legacy IDs: 164
+Unique backup legacy IDs: 164
+Backup IDs missing from mappings: 0
+Mapping IDs absent from backup: 0
+
+1. DUPLICATE ID CHECKS
+Duplicate Permanent IDs in profile list: 0
+Duplicate legacy IDs in mappings: 0
+Duplicate legacy IDs in backup: 0
+
+2. BACKUP-TO-MAPPING DIFFERENCES
+  None
+
+3. NAME / PHONE CONFLICTS WITHIN A PERMANENT ID
+Conflicting groups: 3
+  BENZ463 | names=['roshan', 'roshan fiyas'] | phones=['6374376210']
+    a23ec00f-fca6-48e4-be5d-f2afc2c3a71e | Roshan fiyas | 6374376210 | College - 1 Month | 2026-10-01 to 2026-11-01
+    e5bd9e23-5ece-4952-acfd-5a60b685944e | Roshan | 6374376210 | College - 1 Month | 2026-09-01 to 2026-10-01
+    1ddd62b7-13c2-4258-9b8a-da0957912ee4 | Roshan | 6374376210 | College - 1 Month | 2026-08-01 to 2026-09-01
+  BENZ488 | names=['vetri', 'vetrival', 'vetrivel'] | phones=['9524672377']
+    12606ceb-6c33-4c9a-b656-5b9fc18278b6 | Vetrival | 9524672377 | General - 1 Month | 2026-09-10 to 2026-10-10
+    bc813788-c99e-4a54-b3a9-580c86a4f32e | Vetri | 9524672377 | General - 1 Month | 2026-08-07 to 2026-09-07
+    d7abd131-4461-423b-977d-ca22c5df28aa | Vetrivel | 9524672377 | General - 1 Month | 2026-10-10 to 2026-11-10
+  BENZ492 | names=['divahair', 'divahar'] | phones=['9976139623']
+    95bd7319-10dd-4e55-b671-04bd4b87de82 | Divahair | 9976139623 | School - 1 Month | 2026-09-10 to 2026-10-10
+    2af9c218-2fa5-4c4e-b1a0-e3408480a0ba | Divahar | 9976139623 | School - 1 Month | 2026-11-10 to 2026-12-10
+
+4. PROFILE MEMBERSHIP COUNT CHECK
+Count mismatches: 1
+  BENZ567 | Sanjeev Kumar | declared=1 | profile records=1 | mappings=0
+
+5. OWNER DECISION VS CURRENT PROFILE/MAPPING STATUS
+  BENZ470 | RETAIN_CONFIRMED | profile still present=True | mapping count=1 | canonical=None
+  BENZ523 | PROFILE_DELETED_BY_OWNER | profile still present=True | mapping count=1 | canonical=None
+  BENZ492 | RETAIN_AS_SEPARATE_PERSON | profile still present=True | mapping count=2 | canonical=None
+  BENZ522 | RETAIN_AS_SEPARATE_PERSON | profile still present=True | mapping count=1 | canonical=None
+  BENZ556 | CANONICAL_ID_CONFIRMED | profile still present=True | mapping count=1 | canonical=BENZ556
+  BENZ575 | SAME_PERSON_AS_BENZ556 | profile still present=True | mapping count=1 | canonical=BENZ556
+
+Note: A decision overlay does not itself remove or consolidate profile entries.
+
+6. MEMBERSHIP GROUPS — ALL PERMANENT IDS
+
+BENZ450 | 1 membership record(s)
+  076e7757-5c9d-461a-882b-aeac6a04101e | Sarathi | 8015489722 | College - 1 Month | fee=1200 | 2026-09-01 to 2026-10-01 | current_firestore
+
+BENZ451 | 2 membership record(s)
+  ef9bcce8-163c-4876-94f8-74b6ab0f1c85 | Lingesh | 8508484838 | Personal Training - 3 Months | fee=12000 | 2026-10-01 to 2027-01-01 | current_firestore
+  13a53c3e-d6e8-462f-be38-49ce95e8a230 | Lingesh | 8508484838 | General - 12 Months | fee=10000 | 2025-12-31 to 2026-12-31 | current_firestore
+
+BENZ452 | 1 membership record(s)
+  c8819776-fd5e-4960-8620-1208614c71ec | Kavin Prashanth | 9363685326 | General - 1 Month | fee=1500 | 2026-10-01 to 2026-11-01 | current_firestore
+
+BENZ453 | 1 membership record(s)
+  6df526ce-93b8-454b-89d5-e3e06184b6da | Satish Kumar | 8807333050 | General - 3 Months | fee=4000 | 2026-10-01 to 2027-01-01 | current_firestore
+
+BENZ454 | 2 membership record(s)
+  78be0e80-1e5b-4b75-97f3-056382303d81 | Deepak | 9842814332 | College - 1 Month | fee=1200 | 2026-08-22 to 2026-09-22 | current_firestore
+  2a55592e-ef2d-4ee5-80af-36e674d8d028 | Deepak | 9842814332 | College - 1 Month | fee=1200 | 2026-07-22 to 2026-08-22 | current_firestore
+
+BENZ455 | 2 membership record(s)
+  58cbdfb2-09ba-4809-9724-2e996feaba38 | Sivapr asatha | 6379817264 | College - 1 Month | fee=1200 | 2026-10-01 to 2026-11-01 | current_firestore
+  336ca76b-5f2b-4bce-b2d4-85d2e9753877 | Sivapr asatha | 6379817264 | College - 1 Month | fee=1200 | 2026-11-01 to 2026-12-01 | current_firestore
+
+BENZ456 | 1 membership record(s)
+  6ba3169e-5f5e-4433-be59-78c31b8f7bd2 | Monau nayk | 6380081866 | General - 1 Month | fee=1500 | 2026-10-01 to 2026-11-01 | current_firestore
+
+BENZ457 | 1 membership record(s)
+  5cd5eb58-e46b-447c-9a82-be3c049577b2 | Ramesh | 7019749433 | General - 3 Months | fee=4000 | 2026-10-02 to 2027-01-02 | current_firestore
+
+BENZ458 | 1 membership record(s)
+  b56611ce-4a8e-4cc4-af31-ce03c737f1a3 | Madhesh | 6383082594 | College - 1 Month | fee=1200 | 2026-10-03 to 2026-11-03 | current_firestore
+
+BENZ459 | 1 membership record(s)
+  c2bd594b-c40c-4990-9ff9-f3d55399515a | Mahalakshmi | 8870419767 | General - 1 Month | fee=1500 | 2026-10-03 to 2026-11-03 | current_firestore
+
+BENZ460 | 3 membership record(s)
+  3a28f243-53f2-4aff-8666-ba2994dab10e | Saran | 9600499471 | General - 1 Month | fee=1500 | 2026-09-29 to 2026-10-29 | current_firestore
+  87011891-8e63-4a09-9b9a-63fb8e7623d6 | Saran | 9600499471 | General - 1 Month | fee=1500 | 2026-08-28 to 2026-09-28 | current_firestore
+  7c9a45e3-b47b-4b0f-9738-4eb0abc1f47d | Saran | 9600499471 | General - 1 Month | fee=1500 | 2026-07-29 to 2026-08-29 | current_firestore
+
+BENZ461 | 1 membership record(s)
+  45c894e2-5fd9-439a-bb21-885670559b2c | Raj | 6380332467 | General - 1 Month | fee=1500 | 2026-10-05 to 2026-11-05 | current_firestore
+
+BENZ462 | 2 membership record(s)
+  b1ad2191-1db3-406b-9f0a-9c3ab0b443b7 | Jai Sabari | 9047165756 | School - 1 Month | fee=1000 | 2026-10-05 to 2026-11-05 | current_firestore
+  932c3409-4f42-4797-84d3-d07a97b50f1f | Jai Sabari | 9047165756 | School - 1 Month | fee=1000 | 2026-11-05 to 2026-12-05 | current_firestore
+
+BENZ463 | 3 membership record(s)
+  a23ec00f-fca6-48e4-be5d-f2afc2c3a71e | Roshan fiyas | 6374376210 | College - 1 Month | fee=1200 | 2026-10-01 to 2026-11-01 | current_firestore
+  e5bd9e23-5ece-4952-acfd-5a60b685944e | Roshan | 6374376210 | College - 1 Month | fee=1200 | 2026-09-01 to 2026-10-01 | current_firestore
+  1ddd62b7-13c2-4258-9b8a-da0957912ee4 | Roshan | 6374376210 | College - 1 Month | fee=1200 | 2026-08-01 to 2026-09-01 | current_firestore
+
+BENZ464 | 1 membership record(s)
+  0cc4eb53-ecc1-4469-9e86-c077aa409181 | BHARATHI | 8925241255 | General - 1 Month | fee=1500 | 2026-10-08 to 2026-11-08 | current_firestore
+
+BENZ465 | 1 membership record(s)
+  c4969301-7188-4128-ae70-2e9eab749b68 | Prakash | 8524813243 | General - 1 Month | fee=1500 | 2026-10-07 to 2026-11-07 | current_firestore
+
+BENZ466 | 1 membership record(s)
+  dc91b1f0-4217-4df1-bdad-ce740478b3db | Sathish | 9787306016 | General - 1 Month | fee=1500 | 2026-10-07 to 2026-11-07 | current_firestore
+
+BENZ467 | 1 membership record(s)
+  342b22f0-a132-49af-aa3a-eadd8f1211af | Sahul | 9750024054  | General - 1 Month | fee=1500 | 2026-10-07 to 2026-11-07 | current_firestore
+
+BENZ468 | 1 membership record(s)
+  677a118e-f31d-4639-9045-2937b065e0e0 | Mugamathu aslam | 9345777369  | General - 1 Month | fee=1500 | 2026-10-07 to 2026-11-07 | current_firestore
+
+BENZ469 | 3 membership record(s)
+  dfdc9c4d-6a72-4232-9314-af4821b91e78 | Mallaeesh waran | 9361629338 | School - 1 Month | fee=1000 | 2026-08-20 to 2026-09-20 | current_firestore
+  42931929-89bd-4491-8821-30844eb9181c | Mallaeesh waran | 9361629338 | School - 1 Month | fee=1000 | 2026-09-20 to 2026-10-20 | current_firestore
+  ef74c150-75bd-433a-9acb-7fce36c718b2 | Mallaeesh waran | 9361629338 | College - 1 Month | fee=1200 | 2026-11-10 to 2026-12-10 | current_firestore
+
+BENZ470 | 1 membership record(s)
+  5d4a747e-1025-48c5-b28b-96065d544dfa | Srihari | 8248120911 | School - 1 Month | fee=1000 | 2026-09-01 to 2026-10-01 | current_firestore
+
+BENZ471 | 1 membership record(s)
+  49010a25-e621-44fe-8467-2d64ef2dd5d6 | Praveen Kumar | 7708985843 | General - 12 Months | fee=10000 | 2026-08-11 to 2027-08-11 | current_firestore
+
+BENZ472 | 1 membership record(s)
+  aaf46f5d-61f2-4f40-b41a-f095795ed0a3 | Harish kumar | 7094836178 | General - 1 Month | fee=1500 | 2026-09-01 to 2026-10-01 | current_firestore
+
+BENZ473 | 2 membership record(s)
+  48ac41af-e32c-4889-b761-ff655932e4e9 | Bala | 9524645932 | Personal Training - 3 Months | fee=12000 | 2026-09-01 to 2026-12-01 | current_firestore
+  3b5929b9-7e5f-4d9e-b13d-860663583a59 | Bala | 9524645932 | General - 3 Months | fee=4000 | 2026-09-01 to 2026-12-01 | current_firestore
+
+BENZ474 | 1 membership record(s)
+  0a6e4b4f-64f6-43a8-8344-76e637ba6266 | Munna | 7305699593 | General - 3 Months | fee=4000 | 2026-09-01 to 2026-12-01 | current_firestore
+
+BENZ475 | 1 membership record(s)
+  007a1b0a-bc18-4c3d-aa65-2704688afa1b | Suresh babu | 8778431121 | General - 1 Month | fee=1500 | 2026-09-02 to 2026-10-02 | current_firestore
+
+BENZ476 | 1 membership record(s)
+  115fe99b-e469-402a-9bf0-84e0f2cced33 | Sutha | 9345135116 | General - 1 Month | fee=1500 | 2026-09-02 to 2026-10-02 | current_firestore
+
+BENZ477 | 1 membership record(s)
+  c64fdd0a-e2f2-43c0-bd2a-2f5e536c9eca | Niranjani | 9344984377 | General - 1 Month | fee=1500 | 2026-09-02 to 2026-10-02 | current_firestore
+
+BENZ478 | 1 membership record(s)
+  bfe694f8-78eb-48ff-a6f6-429a24a03573 | Pragadeesh | 7708715258 | College - 1 Month | fee=1200 | 2026-09-03 to 2026-10-03 | current_firestore
+
+BENZ479 | 3 membership record(s)
+  d1474303-4d9a-42fc-91e3-48ffc28863b1 | Sahana | 8754849998 | PT 12 session | fee=3000 | 2026-09-04 to 2026-10-04 | current_firestore
+  930af93d-8ccf-436f-ab0c-6003fa4dddf5 | Sahana | 8754849998 | General - 1 Month | fee=1500 | 2026-09-04 to 2026-10-04 | current_firestore
+  e89a78e6-aed5-4774-a7cf-0d9bb1125e72 | Sahana | 8754849998 | General - 1 Month | fee=1500 | 2026-10-05 to 2026-11-05 | current_firestore
+
+BENZ480 | 1 membership record(s)
+  9fc80740-ff6a-4e73-b3ac-81128104f848 | Dharaneesh | 6385287719 | College - 1 Month | fee=1200 | 2026-09-04 to 2026-10-04 | current_firestore
+
+BENZ481 | 1 membership record(s)
+  1501e9b3-d45b-4ea6-9e3a-44906561070d | Hema | 0000000012 | General - 3 Months | fee=4000 | 2026-09-07 to 2026-12-07 | current_firestore
+
+BENZ482 | 3 membership record(s)
+  64210bbf-7aa0-43ee-9b56-2a095d01c03f | Siddiqu | 8610327610 | General - 1 Month | fee=1500 | 2026-09-07 to 2026-10-07 | current_firestore
+  1879d35f-e3b9-404a-8531-25e7b05b8864 | Siddiqu | 8610327610 | General - 1 Month | fee=1500 | 2026-08-07 to 2026-09-07 | current_firestore
+  2c590f9a-a70b-4b7f-92a4-1bc5309d5790 | Siddiqu | 8610327610 | General - 1 Month | fee=1500 | 2026-10-07 to 2026-11-07 | current_firestore
+
+BENZ483 | 1 membership record(s)
+  7ba347df-6968-4889-ba1d-82ae9d2fb73a | Tirupati | 9943358061 | General - 12 Months | fee=10000 | 2026-09-08 to 2027-09-08 | current_firestore
+
+BENZ484 | 2 membership record(s)
+  67dfa853-8081-4f6c-b379-bc3c065ba8f8 | Moorthi | 8248610121 | Personal Training - 3 Months | fee=12000 | 2026-09-09 to 2026-12-09 | current_firestore
+  a2a69946-a2a3-4d98-a67b-b0d47effcdf6 | Moorthi | 8248610121 | General - 12 Months | fee=10000 | 2026-09-09 to 2027-09-09 | current_firestore
+
+BENZ485 | 2 membership record(s)
+  45881963-957a-4ce8-b19c-7e40bb1f2ca4 | Barkavi | 8220281871 | General - 1 Month | fee=1500 | 2026-09-09 to 2026-10-09 | current_firestore
+  c5bd072b-26ad-4c2c-b34a-0e94b5be94ef | Barkavi | 8220281871 | General - 1 Month | fee=1500 | 2026-10-10 to 2026-11-10 | current_firestore
+
+BENZ486 | 1 membership record(s)
+  4d6015ee-d9fd-4667-b68b-d9d438580c67 | Lokesh | 0000000014 | General - 1 Month | fee=1500 | 2026-09-09 to 2026-10-09 | current_firestore
+
+BENZ487 | 1 membership record(s)
+  53d85cac-7569-4d53-9e06-8a432640b7c6 | Vel mani | 6374126399 | General - 1 Month | fee=1500 | 2026-09-09 to 2026-10-09 | current_firestore
+
+BENZ488 | 3 membership record(s)
+  12606ceb-6c33-4c9a-b656-5b9fc18278b6 | Vetrival | 9524672377 | General - 1 Month | fee=1500 | 2026-09-10 to 2026-10-10 | current_firestore
+  bc813788-c99e-4a54-b3a9-580c86a4f32e | Vetri | 9524672377 | General - 1 Month | fee=1500 | 2026-08-07 to 2026-09-07 | current_firestore
+  d7abd131-4461-423b-977d-ca22c5df28aa | Vetrivel | 9524672377 | General - 1 Month | fee=1500 | 2026-10-10 to 2026-11-10 | current_firestore
+
+BENZ489 | 1 membership record(s)
+  5c86b6cc-449b-46a9-a3ad-94d635cd8ac4 | Raja | 0000000011 | School - 1 Month | fee=1000 | 2026-09-10 to 2026-10-10 | current_firestore
+
+BENZ490 | 1 membership record(s)
+  238d8ec0-4705-4ba8-a16c-bfa05b2a3b0b | Karthik | 9042417298 | School - 1 Month | fee=1000 | 2026-09-10 to 2026-10-10 | current_firestore
+
+BENZ491 | 2 membership record(s)
+  97493ce7-15ad-4b2d-9080-ae6340c59910 | Dharan | 8248043791 | School - 1 Month | fee=1000 | 2026-09-10 to 2026-10-10 | current_firestore
+  62f70bc5-b89a-4ac1-b2b7-51d02ac8a47b | Dharan | 8248043791 | School - 1 Month | fee=1000 | 2026-10-10 to 2026-11-10 | current_firestore
+
+BENZ492 | 2 membership record(s)
+  95bd7319-10dd-4e55-b671-04bd4b87de82 | Divahair | 9976139623 | School - 1 Month | fee=1000 | 2026-09-10 to 2026-10-10 | current_firestore
+  2af9c218-2fa5-4c4e-b1a0-e3408480a0ba | Divahar | 9976139623 | School - 1 Month | fee=1000 | 2026-11-10 to 2026-12-10 | current_firestore
+
+BENZ493 | 1 membership record(s)
+  9cf91136-ccae-4800-94a3-6598343d1295 | Mohan | 6379399223 | College - 1 Month | fee=1200 | 2026-09-11 to 2026-10-11 | current_firestore
+
+BENZ494 | 2 membership record(s)
+  82adc95e-fae3-4300-88fa-6424a81b1ceb | Mohan | 6374068556 | School - 1 Month | fee=1000 | 2026-09-10 to 2026-10-10 | current_firestore
+  b67b0062-b010-40d9-973f-fe2be9a377d6 | Mohan | 6374068556 | School - 1 Month | fee=1000 | 2026-10-10 to 2026-11-10 | current_firestore
+
+BENZ495 | 1 membership record(s)
+  79c65364-1194-459d-b516-f41b9e453b91 | Jagadishwaran | 6383202688 | General - 12 Months | fee=10000 | 2026-09-15 to 2027-09-15 | current_firestore
+
+BENZ496 | 1 membership record(s)
+  439a5cad-a69f-472e-a31f-ed0fb58f391e | Ranjith | 7094496758 | General - 3 Months | fee=4000 | 2026-09-15 to 2026-12-15 | current_firestore
+
+BENZ497 | 2 membership record(s)
+  c0762818-1f4a-44e1-9cd8-afd845555ef4 | Vicky | 6374143803 | General - 1 Month | fee=1500 | 2026-09-15 to 2026-10-15 | current_firestore
+  7d601fe9-923f-4e2c-815a-741c3ea19688 | Vicky | 6374143803 | General - 1 Month | fee=1500 | 2026-10-15 to 2026-11-15 | current_firestore
+
+BENZ498 | 1 membership record(s)
+  6a803b1b-4936-4886-9aab-7e6c68584fc5 | Surya | 0000000015 | General - 1 Month | fee=1500 | 2026-09-16 to 2026-10-16 | current_firestore
+
+BENZ499 | 1 membership record(s)
+  ef480f96-8bf8-4165-8c23-7e4315b44d44 | Ganesan | 9344351457 | General - 1 Month | fee=1500 | 2026-09-16 to 2026-10-16 | current_firestore
+
+BENZ500 | 1 membership record(s)
+  2564c545-093b-4372-87f3-f6d86c6e1c21 | Sabarishwaran | 9344290700 | General - 1 Month | fee=1500 | 2026-09-16 to 2026-10-16 | current_firestore
+
+BENZ501 | 1 membership record(s)
+  ee572925-6b33-41ed-a011-c85ded096c83 | Ravi | 0000000016 | General - 1 Month | fee=1500 | 2026-09-17 to 2026-10-17 | current_firestore
+
+BENZ502 | 4 membership record(s)
+  3d4ea254-223a-41ad-a79c-38ad8d3fbe37 | Vishal | 8294571807 | General - 1 Month | fee=1500 | 2026-08-02 to 2026-09-02 | current_firestore
+  25134ab3-84b7-4afa-b77d-2b8a8a8f5fb1 | Vishal | 8294571807 | General - 1 Month | fee=1500 | 2026-07-02 to 2026-08-02 | current_firestore
+  76776722-c41c-45c6-bf8f-ca95a8ab33f5 | Vishal | 8294571807 | General - 1 Month | fee=1500 | 2026-09-02 to 2026-10-02 | current_firestore
+  9e0390ff-ae84-4f3a-b8d4-60972137e0fc | Vishal | 8294571807 | General - 1 Month | fee=1500 | 2026-10-02 to 2026-11-02 | current_firestore
+
+BENZ503 | 1 membership record(s)
+  6f75c77f-1512-4c58-aad8-3c4298db262b | Naresh | 6201965798 | General - 1 Month | fee=1500 | 2026-09-17 to 2026-10-17 | current_firestore
+
+BENZ504 | 1 membership record(s)
+  480e8e3d-12b6-4468-8487-50e37ebf583a | Sourab | 8610109251 | General - 1 Month | fee=1500 | 2026-09-17 to 2026-10-17 | current_firestore
+
+BENZ505 | 1 membership record(s)
+  06f03d8b-5456-45a4-85bc-e34dd5df2bba | Prakash | 7806961967 | General - 1 Month | fee=1500 | 2026-09-17 to 2026-10-17 | current_firestore
+
+BENZ506 | 1 membership record(s)
+  ee74dd1f-8fd2-46bc-bc73-d6510a3238e8 | Lokesh | 6369650959 | General - 1 Month | fee=1500 | 2026-09-18 to 2026-10-18 | current_firestore
+
+BENZ507 | 1 membership record(s)
+  45521671-aea4-4289-aa36-85a717c96e42 | Hema Chandran | 8489597544 | General - 1 Month | fee=1500 | 2026-09-22 to 2026-10-22 | current_firestore
+
+BENZ508 | 1 membership record(s)
+  ba854194-623f-4707-863c-447c18a8bcfb | Harish | 9506458793 | General - 1 Month | fee=1500 | 2026-09-22 to 2026-10-22 | current_firestore
+
+BENZ509 | 1 membership record(s)
+  62d35b41-1393-45a4-a9b0-1e163dc1dcd6 | Dinesh | 9514983202 | General - 1 Month | fee=1500 | 2026-09-22 to 2026-10-22 | current_firestore
+
+BENZ510 | 1 membership record(s)
+  5462be96-3747-4646-ab6d-ae29a6ccab70 | Ram Pandiyan | 7539989207 | General - 1 Month | fee=1500 | 2026-09-24 to 2026-10-24 | current_firestore
+
+BENZ511 | 2 membership record(s)
+  4ee71e2d-69d6-4814-80e0-c69b91f52746 | Rithvik | 7200980627 | School - 1 Month | fee=1000 | 2026-09-22 to 2026-10-22 | current_firestore
+  c56d65c6-e822-4cdd-8771-f4876fac6679 | Rithvik | 7200980627 | General - 1 Month | fee=1500 | 2026-08-21 to 2026-09-21 | current_firestore
+
+BENZ512 | 1 membership record(s)
+  bcc8c06b-6aa9-4c1a-9dbc-53917e670d71 | Raj Kumar | 9025749672 | College - 1 Month | fee=1200 | 2026-09-29 to 2026-10-29 | current_firestore
+
+BENZ513 | 1 membership record(s)
+  ebec039a-04bc-4d18-b189-1998219fa0c3 | Ruban | 7904739579 | General - 1 Month | fee=1500 | 2026-09-30 to 2026-10-30 | current_firestore
+
+BENZ514 | 1 membership record(s)
+  fb3af808-455a-48c8-bbfa-b86857ad124b | Selva | 9360195065 | School - 1 Month | fee=1000 | 2026-08-01 to 2026-09-01 | current_firestore
+
+BENZ515 | 1 membership record(s)
+  40a7b537-4acf-4b48-9200-513ee12d1fc7 | Sukesha | 6369258369 | General - 1 Month | fee=1500 | 2026-08-03 to 2026-09-03 | current_firestore
+
+BENZ516 | 1 membership record(s)
+  b6987278-47a5-4dd2-be16-30192d838472 | Vijaya | 6390632539 | General - 1 Month | fee=1500 | 2026-08-05 to 2026-09-05 | current_firestore
+
+BENZ517 | 1 membership record(s)
+  1d4194cb-950a-450b-9cca-a8662c08bdc1 | Akash | 7904829868 | College - 1 Month | fee=1200 | 2026-08-08 to 2026-09-08 | current_firestore
+
+BENZ518 | 1 membership record(s)
+  02d9c885-a79c-4db8-8813-238cf3cf55a2 | Kabilan | 8189829275 | College - 1 Month | fee=1200 | 2026-08-03 to 2026-09-03 | current_firestore
+
+BENZ519 | 1 membership record(s)
+  bb2d96b0-4bb4-4493-bf2a-f42f3c10cd3c | Santhosh | 9626826340 | General - 1 Month | fee=1500 | 2026-08-04 to 2026-09-04 | current_firestore
+
+BENZ520 | 1 membership record(s)
+  83782395-1caa-4b63-8faf-6c1fcdad4b10 | Dharun | 6379762921 | General - 1 Month | fee=1500 | 2026-08-06 to 2026-09-06 | current_firestore
+
+BENZ521 | 2 membership record(s)
+  33a2ada8-5ccd-4d05-aa09-f6d00c7f8248 | Sri lega | 9363598749 | College - 3 Months | fee=3000 | 2026-07-01 to 2026-10-01 | current_firestore
+  dfcd79b6-ef77-40ea-afe2-8e39e1359044 | Sri lega | 9363598749 | College - 12 Months | fee=9000 | 2026-10-01 to 2027-10-01 | current_firestore
+
+BENZ522 | 1 membership record(s)
+  29c6af11-9f4d-4b7f-bcc7-500741bd9fe6 | Divahar | 9487612650 | School - 1 Month | fee=1000 | 2026-08-07 to 2026-09-07 | current_firestore
+
+BENZ523 | 1 membership record(s)
+  73b0eb1f-7957-473b-8522-17bc66153d16 | Srihari | 9487612650 | School - 1 Month | fee=1000 | 2026-08-08 to 2026-09-08 | current_firestore
+
+BENZ524 | 2 membership record(s)
+  42b5b5ed-f4de-4eca-90f7-c888e6968008 | Guna | 6374592906 | Guna 5 days | fee=500 | 2026-08-08 to 2026-09-08 | current_firestore
+  214a526a-67ed-4d6e-8e8e-e839ad5c7fc7 | Guna | 6374592906 | Guna 5 days | fee=500 | 2026-09-03 to 2026-10-03 | current_firestore
+
+BENZ525 | 1 membership record(s)
+  e96960b6-d8be-4316-9f5a-0dfac9ab9286 | Barathi | 9080459880 | General - 1 Month | fee=1500 | 2026-08-06 to 2026-09-06 | current_firestore
+
+BENZ526 | 1 membership record(s)
+  4bc53ac3-b507-47fb-b9a6-7694c3a58c63 | Hari Haran | 9629206936 | School - 1 Month | fee=1000 | 2026-08-01 to 2026-09-01 | current_firestore
+
+BENZ527 | 2 membership record(s)
+  d1df270e-776c-4f2f-843e-d3b47a890063 | Deepa | 8456809593 | General - 1 Month | fee=1500 | 2026-08-10 to 2026-09-10 | current_firestore
+  b0d9b328-d96e-4511-ae84-4a799e32452f | Deepa | 8456809593 | General - 1 Month | fee=1500 | 2026-10-20 to 2026-11-20 | current_firestore
+
+BENZ528 | 1 membership record(s)
+  090d9e32-ae97-4cb8-807c-9e92e3147665 | Kathirvel | 8825806101 | General - 1 Month | fee=1500 | 2026-08-10 to 2026-09-10 | current_firestore
+
+BENZ529 | 1 membership record(s)
+  ccf8a3a2-5445-4dbf-beb4-5b9d43586296 | Nithish | 7530036970 | General - 1 Month | fee=1500 | 2026-08-11 to 2026-09-11 | current_firestore
+
+BENZ530 | 1 membership record(s)
+  58f8bc47-194a-4464-a33f-1a77c2f4e1bf | Naveen | 0000001116 | General - 1 Month | fee=1500 | 2026-08-12 to 2026-09-12 | current_firestore
+
+BENZ531 | 1 membership record(s)
+  72ad1fbc-c7bb-465b-852d-743fa8c7e6e0 | Varsha | 0000000017 | General - 1 Month | fee=1500 | 2026-08-12 to 2026-09-12 | current_firestore
+
+BENZ532 | 1 membership record(s)
+  d4efb45a-f12e-4f56-90aa-f599e1d0cb54 | Muthu Kishnan | 0000000018 | General - 1 Month | fee=1500 | 2026-10-12 to 2026-11-12 | current_firestore
+
+BENZ533 | 1 membership record(s)
+  31aa19d3-986a-4258-9d95-2953a7a5be03 | Abinaya | 6374955215 | General - 3 Months | fee=4000 | 2026-08-13 to 2026-11-13 | current_firestore
+
+BENZ534 | 1 membership record(s)
+  a7ef2740-77d7-4695-bf32-3011c3fd5fa4 | Ananthi | 8760405056 | General - 1 Month | fee=1500 | 2026-08-13 to 2026-09-13 | current_firestore
+
+BENZ535 | 1 membership record(s)
+  d4537c39-a2d9-45a7-8278-833a2815bd57 | Nithish | 7708501407 | General - 1 Month | fee=1500 | 2026-08-13 to 2026-09-13 | current_firestore
+
+BENZ536 | 1 membership record(s)
+  cd3ff467-c637-48b6-961b-5b8f17f43430 | Mogan | 0000000019 | General - 1 Month | fee=1500 | 2026-08-13 to 2026-09-13 | current_firestore
+
+BENZ537 | 1 membership record(s)
+  30755a16-5e0d-409e-b8ba-1460645b604d | Lokesh | 0000000020 | General - 1 Month | fee=1500 | 2026-08-13 to 2026-09-13 | current_firestore
+
+BENZ538 | 1 membership record(s)
+  3d52182f-208e-4350-9242-9dc8e3a336ba | Vel murugan | 6382219829 | General - 1 Month | fee=1500 | 2026-08-17 to 2026-09-17 | current_firestore
+
+BENZ539 | 1 membership record(s)
+  3f64e1ea-0cab-44dd-a057-99894e4c9fcd | sivasubramanian | 8940891572 | General - 1 Month | fee=1500 | 2026-08-17 to 2026-09-17 | current_firestore
+
+BENZ540 | 1 membership record(s)
+  80a46278-be0f-4217-8ccc-f6c069ad0290 | Saravanan | 9486285840 | School - 1 Month | fee=1000 | 2026-08-01 to 2026-09-01 | current_firestore
+
+BENZ541 | 1 membership record(s)
+  a64dbaa8-8405-4325-8523-1055f9a57b5e | Surendar | 8508639111 | General - 1 Month | fee=1500 | 2026-08-01 to 2026-09-01 | current_firestore
+
+BENZ542 | 2 membership record(s)
+  3403dba7-5153-48cd-bedb-394d5d3f8e0e | Arun | 9123597113 | General - 3 Months | fee=4000 | 2026-08-20 to 2026-11-20 | current_firestore
+  cc9b6342-bede-4b40-be6c-66149d869bb8 | Arun | 9123597113 | 1st Year Aniversary offer | fee=8999 | 2026-11-14 to 2027-11-14 | current_firestore
+
+BENZ543 | 1 membership record(s)
+  2c950af7-d8b9-4b5b-92b1-c2e9a303cb6d | Praveen | 0000000021 | General - 1 Month | fee=1500 | 2026-08-14 to 2026-09-14 | current_firestore
+
+BENZ544 | 1 membership record(s)
+  c622f78d-b3d2-4ff6-9be4-3a0eb97cce7c | Sabari | 9047105756 | School - 1 Month | fee=1000 | 2026-08-17 to 2026-09-17 | current_firestore
+
+BENZ545 | 3 membership record(s)
+  868fdec9-78a1-4591-9de3-a4dc29b8c8ae | Veera raja | 8526219567 | General - 1 Month | fee=1500 | 2026-08-21 to 2026-09-21 | current_firestore
+  e31f3c76-4582-42cf-9d9b-31a7dfbf88de | Veera Raja | 8526219567 | General - 1 Month | fee=1500 | 2026-07-21 to 2026-08-21 | current_firestore
+  664933e5-2f42-4d6f-81c1-2802614d0750 | Veera Raja | 8526219567 | General - 1 Month | fee=1500 | 2026-09-21 to 2026-10-21 | current_firestore
+
+BENZ546 | 1 membership record(s)
+  701d10cd-b119-4ca9-8a0f-bddb1cde5288 | Manikandan | 9786662422 | School - 1 Month | fee=1000 | 2026-08-28 to 2026-09-28 | current_firestore
+
+BENZ547 | 1 membership record(s)
+  102367bd-56cf-4b67-b762-805512b84c3d | Kokila | 0000000023 | General - 1 Month | fee=1500 | 2026-08-28 to 2026-09-28 | current_firestore
+
+BENZ548 | 1 membership record(s)
+  793bc03e-f32f-41ce-bd1b-45bee0ef6604 | Santhana Kumar | 9360606861 | General - 1 Month | fee=1500 | 2026-09-02 to 2026-10-02 | current_firestore
+
+BENZ549 | 1 membership record(s)
+  5d11f842-dec5-4023-a1ff-e68beb022270 | Katheik | 6382164764 | General - 1 Month | fee=1500 | 2026-09-02 to 2026-10-02 | current_firestore
+
+BENZ550 | 1 membership record(s)
+  3f923737-b7b2-492a-ab54-17701c9abfb4 | Rani | 6383200088 | General - 1 Month | fee=1500 | 2026-09-03 to 2026-10-03 | current_firestore
+
+BENZ551 | 1 membership record(s)
+  8c49cd9d-6887-4dc0-bd86-5f838a2eea9e | Vishalachi | 7904951509 | General - 1 Month | fee=1500 | 2026-09-03 to 2026-10-03 | current_firestore
+
+BENZ552 | 1 membership record(s)
+  b66bc810-6ec1-4554-8a90-f36095c51bd2 | Revanth | 0000000024 | School - 1 Month | fee=1000 | 2026-09-28 to 2026-10-28 | current_firestore
+
+BENZ553 | 1 membership record(s)
+  010b019d-f172-4249-a6b3-98f5ee302616 | Vishwath | 0000000025 | School - 1 Month | fee=1000 | 2026-09-30 to 2026-10-30 | current_firestore
+
+BENZ554 | 1 membership record(s)
+  6526b03e-8da2-40ef-bd54-dab08b3a4ae0 | Sraban Kumar | 9777732895 | General - 1 Month | fee=1500 | 2026-10-09 to 2026-11-09 | current_firestore
+
+BENZ555 | 1 membership record(s)
+  4cd62f6d-8a4e-4934-a8a3-162abc48f4df | Theru Moorthi | 9042441384 | College - 1 Month | fee=1200 | 2026-10-10 to 2026-11-10 | current_firestore
+
+BENZ556 | 1 membership record(s)
+  f33f9024-7375-4cfd-a346-4e206baa31be | Elayaraja | 0000000026 | General - 1 Month | fee=1500 | 2026-10-01 to 2026-11-01 | current_firestore
+
+BENZ557 | 1 membership record(s)
+  92036d84-876e-4cf7-bf2e-1baa2dacdd2b | Karupaiya | 8438655814 | College - 1 Month | fee=1200 | 2026-10-12 to 2026-11-12 | current_firestore
+
+BENZ558 | 1 membership record(s)
+  336978f6-b511-4e7d-805a-619e06a9ad24 | Rohith kumar | 9489470538 | College - 1 Month | fee=1200 | 2026-10-12 to 2026-11-12 | current_firestore
+
+BENZ559 | 2 membership record(s)
+  65676785-c62b-44f3-819e-f68c8f1e9a48 | Sridhar | 8946066779 | College - 1 Month | fee=1200 | 2026-10-10 to 2026-11-10 | current_firestore
+  8bb4a1f5-0d66-45a3-8d7e-d5ca3c79860b | Sridhar | 8946066779 | College - 1 Month | fee=1200 | 2026-09-10 to 2026-10-10 | current_firestore
+
+BENZ560 | 1 membership record(s)
+  1fbbb42d-bfde-448f-8aff-fdd63a1cd037 | Muthu krishnan | 7402782896 | General - 1 Month | fee=1500 | 2026-10-20 to 2026-11-20 | current_firestore
+
+BENZ561 | 1 membership record(s)
+  7517bb26-d5d8-4593-9c84-dc9c9da600e2 | Vishnu | 9751919518 | General - 1 Month | fee=1500 | 2026-10-20 to 2026-11-20 | current_firestore
+
+BENZ562 | 1 membership record(s)
+  9542b6ce-d924-4e6e-b2c0-b91bf86176f9 | Vivek | 9360985185 | General - 1 Month | fee=1500 | 2026-10-20 to 2026-11-20 | current_firestore
+
+BENZ563 | 1 membership record(s)
+  1b0b7a7d-4848-4ffc-8f9b-201d396082c3 | Suriya | 6381207300 | General - 1 Month | fee=1500 | 2026-10-15 to 2026-11-15 | current_firestore
+
+BENZ564 | 1 membership record(s)
+  26bb40bf-b4c9-4998-8619-4d55a34250d4 | Gowtham | 9047638350 | General - 1 Month | fee=1500 | 2026-10-26 to 2026-11-26 | current_firestore
+
+BENZ565 | 1 membership record(s)
+  a7fa0bd2-d282-464a-a252-f665047ed1dd | Rajash Kumar | 9342660887 | 1st Year Aniversary offer | fee=8999 | 2026-10-26 to 2027-10-26 | current_firestore
+
+BENZ566 | 1 membership record(s)
+  05948b1f-ad2c-41d8-8a4d-5a49012a5c97 | MAHADEVAN | 9940775681 | 1st Year Aniversary offer | fee=8999 | 2026-11-05 to 2027-11-05 | current_firestore
+
+BENZ569 | 1 membership record(s)
+  e03cac14-5fe6-40d6-b53b-50c054c66328 | Divakar | 9360013860 | General - 1 Month | fee=1500 | 2026-10-28 to 2026-11-28 | current_firestore
+
+BENZ570 | 1 membership record(s)
+  234e1d5e-b316-4b80-942c-277b1b4319c5 | Gnanvel | 9843152162 | General - 1 Month | fee=1500 | 2026-10-30 to 2026-11-30 | current_firestore
+
+BENZ571 | 1 membership record(s)
+  be43b315-bad5-42e0-b9e2-c61124f7644b | Karukuvel Kannan | 6383827022 | General - 1 Month | fee=1500 | 2026-11-02 to 2026-12-02 | current_firestore
+
+BENZ572 | 1 membership record(s)
+  e85237a2-ba2e-4ba5-85b5-7839f79f0081 | Kabilan | 8508294636 | General - 1 Month | fee=1500 | 2026-11-02 to 2026-12-02 | current_firestore
+
+BENZ573 | 1 membership record(s)
+  3c3a9271-b37c-4b5d-b5b8-d02900e3f33e | Dinesh | 7300499490 | General - 1 Month | fee=1500 | 2026-11-02 to 2026-12-02 | current_firestore
+
+BENZ574 | 1 membership record(s)
+  7146508a-57f6-4fdb-a5e1-e0a5e8a78f60 | Karthick | 9789805492 | General - 1 Month | fee=1500 | 2026-11-02 to 2026-12-02 | current_firestore
+
+BENZ575 | 1 membership record(s)
+  4db31666-72d2-4e0f-98b8-b34971f0e4f0 | Elayaraja | 0000000026 | School - 1 Month | fee=1000 | 2026-11-01 to 2026-12-01 | current_firestore
+
+BENZ576 | 1 membership record(s)
+  278e97b5-df62-4eb2-afc2-d19c949bb91f | Kamalesh | 6374713133 | College - 1 Month | fee=1200 | 2026-11-10 to 2026-12-10 | current_firestore
+
+BENZ577 | 1 membership record(s)
+  4a5eac5d-24d4-4350-b8bd-89dab1348985 | Sridhar R | 8637603551  | College - 1 Month | fee=1200 | 2026-11-30 to 2026-12-30 | current_firestore
+
+BENZ578 | 1 membership record(s)
+  4f7ab98a-ea1c-4c6e-9dba-4e22268909e7 | Prem Kumar |  6369642934 | General - 1 Month | fee=1500 | 2026-11-11 to 2026-12-11 | current_firestore
+
+BENZ579 | 1 membership record(s)
+  3ee9ee14-c308-45f5-b90f-116926d93623 | Senthil Kumar | 8344162162 | General - 12 Months | fee=10000 | 2026-07-11 to 2027-07-11 | current_firestore
+
+BENZ580 | 1 membership record(s)
+  7beb126d-4fb3-4273-b5ca-f68a9a68a2fb | Ajmal | 8344100062 | General - 12 Months | fee=10000 | 2026-07-11 to 2027-07-11 | current_firestore
+
+BENZ581 | 1 membership record(s)
+  958441e5-608d-47ef-8951-3a7f83d7655b | Dhana Lakshmi | 8428524430 | General - 12 Months | fee=10000 | 2025-12-01 to 2026-12-01 | current_firestore
+
+7. TESTING-RELATED FIELDS FOUND IN V3
+  $.testingProfile: {"permanentMemberId": "BENZ567", "name": "Sanjeev Kumar", "phone": "8072275623", "classification": "testing", "membershipRecords": [{"legacyId": "80226766-4963-46f1-a186-9a05f05d4f45", "name": "Call Me Sanz", "source": "old_backup_only", "planName": "Guna 5 days", "start": "2026-11-07", "expiry": "2026-12-07", "fee": 500}]}
+  $.testingPayments: [{"recordId": "413f1d75-d8ec-4e0d-aa9c-fa1a78828bb8", "originalMemberId": "df49c7a0-2ba4-4293-9ca0-e9f8a2180e8c", "amount": 1200, "date": "2026-10-10", "method": "GPay / UPI", "classification": "testing", "permanentMemberId": null, "note": "Testing transaction; member association not established."}, {"recordId": "623f1fa4-9a4b-4ca9-a48c-56815cdcbbc4", "originalMemberId": "0a9fe3d7-c26d-4795-81cd-d0d52ddec087", "amount": 1000, "date": "2026-09-01", "method": "GPay / UPI", "classification": "testing", "permanentMemberId": null, "note": "Testing transaction; member association not established."}]
+  $.testingDuesClosures: [{"recordId": "30a0d9e4-b069-4115-b67a-bbcf25a79dd8", "originalMemberId": "80226766-4963-46f1-a186-9a05f05d4f45", "amount": 500, "date": "2026-11-08", "reason": "Testing", "approvedBy": "benzunisexfitnessstudio@gmail.com", "approvedByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2", "classification": "testing", "permanentMemberId": null, "note": "Testing closure; original approval details retained."}, {"recordId": "f41abc6f-4f18-4abe-9e69-c103f4e56081", "originalMemberId": "9a3b620a-be0c-4987-b9bc-03951f780dfa", "amount": 999, "date": "2026-11-08", "reason": "Testing", "approvedBy": "benzunisexfitnessstudio@gmail.com", "approvedByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2", "classification": "testing", "permanentMemberId": null, "note": "Testing closure; original approval details retained."}, {"recordId": "fdc73645-7d33-465a-92f4-9a85fe8ae7f1", "originalMemberId": "c81b8b91-53f7-4a0c-a9f9-8ce0af205e49", "amount": 999, "date": "2026-11-08", "reason": "Testing", "approvedBy": "benzunisexfitnessstudio@gmail.com", "approvedByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2", "classification": "testing", "permanentMemberId": null, "note": "Testing closure; original approval details retained."}]
+  $.financialPreservation.testingPaymentIds: ["413f1d75-d8ec-4e0d-aa9c-fa1a78828bb8", "623f1fa4-9a4b-4ca9-a48c-56815cdcbbc4"]
+  $.financialPreservation.testingDuesClosureIds: ["30a0d9e4-b069-4115-b67a-bbcf25a79dd8", "f41abc6f-4f18-4abe-9e69-c103f4e56081", "fdc73645-7d33-465a-92f4-9a85fe8ae7f1"]
+
+8. FINANCIAL AUDIT SUMMARY
+{
+  "unmatchedPaymentCount": 2,
+  "unmatchedPaymentAmount": 2200,
+  "unmatchedDuesClosureCount": 3,
+  "unmatchedDuesClosureAmount": 2498,
+  "memberAssociationsChanged": false
+}
+
+9. SAFETY
+Review only: True
+Execution approved: False
+Firebase changed flag: False
+Hosting deployed flag: False
+
+END OF AUDIT

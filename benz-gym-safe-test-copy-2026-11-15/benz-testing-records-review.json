@@ -1,0 +1,102 @@
+{
+  "reviewType": "LOCAL TESTING RECORD CLASSIFICATION",
+  "status": "REVIEW ONLY — NOT MIGRATED",
+  "testingProfile": {
+    "permanentMemberId": "BENZ567",
+    "name": "Sanjeev Kumar",
+    "phone": "8072275623",
+    "classification": "testing",
+    "membershipRecords": [
+      {
+        "legacyId": "80226766-4963-46f1-a186-9a05f05d4f45",
+        "name": "Call Me Sanz",
+        "source": "old_backup_only",
+        "planName": "Guna 5 days",
+        "start": "2026-11-07",
+        "expiry": "2026-12-07",
+        "fee": 500
+      }
+    ]
+  },
+  "separateProfilePreserved": {
+    "permanentMemberId": "BENZ568",
+    "name": "Sanjeev",
+    "phone": "8072275523",
+    "classification": "not classified as testing",
+    "note": "Kept separate; no merge or exclusion decision made."
+  },
+  "testingPayments": [
+    {
+      "recordId": "413f1d75-d8ec-4e0d-aa9c-fa1a78828bb8",
+      "originalMemberId": "df49c7a0-2ba4-4293-9ca0-e9f8a2180e8c",
+      "amount": 1200,
+      "date": "2026-10-10",
+      "method": "GPay / UPI",
+      "classification": "testing",
+      "permanentMemberId": null,
+      "note": "Testing transaction; member association not established."
+    },
+    {
+      "recordId": "623f1fa4-9a4b-4ca9-a48c-56815cdcbbc4",
+      "originalMemberId": "0a9fe3d7-c26d-4795-81cd-d0d52ddec087",
+      "amount": 1000,
+      "date": "2026-09-01",
+      "method": "GPay / UPI",
+      "classification": "testing",
+      "permanentMemberId": null,
+      "note": "Testing transaction; member association not established."
+    }
+  ],
+  "testingDuesClosures": [
+    {
+      "recordId": "30a0d9e4-b069-4115-b67a-bbcf25a79dd8",
+      "originalMemberId": "80226766-4963-46f1-a186-9a05f05d4f45",
+      "amount": 500,
+      "date": "2026-11-08",
+      "reason": "Testing",
+      "approvedBy": "benzunisexfitnessstudio@gmail.com",
+      "approvedByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2",
+      "classification": "testing",
+      "permanentMemberId": null,
+      "note": "Testing closure; original approval details retained."
+    },
+    {
+      "recordId": "f41abc6f-4f18-4abe-9e69-c103f4e56081",
+      "originalMemberId": "9a3b620a-be0c-4987-b9bc-03951f780dfa",
+      "amount": 999,
+      "date": "2026-11-08",
+      "reason": "Testing",
+      "approvedBy": "benzunisexfitnessstudio@gmail.com",
+      "approvedByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2",
+      "classification": "testing",
+      "permanentMemberId": null,
+      "note": "Testing closure; original approval details retained."
+    },
+    {
+      "recordId": "fdc73645-7d33-465a-92f4-9a85fe8ae7f1",
+      "originalMemberId": "c81b8b91-53f7-4a0c-a9f9-8ce0af205e49",
+      "amount": 999,
+      "date": "2026-11-08",
+      "reason": "Testing",
+      "approvedBy": "benzunisexfitnessstudio@gmail.com",
+      "approvedByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2",
+      "classification": "testing",
+      "permanentMemberId": null,
+      "note": "Testing closure; original approval details retained."
+    }
+  ],
+  "totals": {
+    "testingMembershipRecords": 1,
+    "testingPayments": 2,
+    "testingPaymentAmount": 2200,
+    "testingDuesClosures": 3,
+    "testingClosureAmount": 2498
+  },
+  "safeguards": {
+    "originalRecordsPreserved": true,
+    "financialRecordsDeleted": false,
+    "unknownMemberLinksInvented": false,
+    "firestoreChanged": false,
+    "hostingDeployed": false
+  }
+}

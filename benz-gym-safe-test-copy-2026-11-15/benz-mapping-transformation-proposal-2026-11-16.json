@@ -1,0 +1,2874 @@
+{
+  "title": "BENZ GYM Mapping Transformation Proposal",
+  "createdAtUTC": "2026-11-15T19:11:09.242795+00:00",
+  "scope": "LOCAL REVIEW PROPOSAL ONLY",
+  "sourceFiles": {
+    "benz-gym-backup-2026-11-15 (3).json": {
+      "sha256": "738892a5fa0bd997f32c2abd77ef462795fd8da63a10d3628251617a678b28da"
+    },
+    "benz-permanent-member-migration-plan-v3-review.json": {
+      "sha256": "e02841735a26d45976874b61948263c07f373078d48b8a870a3046afe5d2db83"
+    }
+  },
+  "sourceCounts": {
+    "profiles": 132,
+    "backupMemberships": 164,
+    "originalMappings": 164,
+    "payments": 178,
+    "duesClosures": 14
+  },
+  "proposedProfileCount": 129,
+  "proposedMappingCount": 164,
+  "mappingTargetChanges": [
+    {
+      "legacyId": "4db31666-72d2-4e0f-98b8-b34971f0e4f0",
+      "from": "BENZ575",
+      "to": "BENZ556"
+    }
+  ],
+  "proposedMappings": [
+    {
+      "permanentMemberId": "BENZ450",
+      "legacyId": "076e7757-5c9d-461a-882b-aeac6a04101e",
+      "name": "Sarathi",
+      "phone": "8015489722",
+      "planName": "College - 1 Month",
+      "start": "2026-09-01",
+      "expiry": "2026-10-01",
+      "fee": 1200,
+      "createdAt": "2026-10-12T14:53:19.242Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "e198d99f-6a87-4e09-b00f-c4e30c765c7a"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ451",
+      "legacyId": "ef9bcce8-163c-4876-94f8-74b6ab0f1c85",
+      "name": "Lingesh",
+      "phone": "8508484838",
+      "planName": "Personal Training - 3 Months",
+      "start": "2026-10-01",
+      "expiry": "2027-01-01",
+      "fee": 12000,
+      "createdAt": "2026-10-12T15:53:17.753Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "fbebc20a-ff58-4f57-ac19-66f9a5da7bce"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ451",
+      "legacyId": "13a53c3e-d6e8-462f-be38-49ce95e8a230",
+      "name": "Lingesh",
+      "phone": "8508484838",
+      "planName": "General - 12 Months",
+      "start": "2025-12-31",
+      "expiry": "2026-12-31",
+      "fee": 10000,
+      "createdAt": "2026-11-11T20:59:03.567Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "cf9b9a4e-ad5c-4797-8435-bfed77957904"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ452",
+      "legacyId": "c8819776-fd5e-4960-8620-1208614c71ec",
+      "name": "Kavin Prashanth",
+      "phone": "9363685326",
+      "planName": "General - 1 Month",
+      "start": "2026-10-01",
+      "expiry": "2026-11-01",
+      "fee": 1500,
+      "createdAt": "2026-10-12T15:55:04.241Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "a1db458a-80b8-4307-afdb-b3fe7df6f627"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ453",
+      "legacyId": "6df526ce-93b8-454b-89d5-e3e06184b6da",
+      "name": "Satish Kumar",
+      "phone": "8807333050",
+      "planName": "General - 3 Months",
+      "start": "2026-10-01",
+      "expiry": "2027-01-01",
+      "fee": 4000,
+      "createdAt": "2026-10-12T15:56:18.641Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "b800a9e0-dfea-4dd1-94f5-1f36f09464f6"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ454",
+      "legacyId": "78be0e80-1e5b-4b75-97f3-056382303d81",
+      "name": "Deepak",
+      "phone": "9842814332",
+      "planName": "College - 1 Month",
+      "start": "2026-08-22",
+      "expiry": "2026-09-22",
+      "fee": 1200,
+      "createdAt": "2026-10-12T15:57:51.817Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "b4102108-374a-4037-965e-0ceb1edfed89"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ454",
+      "legacyId": "2a55592e-ef2d-4ee5-80af-36e674d8d028",
+      "name": "Deepak",
+      "phone": "9842814332",
+      "planName": "College - 1 Month",
+      "start": "2026-07-22",
+      "expiry": "2026-08-22",
+      "fee": 1200,
+      "createdAt": "2026-10-13T13:07:32.431Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "70d5248e-d70f-414b-9b51-ebcdaab30fcf"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ455",
+      "legacyId": "58cbdfb2-09ba-4809-9724-2e996feaba38",
+      "name": "Sivapr asatha",
+      "phone": "6379817264",
+      "planName": "College - 1 Month",
+      "start": "2026-10-01",
+      "expiry": "2026-11-01",
+      "fee": 1200,
+      "createdAt": "2026-10-12T18:06:38.788Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "1c175d32-702f-41a4-90b6-2bd1ff41c7cc"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ455",
+      "legacyId": "336ca76b-5f2b-4bce-b2d4-85d2e9753877",
+      "name": "Sivapr asatha",
+      "phone": "6379817264",
+      "planName": "College - 1 Month",
+      "start": "2026-11-01",
+      "expiry": "2026-12-01",
+      "fee": 1200,
+      "createdAt": "2026-11-11T20:09:47.944Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ456",
+      "legacyId": "6ba3169e-5f5e-4433-be59-78c31b8f7bd2",
+      "name": "Monau nayk",
+      "phone": "6380081866",
+      "planName": "General - 1 Month",
+      "start": "2026-10-01",
+      "expiry": "2026-11-01",
+      "fee": 1500,
+      "createdAt": "2026-10-12T18:07:46.252Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "aa87a24b-eba9-40fd-9dea-d599b6fe5390"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ457",
+      "legacyId": "5cd5eb58-e46b-447c-9a82-be3c049577b2",
+      "name": "Ramesh",
+      "phone": "7019749433",
+      "planName": "General - 3 Months",
+      "start": "2026-10-02",
+      "expiry": "2027-01-02",
+      "fee": 4000,
+      "createdAt": "2026-10-12T18:11:06.956Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "0a5c3f72-f08d-457d-9cdf-8281fb121e0a"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ458",
+      "legacyId": "b56611ce-4a8e-4cc4-af31-ce03c737f1a3",
+      "name": "Madhesh",
+      "phone": "6383082594",
+      "planName": "College - 1 Month",
+      "start": "2026-10-03",
+      "expiry": "2026-11-03",
+      "fee": 1200,
+      "createdAt": "2026-10-12T18:15:03.548Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "dd24f78f-8543-4976-a457-9f4b1f0864dd",
+        "e8be2635-b16a-401b-88b5-239018863e58"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ459",
+      "legacyId": "c2bd594b-c40c-4990-9ff9-f3d55399515a",
+      "name": "Mahalakshmi",
+      "phone": "8870419767",
+      "planName": "General - 1 Month",
+      "start": "2026-10-03",
+      "expiry": "2026-11-03",
+      "fee": 1500,
+      "createdAt": "2026-10-12T18:16:57.324Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "d90f32ce-0456-4462-90d9-10a7fa832bf5"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ460",
+      "legacyId": "3a28f243-53f2-4aff-8666-ba2994dab10e",
+      "name": "Saran",
+      "phone": "9600499471",
+      "planName": "General - 1 Month",
+      "start": "2026-09-29",
+      "expiry": "2026-10-29",
+      "fee": 1500,
+      "createdAt": "2026-10-12T18:18:11.348Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "29e127a8-bfea-4d3d-b598-94f8c1a2393c"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ460",
+      "legacyId": "87011891-8e63-4a09-9b9a-63fb8e7623d6",
+      "name": "Saran",
+      "phone": "9600499471",
+      "planName": "General - 1 Month",
+      "start": "2026-08-28",
+      "expiry": "2026-09-28",
+      "fee": 1500,
+      "createdAt": "2026-10-12T22:27:40.517Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "04be8f83-f2d5-450b-bf5e-045773ca3bea"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ460",
+      "legacyId": "7c9a45e3-b47b-4b0f-9738-4eb0abc1f47d",
+      "name": "Saran",
+      "phone": "9600499471",
+      "planName": "General - 1 Month",
+      "start": "2026-07-29",
+      "expiry": "2026-08-29",
+      "fee": 1500,
+      "createdAt": "2026-10-13T11:14:47.224Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "e83d2002-2136-43ba-bc25-7122a71bfd70"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ461",
+      "legacyId": "45c894e2-5fd9-439a-bb21-885670559b2c",
+      "name": "Raj",
+      "phone": "6380332467",
+      "planName": "General - 1 Month",
+      "start": "2026-10-05",
+      "expiry": "2026-11-05",
+      "fee": 1500,
+      "createdAt": "2026-10-12T18:20:38.708Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "a7890efe-79a0-4280-b15c-d914beb1060d"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ462",
+      "legacyId": "b1ad2191-1db3-406b-9f0a-9c3ab0b443b7",
+      "name": "Jai Sabari",
+      "phone": "9047165756",
+      "planName": "School - 1 Month",
+      "start": "2026-10-05",
+      "expiry": "2026-11-05",
+      "fee": 1000,
+      "createdAt": "2026-10-12T18:22:37.636Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "b06550d9-d561-4840-8729-fe0fc7e67cf8"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ462",
+      "legacyId": "932c3409-4f42-4797-84d3-d07a97b50f1f",
+      "name": "Jai Sabari",
+      "phone": "9047165756",
+      "planName": "School - 1 Month",
+      "start": "2026-11-05",
+      "expiry": "2026-12-05",
+      "fee": 1000,
+      "createdAt": "2026-11-11T18:53:25.722Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ463",
+      "legacyId": "a23ec00f-fca6-48e4-be5d-f2afc2c3a71e",
+      "name": "Roshan fiyas",
+      "phone": "6374376210",
+      "planName": "College - 1 Month",
+      "start": "2026-10-01",
+      "expiry": "2026-11-01",
+      "fee": 1200,
+      "createdAt": "2026-10-12T18:24:41.741Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "800f5bf8-fafa-4a44-8e2f-80d93a43acb3"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ463",
+      "legacyId": "e5bd9e23-5ece-4952-acfd-5a60b685944e",
+      "name": "Roshan",
+      "phone": "6374376210",
+      "planName": "College - 1 Month",
+      "start": "2026-09-01",
+      "expiry": "2026-10-01",
+      "fee": 1200,
+      "createdAt": "2026-10-12T20:17:57.406Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "18d9acc7-c28c-4ce1-b904-3855cbc8ce53"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ463",
+      "legacyId": "1ddd62b7-13c2-4258-9b8a-da0957912ee4",
+      "name": "Roshan",
+      "phone": "6374376210",
+      "planName": "College - 1 Month",
+      "start": "2026-08-01",
+      "expiry": "2026-09-01",
+      "fee": 1200,
+      "createdAt": "2026-10-13T10:51:13.320Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "74ec8cc5-dbcb-445f-a814-dbbd5dacb848"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ464",
+      "legacyId": "0cc4eb53-ecc1-4469-9e86-c077aa409181",
+      "name": "BHARATHI",
+      "phone": "8925241255",
+      "planName": "General - 1 Month",
+      "start": "2026-10-08",
+      "expiry": "2026-11-08",
+      "fee": 1500,
+      "createdAt": "2026-10-12T18:26:16.268Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "c38c96f7-f130-4630-8605-c5cc1a00d42c"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ465",
+      "legacyId": "c4969301-7188-4128-ae70-2e9eab749b68",
+      "name": "Prakash",
+      "phone": "8524813243",
+      "planName": "General - 1 Month",
+      "start": "2026-10-07",
+      "expiry": "2026-11-07",
+      "fee": 1500,
+      "createdAt": "2026-10-12T18:27:03.556Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "aa305427-2fd7-42bf-971a-be0b7e05c7be"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ466",
+      "legacyId": "dc91b1f0-4217-4df1-bdad-ce740478b3db",
+      "name": "Sathish",
+      "phone": "9787306016",
+      "planName": "General - 1 Month",
+      "start": "2026-10-07",
+      "expiry": "2026-11-07",
+      "fee": 1500,
+      "createdAt": "2026-10-12T18:27:50.436Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "b95e866f-6728-4991-9cea-6aa958e2722f",
+        "c0a05159-b177-468b-89e4-f0112ac96c3e"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ467",
+      "legacyId": "342b22f0-a132-49af-aa3a-eadd8f1211af",
+      "name": "Sahul",
+      "phone": "9750024054 ",
+      "planName": "General - 1 Month",
+      "start": "2026-10-07",
+      "expiry": "2026-11-07",
+      "fee": 1500,
+      "createdAt": "2026-10-12T18:28:54.860Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "3de5bfc0-d7fa-486d-863b-fd15f4fbddf0"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ468",
+      "legacyId": "677a118e-f31d-4639-9045-2937b065e0e0",
+      "name": "Mugamathu aslam",
+      "phone": "9345777369 ",
+      "planName": "General - 1 Month",
+      "start": "2026-10-07",
+      "expiry": "2026-11-07",
+      "fee": 1500,
+      "createdAt": "2026-10-12T18:30:43.436Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "e5b729fc-354b-4d89-b307-27538417c930"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ469",
+      "legacyId": "dfdc9c4d-6a72-4232-9314-af4821b91e78",
+      "name": "Mallaeesh waran",
+      "phone": "9361629338",
+      "planName": "School - 1 Month",
+      "start": "2026-08-20",
+      "expiry": "2026-09-20",
+      "fee": 1000,
+      "createdAt": "2026-10-12T20:13:17.510Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "2a35c260-e183-4a50-89e8-6b5a1dbc2982"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ469",
+      "legacyId": "42931929-89bd-4491-8821-30844eb9181c",
+      "name": "Mallaeesh waran",
+      "phone": "9361629338",
+      "planName": "School - 1 Month",
+      "start": "2026-09-20",
+      "expiry": "2026-10-20",
+      "fee": 1000,
+      "createdAt": "2026-10-13T07:19:50.375Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "f7eff32c-3e88-4e47-ad5d-7a3093f87b7d"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ469",
+      "legacyId": "ef74c150-75bd-433a-9acb-7fce36c718b2",
+      "name": "Mallaeesh waran",
+      "phone": "9361629338",
+      "planName": "College - 1 Month",
+      "start": "2026-11-10",
+      "expiry": "2026-12-10",
+      "fee": 1200,
+      "createdAt": "2026-11-11T20:23:49.016Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ470",
+      "legacyId": "5d4a747e-1025-48c5-b28b-96065d544dfa",
+      "name": "Srihari",
+      "phone": "8248120911",
+      "planName": "School - 1 Month",
+      "start": "2026-09-01",
+      "expiry": "2026-10-01",
+      "fee": 1000,
+      "createdAt": "2026-10-12T20:16:18.486Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "07618957-b59f-4560-8253-8e3a8e5720e2"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ471",
+      "legacyId": "49010a25-e621-44fe-8467-2d64ef2dd5d6",
+      "name": "Praveen Kumar",
+      "phone": "7708985843",
+      "planName": "General - 12 Months",
+      "start": "2026-08-11",
+      "expiry": "2027-08-11",
+      "fee": 10000,
+      "createdAt": "2026-10-12T20:22:00.422Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "693b8525-3013-4964-9d0f-3f5dc912febf"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ472",
+      "legacyId": "aaf46f5d-61f2-4f40-b41a-f095795ed0a3",
+      "name": "Harish kumar",
+      "phone": "7094836178",
+      "planName": "General - 1 Month",
+      "start": "2026-09-01",
+      "expiry": "2026-10-01",
+      "fee": 1500,
+      "createdAt": "2026-10-12T20:25:32.558Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "ebd92194-dd04-4a8c-9ed8-fc6067a06b5e"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ473",
+      "legacyId": "48ac41af-e32c-4889-b761-ff655932e4e9",
+      "name": "Bala",
+      "phone": "9524645932",
+      "planName": "Personal Training - 3 Months",
+      "start": "2026-09-01",
+      "expiry": "2026-12-01",
+      "fee": 12000,
+      "createdAt": "2026-10-12T20:28:22.373Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "528f0778-f06a-423d-864a-86d70bd561a9",
+        "756e60fc-8589-4d13-ab86-801ce5270e95"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ473",
+      "legacyId": "3b5929b9-7e5f-4d9e-b13d-860663583a59",
+      "name": "Bala",
+      "phone": "9524645932",
+      "planName": "General - 3 Months",
+      "start": "2026-09-01",
+      "expiry": "2026-12-01",
+      "fee": 4000,
+      "createdAt": "2026-10-12T20:28:38.085Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "a03d954e-8464-4048-880d-a080e7abe2f5"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ474",
+      "legacyId": "0a6e4b4f-64f6-43a8-8344-76e637ba6266",
+      "name": "Munna",
+      "phone": "7305699593",
+      "planName": "General - 3 Months",
+      "start": "2026-09-01",
+      "expiry": "2026-12-01",
+      "fee": 4000,
+      "createdAt": "2026-10-12T20:31:43.157Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "303d6af6-76b5-49a3-88d0-bc12b0618316"
+      ],
+      "preservedDuesClosureRefs": [
+        "a7aa27fd-7285-4f44-9556-fba52cc84609"
+      ]
+    },
+    {
+      "permanentMemberId": "BENZ475",
+      "legacyId": "007a1b0a-bc18-4c3d-aa65-2704688afa1b",
+      "name": "Suresh babu",
+      "phone": "8778431121",
+      "planName": "General - 1 Month",
+      "start": "2026-09-02",
+      "expiry": "2026-10-02",
+      "fee": 1500,
+      "createdAt": "2026-10-12T20:34:01.541Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "af85b9fb-d53b-462f-aa7a-57dbfe5d0c67"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ476",
+      "legacyId": "115fe99b-e469-402a-9bf0-84e0f2cced33",
+      "name": "Sutha",
+      "phone": "9345135116",
+      "planName": "General - 1 Month",
+      "start": "2026-09-02",
+      "expiry": "2026-10-02",
+      "fee": 1500,
+      "createdAt": "2026-10-12T20:53:12.037Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "c2dcbf8b-3a4e-4390-9a54-803547aa9f0a"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ477",
+      "legacyId": "c64fdd0a-e2f2-43c0-bd2a-2f5e536c9eca",
+      "name": "Niranjani",
+      "phone": "9344984377",
+      "planName": "General - 1 Month",
+      "start": "2026-09-02",
+      "expiry": "2026-10-02",
+      "fee": 1500,
+      "createdAt": "2026-10-12T20:54:13.765Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "fea28557-d2d2-4c94-be2b-7ae6be051acd"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ478",
+      "legacyId": "bfe694f8-78eb-48ff-a6f6-429a24a03573",
+      "name": "Pragadeesh",
+      "phone": "7708715258",
+      "planName": "College - 1 Month",
+      "start": "2026-09-03",
+      "expiry": "2026-10-03",
+      "fee": 1200,
+      "createdAt": "2026-10-12T20:55:15.669Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "b233cf3d-bc9b-498f-8675-e16d2bed576a"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ479",
+      "legacyId": "d1474303-4d9a-42fc-91e3-48ffc28863b1",
+      "name": "Sahana",
+      "phone": "8754849998",
+      "planName": "PT 12 session",
+      "start": "2026-09-04",
+      "expiry": "2026-10-04",
+      "fee": 3000,
+      "createdAt": "2026-10-12T20:56:55.189Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "67ca2c6a-1177-4297-a890-d317921cad48"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ479",
+      "legacyId": "930af93d-8ccf-436f-ab0c-6003fa4dddf5",
+      "name": "Sahana",
+      "phone": "8754849998",
+      "planName": "General - 1 Month",
+      "start": "2026-09-04",
+      "expiry": "2026-10-04",
+      "fee": 1500,
+      "createdAt": "2026-10-12T20:57:30.709Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "bdcffd2a-738d-4a9f-9301-9fc57c07b3c2"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ479",
+      "legacyId": "e89a78e6-aed5-4774-a7cf-0d9bb1125e72",
+      "name": "Sahana",
+      "phone": "8754849998",
+      "planName": "General - 1 Month",
+      "start": "2026-10-05",
+      "expiry": "2026-11-05",
+      "fee": 1500,
+      "createdAt": "2026-10-12T21:06:55.796Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "2ab73cbd-4d4d-482e-a7b6-b68f2a29eaf0"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ480",
+      "legacyId": "9fc80740-ff6a-4e73-b3ac-81128104f848",
+      "name": "Dharaneesh",
+      "phone": "6385287719",
+      "planName": "College - 1 Month",
+      "start": "2026-09-04",
+      "expiry": "2026-10-04",
+      "fee": 1200,
+      "createdAt": "2026-10-12T20:58:34.661Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "75c09c11-47de-4a63-a5db-2d6f8c147aab"
+      ],
+      "preservedDuesClosureRefs": [
+        "504ba44b-846e-4c7a-8a07-bab2b0a5b671"
+      ]
+    },
+    {
+      "permanentMemberId": "BENZ481",
+      "legacyId": "1501e9b3-d45b-4ea6-9e3a-44906561070d",
+      "name": "Hema",
+      "phone": "0000000012",
+      "planName": "General - 3 Months",
+      "start": "2026-09-07",
+      "expiry": "2026-12-07",
+      "fee": 4000,
+      "createdAt": "2026-10-12T21:00:47.341Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "3cee8302-2e43-40b6-a079-973d60e2177a"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ482",
+      "legacyId": "64210bbf-7aa0-43ee-9b56-2a095d01c03f",
+      "name": "Siddiqu",
+      "phone": "8610327610",
+      "planName": "General - 1 Month",
+      "start": "2026-09-07",
+      "expiry": "2026-10-07",
+      "fee": 1500,
+      "createdAt": "2026-10-12T21:03:46.836Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "aae13c0b-6f26-49f5-94b5-4a3a60ea8bff"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ482",
+      "legacyId": "1879d35f-e3b9-404a-8531-25e7b05b8864",
+      "name": "Siddiqu",
+      "phone": "8610327610",
+      "planName": "General - 1 Month",
+      "start": "2026-08-07",
+      "expiry": "2026-09-07",
+      "fee": 1500,
+      "createdAt": "2026-10-13T12:51:27.863Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "39efbdc1-ff20-4595-8728-1431adb6be32"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ482",
+      "legacyId": "2c590f9a-a70b-4b7f-92a4-1bc5309d5790",
+      "name": "Siddiqu",
+      "phone": "8610327610",
+      "planName": "General - 1 Month",
+      "start": "2026-10-07",
+      "expiry": "2026-11-07",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:48:32.014Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "2a602a78-fe17-48bc-add2-83091bf4793f"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ483",
+      "legacyId": "7ba347df-6968-4889-ba1d-82ae9d2fb73a",
+      "name": "Tirupati",
+      "phone": "9943358061",
+      "planName": "General - 12 Months",
+      "start": "2026-09-08",
+      "expiry": "2027-09-08",
+      "fee": 10000,
+      "createdAt": "2026-10-12T21:04:41.884Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "51240d71-d577-44a2-9d7f-8fca65a5a5fd",
+        "97a8b4fb-b5ac-4326-96ee-9b60d8cd2e3b",
+        "f279f3fc-f7e5-43d3-99bf-c1ad5e15bc57"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ484",
+      "legacyId": "67dfa853-8081-4f6c-b379-bc3c065ba8f8",
+      "name": "Moorthi",
+      "phone": "8248610121",
+      "planName": "Personal Training - 3 Months",
+      "start": "2026-09-09",
+      "expiry": "2026-12-09",
+      "fee": 12000,
+      "createdAt": "2026-10-12T21:32:18.439Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "4e178b96-4c6a-43cb-98b4-06433d2fe241"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ484",
+      "legacyId": "a2a69946-a2a3-4d98-a67b-b0d47effcdf6",
+      "name": "Moorthi",
+      "phone": "8248610121",
+      "planName": "General - 12 Months",
+      "start": "2026-09-09",
+      "expiry": "2027-09-09",
+      "fee": 10000,
+      "createdAt": "2026-10-12T21:32:37.279Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "69d8debd-5305-4605-be5a-6b074941cc50"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ485",
+      "legacyId": "45881963-957a-4ce8-b19c-7e40bb1f2ca4",
+      "name": "Barkavi",
+      "phone": "8220281871",
+      "planName": "General - 1 Month",
+      "start": "2026-09-09",
+      "expiry": "2026-10-09",
+      "fee": 1500,
+      "createdAt": "2026-10-12T22:26:55.150Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "04553cd3-772d-46a4-8bcb-8d5e1560faaf"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ485",
+      "legacyId": "c5bd072b-26ad-4c2c-b34a-0e94b5be94ef",
+      "name": "Barkavi",
+      "phone": "8220281871",
+      "planName": "General - 1 Month",
+      "start": "2026-10-10",
+      "expiry": "2026-11-10",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:57:11.447Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "2d1808a5-52d9-4767-bcc7-afbcbf5bb5d9"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ486",
+      "legacyId": "4d6015ee-d9fd-4667-b68b-d9d438580c67",
+      "name": "Lokesh",
+      "phone": "0000000014",
+      "planName": "General - 1 Month",
+      "start": "2026-09-09",
+      "expiry": "2026-10-09",
+      "fee": 1500,
+      "createdAt": "2026-10-12T22:30:27.749Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "a6a6c2d9-ab56-415d-bc5c-f6d5ce124504"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ487",
+      "legacyId": "53d85cac-7569-4d53-9e06-8a432640b7c6",
+      "name": "Vel mani",
+      "phone": "6374126399",
+      "planName": "General - 1 Month",
+      "start": "2026-09-09",
+      "expiry": "2026-10-09",
+      "fee": 1500,
+      "createdAt": "2026-10-12T22:31:31.565Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "d44dc640-ce4d-4d9f-b66d-b7dedcdf4150"
+      ],
+      "preservedDuesClosureRefs": [
+        "45cc349c-d5cb-4379-bf7f-cc28781c29fb"
+      ]
+    },
+    {
+      "permanentMemberId": "BENZ488",
+      "legacyId": "12606ceb-6c33-4c9a-b656-5b9fc18278b6",
+      "name": "Vetrival",
+      "phone": "9524672377",
+      "planName": "General - 1 Month",
+      "start": "2026-09-10",
+      "expiry": "2026-10-10",
+      "fee": 1500,
+      "createdAt": "2026-10-12T22:32:51.005Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "18c0a0ae-6758-45a8-beda-f4e0c4313d76"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ488",
+      "legacyId": "bc813788-c99e-4a54-b3a9-580c86a4f32e",
+      "name": "Vetri",
+      "phone": "9524672377",
+      "planName": "General - 1 Month",
+      "start": "2026-08-07",
+      "expiry": "2026-09-07",
+      "fee": 1500,
+      "createdAt": "2026-10-13T11:03:10.953Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "670f36aa-da6e-4dbb-aeec-530ec34d7ca6"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ488",
+      "legacyId": "d7abd131-4461-423b-977d-ca22c5df28aa",
+      "name": "Vetrivel",
+      "phone": "9524672377",
+      "planName": "General - 1 Month",
+      "start": "2026-10-10",
+      "expiry": "2026-11-10",
+      "fee": 1500,
+      "createdAt": "2026-10-13T14:20:19.118Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "383017a7-d7d7-4656-98d4-9398279b6672"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ489",
+      "legacyId": "5c86b6cc-449b-46a9-a3ad-94d635cd8ac4",
+      "name": "Raja",
+      "phone": "0000000011",
+      "planName": "School - 1 Month",
+      "start": "2026-09-10",
+      "expiry": "2026-10-10",
+      "fee": 1000,
+      "createdAt": "2026-10-12T22:33:41.365Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "1ada4b05-b7f6-4b7f-a216-9762fb17011b"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ490",
+      "legacyId": "238d8ec0-4705-4ba8-a16c-bfa05b2a3b0b",
+      "name": "Karthik",
+      "phone": "9042417298",
+      "planName": "School - 1 Month",
+      "start": "2026-09-10",
+      "expiry": "2026-10-10",
+      "fee": 1000,
+      "createdAt": "2026-10-12T22:34:38.525Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "4dbd4266-76e0-4471-a345-950dcf5ef7fb"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ491",
+      "legacyId": "97493ce7-15ad-4b2d-9080-ae6340c59910",
+      "name": "Dharan",
+      "phone": "8248043791",
+      "planName": "School - 1 Month",
+      "start": "2026-09-10",
+      "expiry": "2026-10-10",
+      "fee": 1000,
+      "createdAt": "2026-10-12T22:36:14.029Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "ad3d8d0d-68d2-487c-a3ac-31f974ace173"
+      ],
+      "preservedDuesClosureRefs": [
+        "02d1a7da-50fe-4240-b491-2546f2d7d9a5"
+      ]
+    },
+    {
+      "permanentMemberId": "BENZ491",
+      "legacyId": "62f70bc5-b89a-4ac1-b2b7-51d02ac8a47b",
+      "name": "Dharan",
+      "phone": "8248043791",
+      "planName": "School - 1 Month",
+      "start": "2026-10-10",
+      "expiry": "2026-11-10",
+      "fee": 1000,
+      "createdAt": "2026-10-13T14:08:02.494Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "cc91bdab-5c63-4f37-8977-1f9ab520f2e1"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ492",
+      "legacyId": "95bd7319-10dd-4e55-b671-04bd4b87de82",
+      "name": "Divahair",
+      "phone": "9976139623",
+      "planName": "School - 1 Month",
+      "start": "2026-09-10",
+      "expiry": "2026-10-10",
+      "fee": 1000,
+      "createdAt": "2026-10-12T22:37:14.221Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "b8108190-d246-4f14-9f57-3bda44edbd89"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ492",
+      "legacyId": "2af9c218-2fa5-4c4e-b1a0-e3408480a0ba",
+      "name": "Divahar",
+      "phone": "9976139623",
+      "planName": "School - 1 Month",
+      "start": "2026-11-10",
+      "expiry": "2026-12-10",
+      "fee": 1000,
+      "createdAt": "2026-11-11T20:24:54.576Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ493",
+      "legacyId": "9cf91136-ccae-4800-94a3-6598343d1295",
+      "name": "Mohan",
+      "phone": "6379399223",
+      "planName": "College - 1 Month",
+      "start": "2026-09-11",
+      "expiry": "2026-10-11",
+      "fee": 1200,
+      "createdAt": "2026-10-13T06:52:45.695Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "a9ca87b7-fe53-48c7-93cc-ed73ee60b52a"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ494",
+      "legacyId": "82adc95e-fae3-4300-88fa-6424a81b1ceb",
+      "name": "Mohan",
+      "phone": "6374068556",
+      "planName": "School - 1 Month",
+      "start": "2026-09-10",
+      "expiry": "2026-10-10",
+      "fee": 1000,
+      "createdAt": "2026-10-13T06:55:33.935Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "d9c8f7d5-8514-4eec-866e-5e9580639ee0"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ494",
+      "legacyId": "b67b0062-b010-40d9-973f-fe2be9a377d6",
+      "name": "Mohan",
+      "phone": "6374068556",
+      "planName": "School - 1 Month",
+      "start": "2026-10-10",
+      "expiry": "2026-11-10",
+      "fee": 1000,
+      "createdAt": "2026-10-13T13:50:44.223Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "7ca56ba0-b839-4162-a726-086b778610a4"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ495",
+      "legacyId": "79c65364-1194-459d-b516-f41b9e453b91",
+      "name": "Jagadishwaran",
+      "phone": "6383202688",
+      "planName": "General - 12 Months",
+      "start": "2026-09-15",
+      "expiry": "2027-09-15",
+      "fee": 10000,
+      "createdAt": "2026-10-13T06:56:27.583Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "06194fee-0caa-459e-af7e-ff599de9867e"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ496",
+      "legacyId": "439a5cad-a69f-472e-a31f-ed0fb58f391e",
+      "name": "Ranjith",
+      "phone": "7094496758",
+      "planName": "General - 3 Months",
+      "start": "2026-09-15",
+      "expiry": "2026-12-15",
+      "fee": 4000,
+      "createdAt": "2026-10-13T06:59:25.438Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "099e8c44-1b48-4ea0-9116-c04224c075a9"
+      ],
+      "preservedDuesClosureRefs": [
+        "72ee33b9-50a2-48ce-94be-8ddc2bbf09a9"
+      ]
+    },
+    {
+      "permanentMemberId": "BENZ497",
+      "legacyId": "c0762818-1f4a-44e1-9cd8-afd845555ef4",
+      "name": "Vicky",
+      "phone": "6374143803",
+      "planName": "General - 1 Month",
+      "start": "2026-09-15",
+      "expiry": "2026-10-15",
+      "fee": 1500,
+      "createdAt": "2026-10-13T07:00:13.519Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "50acfcc4-09c5-4065-a7e7-caa1d477fb8a"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ497",
+      "legacyId": "7d601fe9-923f-4e2c-815a-741c3ea19688",
+      "name": "Vicky",
+      "phone": "6374143803",
+      "planName": "General - 1 Month",
+      "start": "2026-10-15",
+      "expiry": "2026-11-15",
+      "fee": 1500,
+      "createdAt": "2026-10-27T17:47:14.472Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "3ff67bfc-6867-41cd-bace-7233bd4cdcae",
+        "c366c52b-a511-48dd-8941-5497921060ff"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ498",
+      "legacyId": "6a803b1b-4936-4886-9aab-7e6c68584fc5",
+      "name": "Surya",
+      "phone": "0000000015",
+      "planName": "General - 1 Month",
+      "start": "2026-09-16",
+      "expiry": "2026-10-16",
+      "fee": 1500,
+      "createdAt": "2026-10-13T07:01:11.406Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "a0c4d19a-d6cb-4887-86c7-6a30c1c18d74"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ499",
+      "legacyId": "ef480f96-8bf8-4165-8c23-7e4315b44d44",
+      "name": "Ganesan",
+      "phone": "9344351457",
+      "planName": "General - 1 Month",
+      "start": "2026-09-16",
+      "expiry": "2026-10-16",
+      "fee": 1500,
+      "createdAt": "2026-10-13T07:02:23.478Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "ba25e431-cbde-4113-9bd1-312808928885"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ500",
+      "legacyId": "2564c545-093b-4372-87f3-f6d86c6e1c21",
+      "name": "Sabarishwaran",
+      "phone": "9344290700",
+      "planName": "General - 1 Month",
+      "start": "2026-09-16",
+      "expiry": "2026-10-16",
+      "fee": 1500,
+      "createdAt": "2026-10-13T07:03:13.430Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "50692938-23fb-48da-99a4-62960dedbe0d"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ501",
+      "legacyId": "ee572925-6b33-41ed-a011-c85ded096c83",
+      "name": "Ravi",
+      "phone": "0000000016",
+      "planName": "General - 1 Month",
+      "start": "2026-09-17",
+      "expiry": "2026-10-17",
+      "fee": 1500,
+      "createdAt": "2026-10-13T07:03:53.231Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "7d574deb-ff45-477b-8806-50d654473620"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ502",
+      "legacyId": "3d4ea254-223a-41ad-a79c-38ad8d3fbe37",
+      "name": "Vishal",
+      "phone": "8294571807",
+      "planName": "General - 1 Month",
+      "start": "2026-08-02",
+      "expiry": "2026-09-02",
+      "fee": 1500,
+      "createdAt": "2026-10-13T07:09:51.207Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "b8b75dcb-5525-45b0-911f-79de8e0d3b31"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ502",
+      "legacyId": "25134ab3-84b7-4afa-b77d-2b8a8a8f5fb1",
+      "name": "Vishal",
+      "phone": "8294571807",
+      "planName": "General - 1 Month",
+      "start": "2026-07-02",
+      "expiry": "2026-08-02",
+      "fee": 1500,
+      "createdAt": "2026-10-13T12:34:39.248Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "87342d61-cd66-49b2-8a8a-74f579195d8f"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ502",
+      "legacyId": "76776722-c41c-45c6-bf8f-ca95a8ab33f5",
+      "name": "Vishal",
+      "phone": "8294571807",
+      "planName": "General - 1 Month",
+      "start": "2026-09-02",
+      "expiry": "2026-10-02",
+      "fee": 1500,
+      "createdAt": "2026-10-13T14:18:35.830Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "5ae63091-c0f1-4028-ae32-bdd794e2bcec"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ502",
+      "legacyId": "9e0390ff-ae84-4f3a-b8d4-60972137e0fc",
+      "name": "Vishal",
+      "phone": "8294571807",
+      "planName": "General - 1 Month",
+      "start": "2026-10-02",
+      "expiry": "2026-11-02",
+      "fee": 1500,
+      "createdAt": "2026-10-13T14:18:59.078Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "e014364c-9337-411e-a53f-c0c4e21ff26e"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ503",
+      "legacyId": "6f75c77f-1512-4c58-aad8-3c4298db262b",
+      "name": "Naresh",
+      "phone": "6201965798",
+      "planName": "General - 1 Month",
+      "start": "2026-09-17",
+      "expiry": "2026-10-17",
+      "fee": 1500,
+      "createdAt": "2026-10-13T07:10:39.183Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "2c397288-a78a-4cf6-9a5a-63ff9be47174"
+      ],
+      "preservedDuesClosureRefs": [
+        "356c5758-6402-46d1-93a7-c4955d0be90a"
+      ]
+    },
+    {
+      "permanentMemberId": "BENZ504",
+      "legacyId": "480e8e3d-12b6-4468-8487-50e37ebf583a",
+      "name": "Sourab",
+      "phone": "8610109251",
+      "planName": "General - 1 Month",
+      "start": "2026-09-17",
+      "expiry": "2026-10-17",
+      "fee": 1500,
+      "createdAt": "2026-10-13T07:14:35.022Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "75d69401-0f7f-4cc9-b371-4c06d00fc30b"
+      ],
+      "preservedDuesClosureRefs": [
+        "74e8e9a0-c2ef-49e0-8040-cad8baeb94da"
+      ]
+    },
+    {
+      "permanentMemberId": "BENZ505",
+      "legacyId": "06f03d8b-5456-45a4-85bc-e34dd5df2bba",
+      "name": "Prakash",
+      "phone": "7806961967",
+      "planName": "General - 1 Month",
+      "start": "2026-09-17",
+      "expiry": "2026-10-17",
+      "fee": 1500,
+      "createdAt": "2026-10-13T07:15:59.007Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [],
+      "preservedDuesClosureRefs": [
+        "71ff7c74-8ad1-4020-9380-1eaf1e6d807d"
+      ]
+    },
+    {
+      "permanentMemberId": "BENZ506",
+      "legacyId": "ee74dd1f-8fd2-46bc-bc73-d6510a3238e8",
+      "name": "Lokesh",
+      "phone": "6369650959",
+      "planName": "General - 1 Month",
+      "start": "2026-09-18",
+      "expiry": "2026-10-18",
+      "fee": 1500,
+      "createdAt": "2026-10-13T07:18:01.287Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "8cdf981c-5ddf-4c1d-9113-82f6f964b12a"
+      ],
+      "preservedDuesClosureRefs": [
+        "6c2f1e24-4547-41bc-a03c-06a9def96b36"
+      ]
+    },
+    {
+      "permanentMemberId": "BENZ507",
+      "legacyId": "45521671-aea4-4289-aa36-85a717c96e42",
+      "name": "Hema Chandran",
+      "phone": "8489597544",
+      "planName": "General - 1 Month",
+      "start": "2026-09-22",
+      "expiry": "2026-10-22",
+      "fee": 1500,
+      "createdAt": "2026-10-13T07:21:04.663Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "c777a369-0616-4cf6-bc7c-c883ba8a2352"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ508",
+      "legacyId": "ba854194-623f-4707-863c-447c18a8bcfb",
+      "name": "Harish",
+      "phone": "9506458793",
+      "planName": "General - 1 Month",
+      "start": "2026-09-22",
+      "expiry": "2026-10-22",
+      "fee": 1500,
+      "createdAt": "2026-10-13T07:21:59.095Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "db8ce18b-1066-4f10-8182-e56800445e04"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ509",
+      "legacyId": "62d35b41-1393-45a4-a9b0-1e163dc1dcd6",
+      "name": "Dinesh",
+      "phone": "9514983202",
+      "planName": "General - 1 Month",
+      "start": "2026-09-22",
+      "expiry": "2026-10-22",
+      "fee": 1500,
+      "createdAt": "2026-10-13T07:22:44.654Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "715470cb-7019-42a1-9f1c-ff8a9d839831"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ510",
+      "legacyId": "5462be96-3747-4646-ab6d-ae29a6ccab70",
+      "name": "Ram Pandiyan",
+      "phone": "7539989207",
+      "planName": "General - 1 Month",
+      "start": "2026-09-24",
+      "expiry": "2026-10-24",
+      "fee": 1500,
+      "createdAt": "2026-10-13T08:01:41.541Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "b04152cf-4bc5-490a-9d02-de3daf364038"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ511",
+      "legacyId": "4ee71e2d-69d6-4814-80e0-c69b91f52746",
+      "name": "Rithvik",
+      "phone": "7200980627",
+      "planName": "School - 1 Month",
+      "start": "2026-09-22",
+      "expiry": "2026-10-22",
+      "fee": 1000,
+      "createdAt": "2026-10-13T08:03:51.246Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "6bb461f6-1aed-4a1e-b5c7-9a02ec8ad5ce"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ511",
+      "legacyId": "c56d65c6-e822-4cdd-8771-f4876fac6679",
+      "name": "Rithvik",
+      "phone": "7200980627",
+      "planName": "General - 1 Month",
+      "start": "2026-08-21",
+      "expiry": "2026-09-21",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:06:21.383Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "d2e23cea-86f7-4c72-a03e-03cef9aa8ef8"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ512",
+      "legacyId": "bcc8c06b-6aa9-4c1a-9dbc-53917e670d71",
+      "name": "Raj Kumar",
+      "phone": "9025749672",
+      "planName": "College - 1 Month",
+      "start": "2026-09-29",
+      "expiry": "2026-10-29",
+      "fee": 1200,
+      "createdAt": "2026-10-13T08:05:22.150Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "05c44218-44e5-47dd-8eed-4dba03f5a5cd"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ513",
+      "legacyId": "ebec039a-04bc-4d18-b189-1998219fa0c3",
+      "name": "Ruban",
+      "phone": "7904739579",
+      "planName": "General - 1 Month",
+      "start": "2026-09-30",
+      "expiry": "2026-10-30",
+      "fee": 1500,
+      "createdAt": "2026-10-13T08:07:21.654Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "9d6c3be0-5264-45f7-89ad-5a5571e76d47"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ514",
+      "legacyId": "fb3af808-455a-48c8-bbfa-b86857ad124b",
+      "name": "Selva",
+      "phone": "9360195065",
+      "planName": "School - 1 Month",
+      "start": "2026-08-01",
+      "expiry": "2026-09-01",
+      "fee": 1000,
+      "createdAt": "2026-10-13T10:48:57.145Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "f5c5ebba-e6c0-48f7-b590-828f774fe48f"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ515",
+      "legacyId": "40a7b537-4acf-4b48-9200-513ee12d1fc7",
+      "name": "Sukesha",
+      "phone": "6369258369",
+      "planName": "General - 1 Month",
+      "start": "2026-08-03",
+      "expiry": "2026-09-03",
+      "fee": 1500,
+      "createdAt": "2026-10-13T10:53:50.881Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "cd94116f-92c7-476c-8f85-524610e80342"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ516",
+      "legacyId": "b6987278-47a5-4dd2-be16-30192d838472",
+      "name": "Vijaya",
+      "phone": "6390632539",
+      "planName": "General - 1 Month",
+      "start": "2026-08-05",
+      "expiry": "2026-09-05",
+      "fee": 1500,
+      "createdAt": "2026-10-13T10:55:18.713Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "7c290a42-aa1e-4a7d-b97b-a7f6c59c04f8"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ517",
+      "legacyId": "1d4194cb-950a-450b-9cca-a8662c08bdc1",
+      "name": "Akash",
+      "phone": "7904829868",
+      "planName": "College - 1 Month",
+      "start": "2026-08-08",
+      "expiry": "2026-09-08",
+      "fee": 1200,
+      "createdAt": "2026-10-13T10:56:55.329Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "dffc04d7-3831-4efe-98d3-b2cb8dd473b9"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ518",
+      "legacyId": "02d9c885-a79c-4db8-8813-238cf3cf55a2",
+      "name": "Kabilan",
+      "phone": "8189829275",
+      "planName": "College - 1 Month",
+      "start": "2026-08-03",
+      "expiry": "2026-09-03",
+      "fee": 1200,
+      "createdAt": "2026-10-13T10:58:05.817Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "21ba9271-d16d-4ae7-bbc1-ec3113c60121"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ519",
+      "legacyId": "bb2d96b0-4bb4-4493-bf2a-f42f3c10cd3c",
+      "name": "Santhosh",
+      "phone": "9626826340",
+      "planName": "General - 1 Month",
+      "start": "2026-08-04",
+      "expiry": "2026-09-04",
+      "fee": 1500,
+      "createdAt": "2026-10-13T10:59:10.016Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "59ef730c-b7fd-495a-8c0c-e4f4bb5ddd84"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ520",
+      "legacyId": "83782395-1caa-4b63-8faf-6c1fcdad4b10",
+      "name": "Dharun",
+      "phone": "6379762921",
+      "planName": "General - 1 Month",
+      "start": "2026-08-06",
+      "expiry": "2026-09-06",
+      "fee": 1500,
+      "createdAt": "2026-10-13T11:00:05.809Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "20f4bb83-fd97-449d-a02b-d83c962b0af7"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ521",
+      "legacyId": "33a2ada8-5ccd-4d05-aa09-f6d00c7f8248",
+      "name": "Sri lega",
+      "phone": "9363598749",
+      "planName": "College - 3 Months",
+      "start": "2026-07-01",
+      "expiry": "2026-10-01",
+      "fee": 3000,
+      "createdAt": "2026-10-13T11:05:20.193Z",
+      "source": "current_firestore",
+      "sourceDatesBeforeOwnerCorrection": {
+        "start": "2026-08-01",
+        "expiry": "2026-11-01"
+      },
+      "ownerConfirmedDateCorrection": true,
+      "preservedPaymentRefs": [
+        "0386ccf6-591c-4dc7-ac0d-f43a931736f0"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ521",
+      "legacyId": "dfcd79b6-ef77-40ea-afe2-8e39e1359044",
+      "name": "Sri lega",
+      "phone": "9363598749",
+      "planName": "College - 12 Months",
+      "start": "2026-10-01",
+      "expiry": "2027-10-01",
+      "fee": 9000,
+      "createdAt": "2026-10-14T14:01:46.521Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "2e59f146-8832-4ede-a5aa-db4c27f34f35"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ522",
+      "legacyId": "29c6af11-9f4d-4b7f-bcc7-500741bd9fe6",
+      "name": "Divahar",
+      "phone": "9487612650",
+      "planName": "School - 1 Month",
+      "start": "2026-08-07",
+      "expiry": "2026-09-07",
+      "fee": 1000,
+      "createdAt": "2026-10-13T11:13:20.881Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "8cb8bd1f-72db-4f0c-8525-57f8e5092287"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ523",
+      "legacyId": "73b0eb1f-7957-473b-8522-17bc66153d16",
+      "name": "Srihari",
+      "phone": "9487612650",
+      "planName": "School - 1 Month",
+      "start": "2026-08-08",
+      "expiry": "2026-09-08",
+      "fee": 1000,
+      "createdAt": "2026-10-13T12:30:49.016Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "30031d61-916c-4236-b1e0-0fab7553a886"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ524",
+      "legacyId": "42b5b5ed-f4de-4eca-90f7-c888e6968008",
+      "name": "Guna",
+      "phone": "6374592906",
+      "planName": "Guna 5 days",
+      "start": "2026-08-08",
+      "expiry": "2026-09-08",
+      "fee": 500,
+      "createdAt": "2026-10-13T12:31:46.128Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "ffe7dce8-f144-4426-bd23-ba614f322f17"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ524",
+      "legacyId": "214a526a-67ed-4d6e-8e8e-e839ad5c7fc7",
+      "name": "Guna",
+      "phone": "6374592906",
+      "planName": "Guna 5 days",
+      "start": "2026-09-03",
+      "expiry": "2026-10-03",
+      "fee": 500,
+      "createdAt": "2026-10-13T13:22:21.919Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "2ba5b6b2-5986-443c-b2e9-e6e8035d1dd9"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ525",
+      "legacyId": "e96960b6-d8be-4316-9f5a-0dfac9ab9286",
+      "name": "Barathi",
+      "phone": "9080459880",
+      "planName": "General - 1 Month",
+      "start": "2026-08-06",
+      "expiry": "2026-09-06",
+      "fee": 1500,
+      "createdAt": "2026-10-13T12:32:50.207Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "f43eeb9e-8610-46c3-a300-12baf247ac56"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ526",
+      "legacyId": "4bc53ac3-b507-47fb-b9a6-7694c3a58c63",
+      "name": "Hari Haran",
+      "phone": "9629206936",
+      "planName": "School - 1 Month",
+      "start": "2026-08-01",
+      "expiry": "2026-09-01",
+      "fee": 1000,
+      "createdAt": "2026-10-13T12:33:41.543Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "022696a5-9e4e-4875-aadc-3cdd18fd374a"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ527",
+      "legacyId": "d1df270e-776c-4f2f-843e-d3b47a890063",
+      "name": "Deepa",
+      "phone": "8456809593",
+      "planName": "General - 1 Month",
+      "start": "2026-08-10",
+      "expiry": "2026-09-10",
+      "fee": 1500,
+      "createdAt": "2026-10-13T12:35:27.999Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "0d6470db-46b6-400e-8c82-8f0310934ad9"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ527",
+      "legacyId": "b0d9b328-d96e-4511-ae84-4a799e32452f",
+      "name": "Deepa",
+      "phone": "8456809593",
+      "planName": "General - 1 Month",
+      "start": "2026-10-20",
+      "expiry": "2026-11-20",
+      "fee": 1500,
+      "createdAt": "2026-10-27T17:04:47.530Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "b0ef318d-a384-45d0-a305-05d90a121c72"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ528",
+      "legacyId": "090d9e32-ae97-4cb8-807c-9e92e3147665",
+      "name": "Kathirvel",
+      "phone": "8825806101",
+      "planName": "General - 1 Month",
+      "start": "2026-08-10",
+      "expiry": "2026-09-10",
+      "fee": 1500,
+      "createdAt": "2026-10-13T12:49:51.719Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "a626cbd5-0262-4040-af79-4ed85044d9ae"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ529",
+      "legacyId": "ccf8a3a2-5445-4dbf-beb4-5b9d43586296",
+      "name": "Nithish",
+      "phone": "7530036970",
+      "planName": "General - 1 Month",
+      "start": "2026-08-11",
+      "expiry": "2026-09-11",
+      "fee": 1500,
+      "createdAt": "2026-10-13T12:50:54.543Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "123e16aa-de37-4c18-8d4a-d94b11cc2b84"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ530",
+      "legacyId": "58f8bc47-194a-4464-a33f-1a77c2f4e1bf",
+      "name": "Naveen",
+      "phone": "0000001116",
+      "planName": "General - 1 Month",
+      "start": "2026-08-12",
+      "expiry": "2026-09-12",
+      "fee": 1500,
+      "createdAt": "2026-10-13T12:52:46.087Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "dde9dd1d-b6f1-4c50-a778-0e58bef9a15d"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ531",
+      "legacyId": "72ad1fbc-c7bb-465b-852d-743fa8c7e6e0",
+      "name": "Varsha",
+      "phone": "0000000017",
+      "planName": "General - 1 Month",
+      "start": "2026-08-12",
+      "expiry": "2026-09-12",
+      "fee": 1500,
+      "createdAt": "2026-10-13T12:53:21.191Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "63a7d168-f22d-40fa-ab23-0dd0781eeb0b"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ532",
+      "legacyId": "d4efb45a-f12e-4f56-90aa-f599e1d0cb54",
+      "name": "Muthu Kishnan",
+      "phone": "0000000018",
+      "planName": "General - 1 Month",
+      "start": "2026-10-12",
+      "expiry": "2026-11-12",
+      "fee": 1500,
+      "createdAt": "2026-10-13T12:54:01.439Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "4c47fc26-39d2-4220-a66b-f5f2566fa12f"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ533",
+      "legacyId": "31aa19d3-986a-4258-9d95-2953a7a5be03",
+      "name": "Abinaya",
+      "phone": "6374955215",
+      "planName": "General - 3 Months",
+      "start": "2026-08-13",
+      "expiry": "2026-11-13",
+      "fee": 4000,
+      "createdAt": "2026-10-13T12:55:20.703Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "7b38c698-04c9-46a8-9cac-46625c49b780"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ534",
+      "legacyId": "a7ef2740-77d7-4695-bf32-3011c3fd5fa4",
+      "name": "Ananthi",
+      "phone": "8760405056",
+      "planName": "General - 1 Month",
+      "start": "2026-08-13",
+      "expiry": "2026-09-13",
+      "fee": 1500,
+      "createdAt": "2026-10-13T12:57:03.487Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "d26b718a-1efb-42bc-a4aa-ada92eaca40f"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ535",
+      "legacyId": "d4537c39-a2d9-45a7-8278-833a2815bd57",
+      "name": "Nithish",
+      "phone": "7708501407",
+      "planName": "General - 1 Month",
+      "start": "2026-08-13",
+      "expiry": "2026-09-13",
+      "fee": 1500,
+      "createdAt": "2026-10-13T12:58:20.671Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "5097a29c-dd2a-4ac0-a852-e5d79169c604"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ536",
+      "legacyId": "cd3ff467-c637-48b6-961b-5b8f17f43430",
+      "name": "Mogan",
+      "phone": "0000000019",
+      "planName": "General - 1 Month",
+      "start": "2026-08-13",
+      "expiry": "2026-09-13",
+      "fee": 1500,
+      "createdAt": "2026-10-13T12:59:23.063Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "16ccc515-fb51-4e3b-bd86-e796316efec6"
+      ],
+      "preservedDuesClosureRefs": [
+        "6fe6ad4f-9f06-4d18-bbb1-c143af897921"
+      ]
+    },
+    {
+      "permanentMemberId": "BENZ537",
+      "legacyId": "30755a16-5e0d-409e-b8ba-1460645b604d",
+      "name": "Lokesh",
+      "phone": "0000000020",
+      "planName": "General - 1 Month",
+      "start": "2026-08-13",
+      "expiry": "2026-09-13",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:00:01.159Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "aaa513c7-16c9-4f4c-a882-9dbcba816655"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ538",
+      "legacyId": "3d52182f-208e-4350-9242-9dc8e3a336ba",
+      "name": "Vel murugan",
+      "phone": "6382219829",
+      "planName": "General - 1 Month",
+      "start": "2026-08-17",
+      "expiry": "2026-09-17",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:00:55.103Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "693cafa6-be1a-43a1-89e0-7df8a4c54605"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ539",
+      "legacyId": "3f64e1ea-0cab-44dd-a057-99894e4c9fcd",
+      "name": "sivasubramanian",
+      "phone": "8940891572",
+      "planName": "General - 1 Month",
+      "start": "2026-08-17",
+      "expiry": "2026-09-17",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:01:38.207Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "9055dd45-90ab-4413-a725-462901c8db6a"
+      ],
+      "preservedDuesClosureRefs": [
+        "bd274ce9-0fd5-43e0-b4e0-d63e39ddaf73"
+      ]
+    },
+    {
+      "permanentMemberId": "BENZ540",
+      "legacyId": "80a46278-be0f-4217-8ccc-f6c069ad0290",
+      "name": "Saravanan",
+      "phone": "9486285840",
+      "planName": "School - 1 Month",
+      "start": "2026-08-01",
+      "expiry": "2026-09-01",
+      "fee": 1000,
+      "createdAt": "2026-10-13T13:03:04.127Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "9a6dbfdc-8cb3-4b8d-ba79-9ba01b6236ef"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ541",
+      "legacyId": "a64dbaa8-8405-4325-8523-1055f9a57b5e",
+      "name": "Surendar",
+      "phone": "8508639111",
+      "planName": "General - 1 Month",
+      "start": "2026-08-01",
+      "expiry": "2026-09-01",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:04:10.048Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "455ee928-0122-4912-aad3-1fd01cc6b6f6",
+        "a6184c8a-f956-4ae5-a581-2c1f7b934e8c"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ542",
+      "legacyId": "3403dba7-5153-48cd-bedb-394d5d3f8e0e",
+      "name": "Arun",
+      "phone": "9123597113",
+      "planName": "General - 3 Months",
+      "start": "2026-08-20",
+      "expiry": "2026-11-20",
+      "fee": 4000,
+      "createdAt": "2026-10-13T13:05:26.439Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "5768beb8-a74c-4032-ae93-b077ecd9ad6a"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ542",
+      "legacyId": "cc9b6342-bede-4b40-be6c-66149d869bb8",
+      "name": "Arun",
+      "phone": "9123597113",
+      "planName": "1st Year Aniversary offer",
+      "start": "2026-11-14",
+      "expiry": "2027-11-14",
+      "fee": 8999,
+      "createdAt": "2026-11-14T12:45:05.346Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "5e2219cb-a7db-436a-876d-be8bf931a21c"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ543",
+      "legacyId": "2c950af7-d8b9-4b5b-92b1-c2e9a303cb6d",
+      "name": "Praveen",
+      "phone": "0000000021",
+      "planName": "General - 1 Month",
+      "start": "2026-08-14",
+      "expiry": "2026-09-14",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:08:57.671Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "4f9e9ad2-e9b3-4a9f-b6a4-3542e9469e58"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ544",
+      "legacyId": "c622f78d-b3d2-4ff6-9be4-3a0eb97cce7c",
+      "name": "Sabari",
+      "phone": "9047105756",
+      "planName": "School - 1 Month",
+      "start": "2026-08-17",
+      "expiry": "2026-09-17",
+      "fee": 1000,
+      "createdAt": "2026-10-13T13:10:09.247Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "05401b4c-da8f-44e0-b4ea-5d1719f14b12",
+        "7653df41-4901-46e6-a0ee-e376c7622b59"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ545",
+      "legacyId": "868fdec9-78a1-4591-9de3-a4dc29b8c8ae",
+      "name": "Veera raja",
+      "phone": "8526219567",
+      "planName": "General - 1 Month",
+      "start": "2026-08-21",
+      "expiry": "2026-09-21",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:15:02.943Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "a72a1f91-a2f6-4404-980e-f322b9b23db6",
+        "bc5ab34f-af01-4bd8-92a4-33a2a06b4771"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ545",
+      "legacyId": "e31f3c76-4582-42cf-9d9b-31a7dfbf88de",
+      "name": "Veera Raja",
+      "phone": "8526219567",
+      "planName": "General - 1 Month",
+      "start": "2026-07-21",
+      "expiry": "2026-08-21",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:28:34.119Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "70c4c75a-571c-42d4-8eb9-3cb2258fc8c8",
+        "9f4f0c9a-a8a1-4ebc-ab40-14d0f5a1432b"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ545",
+      "legacyId": "664933e5-2f42-4d6f-81c1-2802614d0750",
+      "name": "Veera Raja",
+      "phone": "8526219567",
+      "planName": "General - 1 Month",
+      "start": "2026-09-21",
+      "expiry": "2026-10-21",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:39:52.415Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "6e4e060a-b2fc-4a77-a32d-17ecc12e1530"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ546",
+      "legacyId": "701d10cd-b119-4ca9-8a0f-bddb1cde5288",
+      "name": "Manikandan",
+      "phone": "9786662422",
+      "planName": "School - 1 Month",
+      "start": "2026-08-28",
+      "expiry": "2026-09-28",
+      "fee": 1000,
+      "createdAt": "2026-10-13T13:16:10.991Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "da841715-495d-442c-9e2e-38a916c4129c"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ547",
+      "legacyId": "102367bd-56cf-4b67-b762-805512b84c3d",
+      "name": "Kokila",
+      "phone": "0000000023",
+      "planName": "General - 1 Month",
+      "start": "2026-08-28",
+      "expiry": "2026-09-28",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:17:44.359Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "6a0115ea-3938-41ae-a7a2-cdd1de32fe18"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ548",
+      "legacyId": "793bc03e-f32f-41ce-bd1b-45bee0ef6604",
+      "name": "Santhana Kumar",
+      "phone": "9360606861",
+      "planName": "General - 1 Month",
+      "start": "2026-09-02",
+      "expiry": "2026-10-02",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:19:47.847Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "0aef8b4d-a385-405d-9a08-b42e9b0371bf",
+        "50264f20-5461-431f-989d-195760fa595d"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ549",
+      "legacyId": "5d11f842-dec5-4023-a1ff-e68beb022270",
+      "name": "Katheik",
+      "phone": "6382164764",
+      "planName": "General - 1 Month",
+      "start": "2026-09-02",
+      "expiry": "2026-10-02",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:20:26.487Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "c63c4b71-11bb-4706-8567-6cd030dfca68",
+        "ce63d999-b502-4704-9d69-a061b0da3ad8"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ550",
+      "legacyId": "3f923737-b7b2-492a-ab54-17701c9abfb4",
+      "name": "Rani",
+      "phone": "6383200088",
+      "planName": "General - 1 Month",
+      "start": "2026-09-03",
+      "expiry": "2026-10-03",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:23:06.871Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "6cdb8376-1a4d-41d7-87f9-186fda485d30",
+        "9c9459f3-2381-4947-b6e3-ae2ad5c94a20"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ551",
+      "legacyId": "8c49cd9d-6887-4dc0-bd86-5f838a2eea9e",
+      "name": "Vishalachi",
+      "phone": "7904951509",
+      "planName": "General - 1 Month",
+      "start": "2026-09-03",
+      "expiry": "2026-10-03",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:23:49.911Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "6cad02a1-abe8-40cf-b453-157f65d59b92",
+        "eacfb50e-5289-4a81-b7e4-f5ccdaab2ab3"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ552",
+      "legacyId": "b66bc810-6ec1-4554-8a90-f36095c51bd2",
+      "name": "Revanth",
+      "phone": "0000000024",
+      "planName": "School - 1 Month",
+      "start": "2026-09-28",
+      "expiry": "2026-10-28",
+      "fee": 1000,
+      "createdAt": "2026-10-13T13:32:06.799Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "4d7e8c4d-e077-4f98-8f19-7bf10294673f"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ553",
+      "legacyId": "010b019d-f172-4249-a6b3-98f5ee302616",
+      "name": "Vishwath",
+      "phone": "0000000025",
+      "planName": "School - 1 Month",
+      "start": "2026-09-30",
+      "expiry": "2026-10-30",
+      "fee": 1000,
+      "createdAt": "2026-10-13T13:33:44.303Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "849c5a6d-e8a0-420b-926c-3fbf70fce456"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ554",
+      "legacyId": "6526b03e-8da2-40ef-bd54-dab08b3a4ae0",
+      "name": "Sraban Kumar",
+      "phone": "9777732895",
+      "planName": "General - 1 Month",
+      "start": "2026-10-09",
+      "expiry": "2026-11-09",
+      "fee": 1500,
+      "createdAt": "2026-10-13T13:53:41.159Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "5f0eea77-bfe6-40f2-bbb6-4f119eb2f9f2",
+        "c38cf702-f162-47cb-be15-8a4d8c1d370d"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ555",
+      "legacyId": "4cd62f6d-8a4e-4934-a8a3-162abc48f4df",
+      "name": "Theru Moorthi",
+      "phone": "9042441384",
+      "planName": "College - 1 Month",
+      "start": "2026-10-10",
+      "expiry": "2026-11-10",
+      "fee": 1200,
+      "createdAt": "2026-10-13T14:13:25.598Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "cef0c3da-33f2-4865-a713-ebb83df674cc"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ556",
+      "legacyId": "f33f9024-7375-4cfd-a346-4e206baa31be",
+      "name": "Elayaraja",
+      "phone": "0000000026",
+      "planName": "General - 1 Month",
+      "start": "2026-10-01",
+      "expiry": "2026-11-01",
+      "fee": 1500,
+      "createdAt": "2026-10-13T14:15:32.167Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "37e9c2dc-ba43-4a6a-9ac0-31c0c712b792"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ557",
+      "legacyId": "92036d84-876e-4cf7-bf2e-1baa2dacdd2b",
+      "name": "Karupaiya",
+      "phone": "8438655814",
+      "planName": "College - 1 Month",
+      "start": "2026-10-12",
+      "expiry": "2026-11-12",
+      "fee": 1200,
+      "createdAt": "2026-10-13T14:21:07.638Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "d6206faf-eca9-48df-b889-31b5239e5017",
+        "e63c5cbb-d077-4f20-a7b9-32ebd69d0e6f"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ558",
+      "legacyId": "336978f6-b511-4e7d-805a-619e06a9ad24",
+      "name": "Rohith kumar",
+      "phone": "9489470538",
+      "planName": "College - 1 Month",
+      "start": "2026-10-12",
+      "expiry": "2026-11-12",
+      "fee": 1200,
+      "createdAt": "2026-10-13T14:21:45.974Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "2ace1b93-3018-4439-983e-73080a02ecd6",
+        "fc5ed6f2-e843-4364-8307-5df6ad51cf0b"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ559",
+      "legacyId": "65676785-c62b-44f3-819e-f68c8f1e9a48",
+      "name": "Sridhar",
+      "phone": "8946066779",
+      "planName": "College - 1 Month",
+      "start": "2026-10-10",
+      "expiry": "2026-11-10",
+      "fee": 1200,
+      "createdAt": "2026-10-13T14:28:15.150Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "a6156ba3-5b3d-4ea6-b4c4-bcbad49c0a81"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ559",
+      "legacyId": "8bb4a1f5-0d66-45a3-8d7e-d5ca3c79860b",
+      "name": "Sridhar",
+      "phone": "8946066779",
+      "planName": "College - 1 Month",
+      "start": "2026-09-10",
+      "expiry": "2026-10-10",
+      "fee": 1200,
+      "createdAt": "2026-10-13T14:34:25.470Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "d7f54dfd-9f45-4d0f-b5f0-c1f3622d3f69"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ560",
+      "legacyId": "1fbbb42d-bfde-448f-8aff-fdd63a1cd037",
+      "name": "Muthu krishnan",
+      "phone": "7402782896",
+      "planName": "General - 1 Month",
+      "start": "2026-10-20",
+      "expiry": "2026-11-20",
+      "fee": 1500,
+      "createdAt": "2026-10-27T17:02:17.674Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "7d8c3158-7873-4ec9-8a82-cacf9171a186"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ561",
+      "legacyId": "7517bb26-d5d8-4593-9c84-dc9c9da600e2",
+      "name": "Vishnu",
+      "phone": "9751919518",
+      "planName": "General - 1 Month",
+      "start": "2026-10-20",
+      "expiry": "2026-11-20",
+      "fee": 1500,
+      "createdAt": "2026-10-27T17:03:07.297Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "c4c19061-1d32-4677-a5de-a6680924e3fc"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ562",
+      "legacyId": "9542b6ce-d924-4e6e-b2c0-b91bf86176f9",
+      "name": "Vivek",
+      "phone": "9360985185",
+      "planName": "General - 1 Month",
+      "start": "2026-10-20",
+      "expiry": "2026-11-20",
+      "fee": 1500,
+      "createdAt": "2026-10-27T17:03:38.297Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "399d76a1-534b-4efd-9835-41d28fe5a7e7"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ563",
+      "legacyId": "1b0b7a7d-4848-4ffc-8f9b-201d396082c3",
+      "name": "Suriya",
+      "phone": "6381207300",
+      "planName": "General - 1 Month",
+      "start": "2026-10-15",
+      "expiry": "2026-11-15",
+      "fee": 1500,
+      "createdAt": "2026-10-27T17:47:47.768Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "37723201-30c9-4ffb-800f-5f838f4814fe"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ564",
+      "legacyId": "26bb40bf-b4c9-4998-8619-4d55a34250d4",
+      "name": "Gowtham",
+      "phone": "9047638350",
+      "planName": "General - 1 Month",
+      "start": "2026-10-26",
+      "expiry": "2026-11-26",
+      "fee": 1500,
+      "createdAt": "2026-10-27T17:54:29.304Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "2477e899-63ad-4d79-9c2a-da9b65491820"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ565",
+      "legacyId": "a7fa0bd2-d282-464a-a252-f665047ed1dd",
+      "name": "Rajash Kumar",
+      "phone": "9342660887",
+      "planName": "1st Year Aniversary offer",
+      "start": "2026-10-26",
+      "expiry": "2027-10-26",
+      "fee": 8999,
+      "createdAt": "2026-10-27T17:59:56.232Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "14115989-bf56-4b92-94aa-a9db9be39b16"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ566",
+      "legacyId": "05948b1f-ad2c-41d8-8a4d-5a49012a5c97",
+      "name": "MAHADEVAN",
+      "phone": "9940775681",
+      "planName": "1st Year Aniversary offer",
+      "start": "2026-11-05",
+      "expiry": "2027-11-05",
+      "fee": 8999,
+      "createdAt": "2026-11-05T10:56:35.176Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "22171c29-32d9-4d0a-97ef-78bd44c226a5"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ569",
+      "legacyId": "e03cac14-5fe6-40d6-b53b-50c054c66328",
+      "name": "Divakar",
+      "phone": "9360013860",
+      "planName": "General - 1 Month",
+      "start": "2026-10-28",
+      "expiry": "2026-11-28",
+      "fee": 1500,
+      "createdAt": "2026-11-11T19:59:01.168Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "6891d961-d37e-4800-8d8b-0741f08fb914"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ570",
+      "legacyId": "234e1d5e-b316-4b80-942c-277b1b4319c5",
+      "name": "Gnanvel",
+      "phone": "9843152162",
+      "planName": "General - 1 Month",
+      "start": "2026-10-30",
+      "expiry": "2026-11-30",
+      "fee": 1500,
+      "createdAt": "2026-11-11T20:02:38.776Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "4f56762c-6cd9-4c7b-bfde-e3acc69e3b04",
+        "c97bee0d-fe67-44af-9a05-12caf117aa58"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ571",
+      "legacyId": "be43b315-bad5-42e0-b9e2-c61124f7644b",
+      "name": "Karukuvel Kannan",
+      "phone": "6383827022",
+      "planName": "General - 1 Month",
+      "start": "2026-11-02",
+      "expiry": "2026-12-02",
+      "fee": 1500,
+      "createdAt": "2026-11-11T20:05:14.480Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "dbec055b-b03e-4430-9814-ca4a86eba67f"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ572",
+      "legacyId": "e85237a2-ba2e-4ba5-85b5-7839f79f0081",
+      "name": "Kabilan",
+      "phone": "8508294636",
+      "planName": "General - 1 Month",
+      "start": "2026-11-02",
+      "expiry": "2026-12-02",
+      "fee": 1500,
+      "createdAt": "2026-11-11T20:06:29.032Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "a47ed722-6ed7-494f-92ef-f38ae51c1792"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ573",
+      "legacyId": "3c3a9271-b37c-4b5d-b5b8-d02900e3f33e",
+      "name": "Dinesh",
+      "phone": "7300499490",
+      "planName": "General - 1 Month",
+      "start": "2026-11-02",
+      "expiry": "2026-12-02",
+      "fee": 1500,
+      "createdAt": "2026-11-11T20:08:41.640Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "128f432c-3b7e-490e-9d34-a9b4d44cb5f1"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ574",
+      "legacyId": "7146508a-57f6-4fdb-a5e1-e0a5e8a78f60",
+      "name": "Karthick",
+      "phone": "9789805492",
+      "planName": "General - 1 Month",
+      "start": "2026-11-02",
+      "expiry": "2026-12-02",
+      "fee": 1500,
+      "createdAt": "2026-11-11T20:10:36.120Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "04711776-c46a-42f6-8818-17754970a0e7"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ556",
+      "legacyId": "4db31666-72d2-4e0f-98b8-b34971f0e4f0",
+      "name": "Elayaraja",
+      "phone": "0000000026",
+      "planName": "School - 1 Month",
+      "start": "2026-11-01",
+      "expiry": "2026-12-01",
+      "fee": 1000,
+      "createdAt": "2026-11-11T20:16:52.056Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "a5cbd422-73c0-4520-8e42-3c6815b6646b"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ576",
+      "legacyId": "278e97b5-df62-4eb2-afc2-d19c949bb91f",
+      "name": "Kamalesh",
+      "phone": "6374713133",
+      "planName": "College - 1 Month",
+      "start": "2026-11-10",
+      "expiry": "2026-12-10",
+      "fee": 1200,
+      "createdAt": "2026-11-11T20:18:13.680Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ577",
+      "legacyId": "4a5eac5d-24d4-4350-b8bd-89dab1348985",
+      "name": "Sridhar R",
+      "phone": "8637603551 ",
+      "planName": "College - 1 Month",
+      "start": "2026-11-30",
+      "expiry": "2026-12-30",
+      "fee": 1200,
+      "createdAt": "2026-11-11T20:20:27.680Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ578",
+      "legacyId": "4f7ab98a-ea1c-4c6e-9dba-4e22268909e7",
+      "name": "Prem Kumar",
+      "phone": " 6369642934",
+      "planName": "General - 1 Month",
+      "start": "2026-11-11",
+      "expiry": "2026-12-11",
+      "fee": 1500,
+      "createdAt": "2026-11-11T20:21:38.488Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "57fa7688-67d3-46a1-aa01-e8356d8b2495"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ579",
+      "legacyId": "3ee9ee14-c308-45f5-b90f-116926d93623",
+      "name": "Senthil Kumar",
+      "phone": "8344162162",
+      "planName": "General - 12 Months",
+      "start": "2026-07-11",
+      "expiry": "2027-07-11",
+      "fee": 10000,
+      "createdAt": "2026-11-11T20:57:10.391Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "1c6465f5-065f-4612-b257-55f95495f77c"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ580",
+      "legacyId": "7beb126d-4fb3-4273-b5ca-f68a9a68a2fb",
+      "name": "Ajmal",
+      "phone": "8344100062",
+      "planName": "General - 12 Months",
+      "start": "2026-07-11",
+      "expiry": "2027-07-11",
+      "fee": 10000,
+      "createdAt": "2026-11-11T20:57:28.415Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "5bd69c17-1458-4ebb-99b9-559908072ceb"
+      ],
+      "preservedDuesClosureRefs": []
+    },
+    {
+      "permanentMemberId": "BENZ581",
+      "legacyId": "958441e5-608d-47ef-8951-3a7f83d7655b",
+      "name": "Dhana Lakshmi",
+      "phone": "8428524430",
+      "planName": "General - 12 Months",
+      "start": "2025-12-01",
+      "expiry": "2026-12-01",
+      "fee": 10000,
+      "createdAt": "2026-11-11T21:04:40.032Z",
+      "source": "current_firestore",
+      "preservedPaymentRefs": [
+        "054265cf-d594-427d-b733-7d9cbc6fab8e",
+        "1a22f193-95c0-4efc-a55d-81887112a848"
+      ],
+      "preservedDuesClosureRefs": []
+    }
+  ],
+  "historicalMappingTreatment": {
+    "BENZ523": {
+      "treatment": "PRESERVE_HISTORICAL_MAPPING",
+      "mappings": [
+        {
+          "permanentMemberId": "BENZ523",
+          "legacyId": "73b0eb1f-7957-473b-8522-17bc66153d16",
+          "name": "Srihari",
+          "phone": "9487612650",
+          "planName": "School - 1 Month",
+          "start": "2026-08-08",
+          "expiry": "2026-09-08",
+          "fee": 1000,
+          "createdAt": "2026-10-13T12:30:49.016Z",
+          "source": "current_firestore"
+        }
+      ],
+      "restoreDeletedProfile": false,
+      "mergeIntoBENZ522": false
+    },
+    "BENZ567": {
+      "treatment": "PRESERVE_UNMATCHED_OWNER_TEST_REFERENCE",
+      "profileMembershipReferences": [
+        {
+          "legacyId": "80226766-4963-46f1-a186-9a05f05d4f45",
+          "name": "Call Me Sanz",
+          "phone": "8072275623",
+          "planName": "Guna 5 days",
+          "start": "2026-11-07",
+          "expiry": "2026-12-07",
+          "fee": 500,
+          "createdAt": "2026-11-07T22:26:11.955Z",
+          "source": "old_backup_only"
+        }
+      ],
+      "createLiveMapping": false,
+      "inventReplacementLegacyID": false
+    },
+    "BENZ575": {
+      "treatment": "PROPOSED_CANONICAL_TARGET_BENZ556",
+      "originalLegacyMembershipIDs": [
+        "4db31666-72d2-4e0f-98b8-b34971f0e4f0"
+      ],
+      "originalLegacyIDsPreserved": true
+    }
+  },
+  "BENZ556OctoberCorrectionReview": {
+    "legacyId": "f33f9024-7375-4cfd-a346-4e206baa31be",
+    "currentMapping": {
+      "permanentMemberId": "BENZ556",
+      "legacyId": "f33f9024-7375-4cfd-a346-4e206baa31be",
+      "name": "Elayaraja",
+      "phone": "0000000026",
+      "planName": "General - 1 Month",
+      "start": "2026-10-01",
+      "expiry": "2026-11-01",
+      "fee": 1500,
+      "createdAt": "2026-10-13T14:15:32.167Z",
+      "source": "current_firestore"
+    },
+    "backupMembership": {
+      "id": "f33f9024-7375-4cfd-a346-4e206baa31be",
+      "paidTotal": 1000,
+      "createdAt": "2026-10-13T14:15:32.167Z",
+      "pendingDue": 0,
+      "planId": "school-1m",
+      "expiry": "2026-11-01",
+      "name": "Elayaraja",
+      "fee": 1000,
+      "planName": "School - 1 Month",
+      "notes": "",
+      "updatedAt": "2026-11-11T21:19:00.544Z",
+      "email": "",
+      "start": "2026-10-01",
+      "waivedTotal": 0,
+      "phone": "0000000026"
+    },
+    "fieldDifferences": {
+      "planName": {
+        "currentMappingValue": "General - 1 Month",
+        "backupValue": "School - 1 Month"
+      },
+      "fee": {
+        "currentMappingValue": 1500,
+        "backupValue": 1000
+      }
+    },
+    "backupSupportedPlan": "School - 1 Month",
+    "backupSupportedFee": 1000,
+    "appliedToOriginalMapping": false,
+    "requiresSeparateReview": true
+  },
+  "financialPreservation": {
+    "originalPaymentCount": 178,
+    "originalPaymentIDsAllPreserved": false,
+    "unmatchedPaymentsPreservedSeparately": [
+      {
+        "id": "413f1d75-d8ec-4e0d-aa9c-fa1a78828bb8",
+        "method": "GPay / UPI",
+        "notes": "",
+        "reference": "",
+        "memberId": "df49c7a0-2ba4-4293-9ca0-e9f8a2180e8c",
+        "amount": 1200,
+        "date": "2026-10-10",
+        "updatedAt": "2026-10-13T13:55:39.735Z"
+      },
+      {
+        "id": "623f1fa4-9a4b-4ca9-a48c-56815cdcbbc4",
+        "method": "GPay / UPI",
+        "updatedAt": "2026-10-12T20:14:46.470Z",
+        "notes": "",
+        "memberId": "0a9fe3d7-c26d-4795-81cd-d0d52ddec087",
+        "reference": "",
+        "amount": 1000,
+        "date": "2026-09-01"
+      }
+    ],
+    "originalClosureCount": 14,
+    "originalClosureIDsAllPreserved": false,
+    "unmatchedClosuresPreservedSeparately": [
+      {
+        "id": "30a0d9e4-b069-4115-b67a-bbcf25a79dd8",
+        "amount": 500,
+        "approvedBy": "benzunisexfitnessstudio@gmail.com",
+        "feeAtClosure": 500,
+        "membershipStart": "2026-11-07",
+        "memberId": "80226766-4963-46f1-a186-9a05f05d4f45",
+        "approvedAt": "2026-11-08T10:31:57.768Z",
+        "date": "2026-11-08",
+        "membershipExpiry": "2026-12-07",
+        "updatedAt": "2026-11-08T10:31:57.768Z",
+        "reason": "Testing",
+        "approvedByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2"
+      },
+      {
+        "id": "f41abc6f-4f18-4abe-9e69-c103f4e56081",
+        "updatedAt": "2026-11-08T10:32:05.928Z",
+        "reason": "Testing",
+        "date": "2026-11-08",
+        "approvedByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2",
+        "membershipExpiry": "2026-12-08",
+        "membershipStart": "2026-11-08",
+        "memberId": "9a3b620a-be0c-4987-b9bc-03951f780dfa",
+        "feeAtClosure": 999,
+        "approvedAt": "2026-11-08T10:32:05.928Z",
+        "approvedBy": "benzunisexfitnessstudio@gmail.com",
+        "amount": 999
+      },
+      {
+        "id": "fdc73645-7d33-465a-92f4-9a85fe8ae7f1",
+        "approvedByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2",
+        "amount": 999,
+        "feeAtClosure": 999,
+        "membershipStart": "2026-11-08",
+        "memberId": "c81b8b91-53f7-4a0c-a9f9-8ce0af205e49",
+        "approvedBy": "benzunisexfitnessstudio@gmail.com",
+        "updatedAt": "2026-11-08T10:31:45.609Z",
+        "membershipExpiry": "2026-12-08",
+        "date": "2026-11-08",
+        "approvedAt": "2026-11-08T10:31:45.609Z",
+        "reason": "Testing"
+      }
+    ],
+    "paymentRecordsModified": false,
+    "closureRecordsModified": false
+  },
+  "validation": {
+    "mappingIDsUnique": true,
+    "all164BackupMembershipsMapped": true,
+    "onlyBENZ575TargetReassigned": true,
+    "BENZ523HistoricalMappingRetained": true,
+    "BENZ567NoNewMappingCreated": true,
+    "paymentReferencesPreserved": false,
+    "closureReferencesPreserved": false
+  },
+  "safety": {
+    "reviewOnly": true,
+    "executionApproved": false,
+    "firebaseModified": false,
+    "firestoreModified": false,
+    "hostingDeployed": false,
+    "migrationExecuted": false,
+    "sourceBackupModified": false,
+    "v3Modified": false,
+    "originalMappingsModified": false,
+    "financialRecordsModified": false
+  }
+}

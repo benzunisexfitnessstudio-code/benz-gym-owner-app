@@ -1,0 +1,87 @@
+{
+  "report": "BENZ GYM Permanent Member ID Reconciliation",
+  "date": "2026-11-15",
+  "scope": "LOCAL_AUDIT_ONLY",
+  "executionApproved": false,
+  "firebaseModified": false,
+  "backupModified": false,
+  "v3Modified": false,
+  "discrepancies": [
+    {
+      "permanentMemberId": "BENZ463",
+      "field": "name",
+      "v3": "Roshan fiyas",
+      "backup": "Roshan",
+      "decision": "SAME_PERSON_OWNER_CONFIRMED",
+      "action": "Preserve all historical names and memberships"
+    },
+    {
+      "permanentMemberId": "BENZ483",
+      "field": "name",
+      "v3": "Tirupati",
+      "backup": "Thirupathi",
+      "preferredDisplayName": "Thirupathi",
+      "decision": "OWNER_CONFIRMED",
+      "action": "Preserve historical membership names"
+    },
+    {
+      "permanentMemberId": "BENZ488",
+      "field": "name",
+      "v3": "Vetri / Vetrival",
+      "backup": "Vetrivel",
+      "preferredDisplayName": "Vetrivel",
+      "decision": "OWNER_CONFIRMED",
+      "action": "Preserve historical membership names"
+    },
+    {
+      "permanentMemberId": "BENZ492",
+      "field": "name",
+      "v3": "Divahair",
+      "backup": "Divahar",
+      "decision": "SAME_PERSON_OWNER_CONFIRMED",
+      "action": "Preserve historical membership names"
+    },
+    {
+      "permanentMemberId": "BENZ523",
+      "field": "phone",
+      "v3": "9487612650",
+      "backup": "8248120911",
+      "decision": "OWNER_CONFIRMED_DELETED_SEPARATE_PROFILE",
+      "action": "Preserve deleted profile history separately; no merge",
+      "confirmedHistoricalPhone": "8248120911",
+      "preserveHistoricalMembership": true,
+      "preserveHistoricalPaymentReferences": true,
+      "mergeIntoBENZ470": false,
+      "mergeIntoBENZ522": false
+    },
+    {
+      "permanentMemberId": "BENZ556",
+      "field": "planName_and_fee",
+      "v3": {
+        "planName": "General - 1 Month",
+        "fee": 1500
+      },
+      "backup": {
+        "planName": "School - 1 Month",
+        "fee": 1000
+      },
+      "paymentTransactionTotal": 1000,
+      "decision": "BACKUP_SUPPORTED_CORRECTION_PROPOSED",
+      "action": "Review mapping correction; preserve original transaction"
+    },
+    {
+      "permanentMemberId": "BENZ580",
+      "field": "phone",
+      "v3": "8344100062",
+      "backup": "+91 83441 00062",
+      "decision": "FORMATTING_DIFFERENCE",
+      "action": "Preserve original source value; normalize only for matching"
+    }
+  ],
+  "preservation": {
+    "originalMembershipNames": true,
+    "originalPaymentTransactions": true,
+    "originalLegacyIds": true,
+    "originalBackup": true
+  }
+}

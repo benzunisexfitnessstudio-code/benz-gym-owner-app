@@ -1,0 +1,2081 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010"><title>BENZ GYM — Owner App</title>
+<style>
+:root{--bg:#0d0d0e;--panel:#171718;--panel2:#202021;--gold:#d8b65c;--gold2:#f0d98e;--text:#f7f5ef;--muted:#aaa69b;--line:#33312c;--red:#f07878;--green:#7cd4a0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px system-ui,-apple-system,Segoe UI,Roboto,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.hidden{display:none!important}.app{min-height:100vh;display:grid;grid-template-columns:220px minmax(0,1fr)}aside{background:#111112;border-right:1px solid var(--line);padding:20px 13px;display:flex;flex-direction:column;gap:22px}.brand{display:flex;align-items:center;gap:10px;padding:0 7px}.logo{width:42px;height:42px;border:1px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:22px}.brand strong{letter-spacing:1px;font-size:16px}.brand small{display:block;font-size:9px;letter-spacing:2px;color:var(--gold)}nav{display:grid;gap:5px}nav button{border:0;background:transparent;color:#c2bfb6;text-align:left;padding:11px 12px;border-radius:9px}nav button.active,nav button:hover{background:#2a261b;color:var(--gold2)}.asidebottom{margin-top:auto;color:var(--muted);font-size:11px;padding:8px}.main{padding:25px clamp(14px,3vw,38px);min-width:0}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}.eyebrow{color:var(--gold);font-size:10px;letter-spacing:2px;font-weight:800}.top h1{font-size:25px;margin:5px 0 0}.actions{display:flex;gap:8px;flex-wrap:wrap}.header-user-name{display:inline-flex;align-items:center;justify-content:center;padding:8px 11px;border:1px solid var(--gold);border-radius:9px;color:var(--gold2);font-size:12px;font-weight:700;white-space:nowrap}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:10px 13px;border-radius:9px}.btn.gold{background:var(--gold);color:#16130b;border-color:var(--gold);font-weight:750}.btn.danger{color:#ffaaaa}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card,.metric{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:16px;min-width:0}.metric label,.muted,.sub{color:var(--muted)}.metric label{font-size:12px}.metric strong{display:block;font-size:24px;margin:8px 0}.section{margin:22px 0 12px;display:flex;align-items:center;justify-content:space-between;gap:10px}.section h2{font-size:16px;margin:0}.cols{display:grid;grid-template-columns:1.3fr 1fr;gap:12px}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:560px}th,td{padding:12px 9px;border-bottom:1px solid var(--line);text-align:left;font-size:12px;white-space:nowrap}th{color:var(--muted);font-weight:600}td{color:#eae7de}.pill{display:inline-block;border-radius:30px;padding:4px 7px;background:#27251e;color:var(--gold2);font-size:10px}.pill.ok{background:#1a2d22;color:#a3e7ba}.pill.bad{background:#351f20;color:#ffaaaa}.field{display:grid;gap:6px}.field label{font-size:12px;color:var(--muted)}.field input,.field select,.field textarea,.search{width:100%;background:#101011;color:var(--text);border:1px solid var(--line);padding:11px;border-radius:8px;outline:none}.field input:focus,.field select:focus{border-color:var(--gold)}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{grid-column:1/-1}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.search{max-width:350px}.empty{padding:24px;text-align:center;color:var(--muted)}.notice{padding:12px;border:1px solid #5c4c27;background:#221e14;color:#e7d49a;border-radius:9px;line-height:1.5;font-size:12px;margin-bottom:15px}.modalback{position:fixed;inset:0;background:#000c;display:grid;place-items:center;padding:14px;z-index:9}.modal{width:min(620px,100%);max-height:90vh;overflow:auto;background:var(--panel);border:1px solid #655329;border-radius:14px;padding:20px}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.modalhead h2{font-size:18px;margin:0}.toast{position:fixed;bottom:18px;right:18px;max-width:90vw;background:#25231d;border:1px solid var(--gold);border-radius:10px;padding:12px 15px;z-index:20}.loginwrap{min-height:100vh;display:grid;place-items:center;padding:18px;background:radial-gradient(ellipse at top,#292315 0,#0d0d0e 52%)}.login{width:min(420px,100%);padding:28px;background:#151516;border:1px solid #514523;border-radius:18px;box-shadow:0 20px 70px #0008}.login .brand{justify-content:center;margin-bottom:22px}.login h1{text-align:center;font-size:22px;margin:0 0 6px}.login p{text-align:center;color:var(--muted);font-size:12px;line-height:1.5}.login .field{margin-top:12px}.login .btn{width:100%;margin-top:16px}.status{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.5}.small{font-size:11px}.login a{color:var(--gold2)}@media(max-width:850px){.app{grid-template-columns:1fr}aside{position:sticky;top:0;z-index:4;padding:10px;border-right:0;border-bottom:1px solid var(--line);gap:10px}.brand{padding:0 4px}.logo{width:34px;height:34px}nav{display:flex;overflow:auto}nav button{white-space:nowrap;padding:9px 11px}.asidebottom{display:none}.main{padding:17px 12px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:1fr}.top h1{font-size:21px}}@media(max-width:460px){.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.metric{padding:12px}.metric strong{font-size:20px}.top{align-items:flex-start;flex-direction:column}}
+nav button[hidden]{display:none!important}
+
+/* BENZ GYM - Membership Renewals page alignment */
+.renewal-page{display:grid;gap:18px;min-width:0}
+.renewal-header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.renewal-header h2{font-size:20px;margin:0 0 6px}
+.renewal-header p{margin:0;line-height:1.6}
+.renewal-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.renewal-metrics .metric{min-height:112px;padding:18px 20px;border-color:#514523;display:flex;flex-direction:column;justify-content:center}
+.renewal-metrics .metric strong{font-size:30px;margin:7px 0}
+.renewal-expired{border-left:3px solid #e07878!important}
+.renewal-upcoming{border-left:3px solid var(--gold)!important}
+.renewals-content{display:grid;gap:18px;min-width:0}
+.renewal-section{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:18px;min-width:0}
+.renewal-section h2{font-size:16px;margin:0 0 15px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.renewal-table-wrap{width:100%;overflow-x:auto}
+.renewal-table-wrap table{width:100%;min-width:760px;table-layout:auto}
+.renewal-table-wrap th,.renewal-table-wrap td{padding:13px 12px;vertical-align:middle}
+.renewal-table-wrap th{font-size:11px;letter-spacing:.3px}
+.renewal-table-wrap td:last-child{white-space:normal;min-width:230px}
+.renewal-table-wrap td:last-child .btn{margin:3px 4px 3px 0;min-height:36px;padding:8px 10px;white-space:nowrap}
+.renewal-table-wrap .pill{white-space:nowrap}
+@media(max-width:650px){
+ .renewal-metrics{grid-template-columns:1fr;gap:10px}
+ .renewal-metrics .metric{min-height:90px;padding:14px 16px}
+ .renewal-section{padding:13px}
+ .renewal-header h2{font-size:18px}
+ .renewal-section h2{font-size:15px}
+}
+
+
+
+/* BENZ GYM - Plan Renewal alignment refinement */
+.renewal-modalback{
+  padding:16px;
+  overflow-y:auto;
+}
+.renewal-modalback .renewal-modal{
+  width:min(760px,calc(100vw - 32px));
+  max-width:760px;
+  max-height:calc(100vh - 32px);
+  overflow-y:auto;
+  padding:24px;
+  margin:auto;
+  border:1px solid var(--gold);
+  border-radius:16px;
+  box-shadow:0 18px 65px #000b;
+}
+.renewal-modal .modalhead{
+  position:sticky;
+  top:-24px;
+  z-index:2;
+  background:var(--panel);
+  padding:4px 0 16px;
+  border-bottom:1px solid #514523;
+  margin-bottom:20px;
+}
+.renewal-modal .modalhead h2{
+  font-size:20px;
+  color:var(--gold2);
+}
+.renewal-formgrid{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:15px;
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+.renewal-formgrid .field{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  min-width:0;
+  gap:7px;
+  list-style:none;
+}
+.renewal-formgrid .field::before,
+.renewal-formgrid .field::marker{
+  content:none!important;
+  display:none!important;
+}
+.renewal-formgrid .field label{
+  display:block;
+  margin:0;
+  font-size:13px;
+  font-weight:650;
+  line-height:1.4;
+  color:#eee9dc;
+}
+.renewal-formgrid .field.required label::after{
+  content:" *";
+  color:#f07878;
+}
+.renewal-formgrid .field input,
+.renewal-formgrid .field select,
+.renewal-formgrid .field textarea{
+  display:block;
+  width:100%;
+  min-width:0;
+  min-height:44px;
+  margin:0;
+  padding:11px 13px;
+  border:1px solid #81785f;
+  border-radius:9px;
+  background:#101011;
+  color:var(--text);
+  font-size:14px;
+}
+.renewal-formgrid .field input:focus,
+.renewal-formgrid .field select:focus,
+.renewal-formgrid .field textarea:focus{
+  border-color:var(--gold);
+  box-shadow:0 0 0 2px #d8b65c22;
+}
+.renewal-formgrid .field textarea{
+  min-height:76px;
+  resize:vertical;
+}
+.renewal-modal #editForm>.actions{
+  position:sticky;
+  bottom:-24px;
+  z-index:2;
+  background:var(--panel);
+  padding:16px 0 4px;
+  border-top:1px solid #514523;
+  margin-top:20px!important;
+  gap:10px;
+}
+.renewal-modal #editForm>.actions .btn{
+  min-width:100px;
+  min-height:40px;
+}
+.renewal-modal #editForm>.actions .btn.gold{
+  min-width:110px;
+}
+@media(min-width:601px){
+  .renewal-formgrid .field-start,
+  .renewal-formgrid .field-expiry{
+    grid-column:auto;
+  }
+  .renewal-formgrid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .renewal-formgrid .field-memberName,
+  .renewal-formgrid .field-phone,
+  .renewal-formgrid .field-previousExpiry,
+  .renewal-formgrid .field-planId,
+  .renewal-formgrid .field-fee,
+  .renewal-formgrid .field-notes{
+    grid-column:1/-1;
+  }
+}
+@media(max-width:600px){
+  .renewal-modalback{padding:8px}
+  .renewal-modalback .renewal-modal{
+    width:calc(100vw - 16px);
+    max-height:calc(100vh - 16px);
+    padding:16px;
+  }
+  .renewal-modal .modalhead{
+    top:-16px;
+  }
+  .renewal-modal .modalhead h2{font-size:17px}
+  .renewal-formgrid{grid-template-columns:minmax(0,1fr);gap:13px}
+  .renewal-modal #editForm>.actions{bottom:-16px}
+}
+
+/* BENZ GYM MEMBER PHOTO DESIGN */
+.member-identity{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  min-width:150px;
+}
+.member-avatar{
+  width:44px;
+  height:44px;
+  min-width:44px;
+  border-radius:50%;
+  object-fit:cover;
+  border:2px solid var(--gold);
+  background:#25231d;
+}
+.member-avatar-placeholder{
+  display:grid;
+  place-items:center;
+  color:var(--gold2);
+  font-weight:800;
+  font-size:16px;
+}
+.member-identity-name{
+  font-weight:650;
+  color:var(--text);
+}
+
+
+.brand-logo {
+  width: 64px;
+  height: 44px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+@media(max-width:850px) {
+  .brand-logo {
+    width: 52px;
+    height: 36px;
+  }
+}
+
+
+/* BENZ GYM - Responsive Android and Mobile Layout */
+@media (max-width: 600px) {
+
+  html {
+    width: 100%;
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .app {
+    display: block;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+
+  /* Fixed mobile navigation - all existing pages accessible */
+  .app > aside {
+    position: fixed;
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 30;
+    width: 100%;
+    display: block;
+    padding: 7px 5px calc(7px + env(safe-area-inset-bottom, 0px));
+    background: #111112;
+    border: 0;
+    border-top: 1px solid var(--gold);
+  }
+
+  .app > aside > .brand,
+  .app > aside > .asidebottom {
+    display: none;
+  }
+
+  #nav {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 4px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  #nav button {
+    flex: 0 0 auto;
+    min-width: 75px;
+    max-width: 105px;
+    min-height: 49px;
+    padding: 8px 7px;
+    text-align: center;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    font-size: 10px;
+    line-height: 1.25;
+    border-radius: 9px;
+  }
+
+  #nav button.active {
+    border: 1px solid var(--gold);
+    background: #2a261b;
+    color: var(--gold2);
+  }
+
+  /* Main content */
+  .main {
+    width: 100%;
+    min-width: 0;
+    padding: 14px 12px 105px;
+    margin: 0;
+  }
+
+  .top {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .top h1 {
+    font-size: 23px;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.3px;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 7px;
+  }
+
+  .actions .btn {
+    flex: 1 1 auto;
+    min-width: 0;
+    min-height: 42px;
+    padding: 9px 8px;
+    font-size: 12px;
+  }
+
+  /* Dashboard cards */
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    width: 100%;
+  }
+
+  .metric,
+  .card {
+    min-width: 0;
+    padding: 12px;
+    border-radius: 12px;
+  }
+
+  .metric label {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  .metric strong {
+    font-size: clamp(17px, 5vw, 22px);
+    overflow-wrap: anywhere;
+  }
+
+  .section {
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 19px 0 11px;
+  }
+
+  .section h2 {
+    font-size: 16px;
+  }
+
+  .cols {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  /* Forms and inputs */
+  .formgrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .formgrid .full {
+    grid-column: auto;
+  }
+
+  .field {
+    min-width: 0;
+  }
+
+  .field input,
+  .field select,
+  .field textarea,
+  .search {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    font-size: 16px;
+  }
+
+  /* Tables remain complete and scroll horizontally */
+  .tablewrap,
+  .renewal-table-wrap {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tablewrap table,
+  .renewal-table-wrap table {
+    min-width: 560px;
+    width: 100%;
+  }
+
+  /* Membership plans and toolbars */
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .search {
+    max-width: 100%;
+  }
+
+  /* Full-screen mobile modal */
+  .modalback {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: end center;
+    padding: 0;
+    overflow: hidden;
+    z-index: 50;
+  }
+
+  .modalback .modal {
+    width: 100%;
+    max-width: 100%;
+    max-height: 94vh;
+    max-height: 94dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 16px;
+    border-radius: 17px 17px 0 0;
+    border-bottom: 0;
+    padding-bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .modalhead {
+    position: sticky;
+    top: -16px;
+    z-index: 5;
+    padding: 8px 0 12px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .modalhead h2 {
+    font-size: 18px;
+  }
+
+  .modal #editForm > .actions {
+    position: sticky;
+    bottom: -16px;
+    z-index: 5;
+    padding: 12px 0 5px;
+    margin-top: 14px !important;
+    background: var(--panel);
+    border-top: 1px solid var(--line);
+  }
+
+  .modal #editForm > .actions .btn {
+    min-height: 44px;
+  }
+
+  /* Renewal modal */
+  .renewal-modalback {
+    padding: 0;
+  }
+
+  .renewal-modalback .renewal-modal {
+    width: 100%;
+    max-width: 100%;
+    max-height: 94vh;
+    max-height: 94dvh;
+    padding: 16px;
+    border-radius: 17px 17px 0 0;
+  }
+
+  .renewal-formgrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .renewal-modal .modalhead {
+    top: -16px;
+  }
+
+  .renewal-modal #editForm > .actions {
+    bottom: -16px;
+  }
+
+  /* Login screen */
+  .loginwrap {
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 18px 14px;
+  }
+
+  .login {
+    width: 100%;
+    max-width: 420px;
+    padding: 22px 17px;
+    border-radius: 16px;
+  }
+
+  .login .brand {
+    gap: 9px;
+  }
+
+  .login .brand strong {
+    font-size: 16px;
+  }
+
+  /* Member photos */
+  .member-identity {
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .member-avatar {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+  }
+
+  /* Prevent clipped content */
+  img,
+  input,
+  select,
+  textarea {
+    max-width: 100%;
+  }
+
+  button {
+    touch-action: manipulation;
+  }
+}
+
+
+
+/* BENZ GYM LOGIN TYPOGRAPHY ALIGNMENT */
+.login .brand{
+  width:100%;
+  justify-content:center;
+  text-align:center;
+  padding:0;
+  margin-bottom:26px;
+}
+.login .brand small{
+  display:block;
+  width:100%;
+  text-align:center;
+  font-size:25px;
+  font-weight:800;
+  letter-spacing:1.2px;
+  line-height:1.4;
+  color:var(--gold);
+}
+.login h1{
+  font-size:23px;
+  font-weight:750;
+  line-height:1.3;
+  margin:0 0 9px;
+  text-align:center;
+}
+.login p{
+  font-size:13px;
+  line-height:1.6;
+  margin:0 0 20px;
+  text-align:center;
+}
+.login .field label{
+  font-size:13px;
+  font-weight:600;
+}
+.login .field input{
+  font-size:15px;
+  min-height:44px;
+}
+.login .btn{
+  font-size:14px;
+  font-weight:750;
+  min-height:46px;
+}
+
+
+.benz-history-back{z-index:30}
+.benz-history-modal{width:min(980px,100%);max-height:92vh;overflow:auto;background:#151516;border-color:#80682d}
+.benz-history-modal h3{font-size:14px;margin:22px 0 10px;color:var(--gold2)}
+.benz-history-profile{display:flex;align-items:center;gap:15px;padding:16px;margin:12px 0;background:#201e18;border:1px solid #4c4024;border-radius:12px}
+.benz-history-avatar{width:54px;height:54px;flex:0 0 54px;border-radius:50%;display:grid;place-items:center;background:#3b3018;border:1px solid var(--gold);color:var(--gold2);font-size:23px;font-weight:800}
+.benz-history-person{flex:1;min-width:0}
+.benz-history-person h2{font-size:20px;margin:0 0 5px}
+.benz-history-person .eyebrow{margin-top:9px}
+.benz-history-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
+.benz-history-grid .card{padding:13px}
+.benz-history-grid strong{display:block;font-size:21px;margin-top:7px}
+.benz-history-gold{color:var(--gold2)}
+.benz-history-attribution{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.benz-history-attribution>div{padding:12px;background:#201e18;border:1px solid var(--line);border-radius:9px}
+.benz-history-attribution strong{display:block;margin-top:6px}
+@media(max-width:600px){.benz-history-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.benz-history-attribution{grid-template-columns:1fr}.benz-history-profile{align-items:flex-start;flex-wrap:wrap}}
+
+</style>
+</head>
+<body>
+<div id="loginScreen" class="loginwrap">
+ <div class="login">
+  <div class="brand"><div><small>BENZ UNISEX FITNESS STUDIO</small></div></div>
+  <h1>Secure Sign In</h1><p>Sign in with your authorised BENZ GYM account.</p>
+  <div class="field"><label for="loginEmail">Email</label><input id="loginEmail" type="email" autocomplete="username" placeholder="Owner email"></div>
+  <div class="field"><label for="loginPassword">Password</label><input id="loginPassword" type="password" autocomplete="current-password" placeholder="Password"></div>
+  <button id="loginBtn" class="btn gold">Sign in securely</button>
+  <div id="loginStatus" class="status"></div>
+ </div>
+</div>
+<div id="appScreen" class="app hidden">
+<aside><div class="brand"><div><small>BENZ UNISEX FITNESS STUDIO</small></div></div>
+<nav id="nav">
+<button class="active" data-page="dashboard">▦ &nbsp; Dashboard</button><button data-page="members">♙ &nbsp; Members</button><button data-page="plans">◇ &nbsp; Plans</button><button data-page="payments">₹ &nbsp; Payments</button><button data-page="pending">₹ &nbsp; Pending Dues</button><button data-page="renewals">↻ &nbsp; Membership Renewals</button><button data-page="expenses">↗ &nbsp; Expenses</button><button data-page="reports">▥ &nbsp; Profit reports</button><button data-page="backup">⇩ &nbsp; Backup & settings</button><button data-page="staff">♙ &nbsp; Staff Management</button><button data-page="attendance">◷ &nbsp; Attendance</button>
+</nav><div class="asidebottom">YOUR FITNESS, YOUR FUTURE<br><br>Owner-only access</div></aside>
+<main class="main">
+<header class="top"><div><div class="eyebrow">BENZ FITNESS • PRIVATE OWNER APP</div><h1 id="pageTitle">Dashboard</h1></div><div class="actions"><button class="btn" id="exportBtn">Export backup</button><button class="btn gold" id="quickAdd">＋ Add member</button><span id="headerUserName" class="header-user-name" hidden></span><button class="btn" id="headerSignOut">Sign Out</button></div></header>
+<div id="page-dashboard">
+<div class="section" id="dashboardPeriodSection"><h2>Dashboard period</h2>
+<div class="formgrid">
+<div class="field"><label for="dashboardPeriod">View</label><select id="dashboardPeriod"><option value="monthly">Monthly</option><option value="yearly">Yearly</option></select></div>
+<div class="field" id="dashboardMonthWrap"><label for="dashboardMonth">Month</label><input id="dashboardMonth" type="month"></div>
+<div class="field" id="dashboardYearWrap"><label for="dashboardYear">Year</label><input id="dashboardYear" type="number" min="2000" max="2100"></div>
+</div></div>
+
+<div class="cards"><div class="metric"><label>Total members</label><strong id="totalMembers">0</strong><span class="sub">All profiles</span></div><div class="metric"><label>Active memberships</label><strong id="activeMembers">0</strong><span class="sub">Active today</span></div><div class="metric" id="collectedMetric"><label>Payments collected</label><strong id="collected">₹0</strong><span class="sub">Recorded payments</span></div><div class="metric"><label>Pending dues</label><strong id="dues">₹0</strong><span class="sub">Unpaid balances</span></div></div>
+<div class="cards"><div class="metric" id="staffExpiredMetric" hidden><label>Expired memberships</label><strong id="staffExpired">0</strong><span class="sub">Need renewal</span></div></div>
+
+<div class="section"><h2>Recent members</h2></div><div class="cols"><div class="card tablewrap" id="recent"></div><div class="card" id="financialSnapshot"><h2>Financial snapshot</h2><p class="muted">Total expenses</p><h2 id="totalExpenses">₹0</h2><p class="muted">Net cash result</p><h2 id="netProfit">₹0</h2></div></div></div>
+<div id="page-members" class="hidden">
+<div class="toolbar"><input id="memberSearch" aria-label="Search members by name, phone or member ID" class="search" placeholder="Search name, phone or member ID"><button id="addMember" class="btn gold">＋ Add member</button></div>
+<div id="permanentProfilesPanel" class="card" style="margin-bottom:14px" hidden>
+<h2>Permanent Member Profiles</h2>
+<p class="muted">Owner-only profile directory. Changing a phone number here does not edit historical membership or payment records.</p>
+<div class="tablewrap" id="permanentProfilesTable"></div>
+</div>
+<div class="card tablewrap" id="membersTable"></div>
+</div>
+<div id="page-plans" class="hidden"><div class="section"><h2>Membership plans</h2><button id="addPlan" class="btn gold">＋ Add plan</button></div><div class="cards" id="plansGrid"></div></div>
+<div id="page-payments" class="hidden"><div class="toolbar"><input id="paymentSearch" aria-label="Search payments by member or payment method" class="search" placeholder="Search member or payment method"><button id="addPayment" class="btn gold">＋ Record payment</button></div><div class="card tablewrap" id="paymentsTable"></div></div>
+<div id="page-pending" class="hidden"><div class="section"><h2>Pending Dues</h2><p class="muted">Members with outstanding balances</p></div><div class="card tablewrap" id="duesTable"></div></div>
+<div id="page-renewals" class="hidden renewal-page">
+  <div class="renewal-header">
+    <div>
+      <h2>Membership Renewals</h2>
+      <p class="muted">Latest membership per phone number · Expired: last 20 days · Upcoming: next 7 days</p>
+    </div>
+  </div>
+  <div class="renewal-metrics">
+    <div class="metric renewal-expired">
+      <label>Expired (last 20 days)</label>
+      <strong id="renewals">0</strong>
+      <span class="sub">Follow-up required</span>
+    </div>
+    <div class="metric renewal-upcoming">
+      <label>Upcoming (next 7 days)</label>
+      <strong id="upcomingRenewals">0</strong>
+      <span class="sub">Renewal approaching</span>
+    </div>
+  </div>
+  <div id="renewalsList" class="renewals-content"></div>
+</div>
+<div id="page-expenses" class="hidden"><div class="section"><h2>Expense register</h2><button id="addExpense" class="btn gold">＋ Add expense</button></div><div class="card tablewrap" id="expensesTable"></div></div>
+<div id="page-reports" class="hidden">
+<div class="section"><h2>Profit report period</h2>
+<div class="formgrid">
+<div class="field"><label for="reportPeriod">View</label><select id="reportPeriod"><option value="monthly">Monthly</option><option value="yearly">Yearly</option></select></div>
+<div class="field" id="reportMonthWrap"><label for="reportMonth">Month</label><input id="reportMonth" type="month"></div>
+<div class="field" id="reportYearWrap"><label for="reportYear">Year</label><input id="reportYear" type="number" min="2000" max="2100"></div>
+</div></div>
+<div class="cards"><div class="metric"><label>Total income</label><strong id="reportIncome">₹0</strong></div><div class="metric"><label>Total expenses</label><strong id="reportExpenses">₹0</strong></div><div class="metric"><label>Net cash result</label><strong id="reportProfit">₹0</strong></div><div class="metric"><label>Pending dues</label><strong id="reportDues">₹0</strong></div></div><div class="card" style="margin-top:14px"><h2>Summary</h2><p class="muted">Net cash result = payments recorded − expenses recorded. This is an operational summary, not a tax-ready accounting statement.</p><div id="reportTable"></div></div></div>
+<div id="page-backup" class="hidden"><div class="notice">Use Export backup regularly and keep a copy in a safe location. Firebase free tier is not a substitute for a separate backup. This app stores its data in a separate Firebase project when configured.</div><div class="card"><h2>Cloud connection</h2><p class="muted">Firebase web config is not a private key. Never enter service-account credentials here. Your database access must be restricted to your owner UID using the supplied Firestore rules.</p><div class="formgrid" style="margin-top:16px"><div class="field"><label for="cfgApiKey">API key</label><input id="cfgApiKey" placeholder="Firebase web API key"></div><div class="field"><label for="cfgAuthDomain">Auth domain</label><input id="cfgAuthDomain" placeholder="project.firebaseapp.com"></div><div class="field"><label for="cfgProjectId">Project ID</label><input id="cfgProjectId" placeholder="new project ID"></div><div class="field"><label for="cfgAppId">App ID</label><input id="cfgAppId" placeholder="Firebase app ID"></div></div><div class="actions" style="margin-top:14px"><button class="btn gold" id="saveConfig">Save config & reload</button><button class="btn" id="downloadBackup">Download JSON backup</button><button class="btn" id="downloadExcel">Export to Excel (.xlsx)</button><button class="btn" id="signOut">Sign out</button></div><p id="cloudStatus" class="status">Not connected.</p></div><div class="card" style="margin-top:14px"><h2>Restore from JSON backup</h2><p class="muted">Restoring replaces records in this new app's collections. Only restore a backup you trust.</p><label for="restoreFile">Select JSON backup file</label><input id="restoreFile" type="file" accept=".json,application/json" style="max-width:100%"><button id="restoreBtn" class="btn" style="margin-top:12px">Restore selected backup</button></div></div>
+<div id="page-staff" class="hidden">
+ <div class="notice">Manage individual Staff logins here. Maximum 4 active Staff accounts. Deactivated accounts remain in your history but cannot access BENZ GYM records.</div>
+ <div class="cards">
+  <div class="metric"><label>Active Staff</label><strong id="staffActiveCount">0</strong><span class="sub">Maximum 4</span></div>
+  <div class="metric"><label>Staff history</label><strong id="staffTotalCount">0</strong><span class="sub">All accounts</span></div>
+ </div>
+ <div class="section"><h2>Staff accounts</h2><div class="actions"><button class="btn" id="refreshStaff">Refresh</button><button class="btn gold" id="addStaff">＋ Create Staff login</button></div></div>
+ <div class="card tablewrap" id="staffTable"><div class="empty">Loading Staff accounts...</div></div>
+ <p class="muted small">Passwords are never stored in the Staff register. Staff can use the password-reset email if they forget their password.</p>
+</div>
+<div id="page-attendance" class="hidden">
+ <div id="attendanceStaffPanel" class="card">
+  <h2>My Attendance</h2>
+  <p class="muted">Record your working sessions. You can punch in and out multiple times in one day.</p>
+  <div class="actions" style="margin-top:14px">
+   <button class="btn gold" id="attendancePunchIn">Punch In</button>
+   <button class="btn" id="attendancePunchOut" disabled>Punch Out</button>
+  </div>
+  <p id="attendancePunchStatus" class="status">Loading attendance status...</p>
+ </div>
+ <div class="cards" style="margin-top:14px">
+  <div class="metric"><label id="attendanceSummaryLabel">Today's working time</label><strong id="attendanceTotalHours">0h 0m</strong><span class="sub" id="attendanceSessionCount">0 sessions</span></div>
+  <div class="metric"><label>Open session</label><strong id="attendanceOpenStatus">No</strong><span class="sub">Current punch status</span></div>
+ </div>
+ <div id="attendanceOwnerPanel" class="section" hidden>
+  <h2>Staff Attendance Records</h2>
+  <div class="formgrid">
+   <div class="field"><label for="attendanceDateFilter">Work date</label><input id="attendanceDateFilter" type="date"></div>
+   <div class="field"><label for="attendanceStaffFilter">Staff member</label><select id="attendanceStaffFilter"><option value="all">All Full-time Staff</option></select></div>
+  </div>
+  <div class="actions" style="margin-top:12px"><button class="btn" id="attendanceRefresh">Refresh</button><button class="btn gold" id="attendanceExport">Export CSV</button></div>
+ </div>
+ <div class="card tablewrap" style="margin-top:14px" id="attendanceTable"><div class="empty">Attendance records will appear here.</div></div>
+</div>
+</main></div>
+<div id="modalRoot"></div><div id="toastRoot"></div>
+<script type="module">
+import {initializeApp} from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js';
+import {getAuth,onAuthStateChanged,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPasswordResetEmail,signOut,connectAuthEmulator} from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js';
+import {initializeFirestore,collection,doc,getDoc,getDocs,addDoc,setDoc,deleteDoc,writeBatch,runTransaction,serverTimestamp,query,where,Timestamp,updateDoc} from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js';
+import {getFunctions,httpsCallable} from 'https://www.gstatic.com/firebasejs/11.6.0/firebase-functions.js';
+const $=id=>document.getElementById(id), money=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0}).format(Number(n||0)), today=()=>new Date().toISOString().slice(0,10);
+const chennaiDate=(date=new Date())=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(date);
+const formatChennaiDateTime=value=>{const date=value?.toDate?value.toDate():new Date(value);return Number.isNaN(date.getTime())?'—':new Intl.DateTimeFormat('en-IN',{timeZone:'Asia/Kolkata',dateStyle:'medium',timeStyle:'short'}).format(date)};
+
+let app,auth,db,functions,owner=null,userRole='owner',config=null,staffCreatorAuth=null,staffAccounts=[],currentStaffProfile=null,records={members:[],plans:[],payments:[],expenses:[],duesClosures:[]};
+let permanentProfiles=[];
+let attendanceRecords=[],attendanceLoading=false,attendanceFilterDate='',attendanceFilterStaff='all';
+const defaults=[{id:'monthly',name:'Monthly',months:1,price:1200},{id:'quarterly',name:'Quarterly',months:3,price:3000},{id:'halfyear',name:'Half-yearly',months:6,price:5000},{id:'annual',name:'Annual',months:12,price:9000}];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function msg(t){$('toastRoot').innerHTML=`<div class="toast">${esc(t)}</div>`;setTimeout(()=>$('toastRoot').innerHTML='',3000)}
+function col(name){return collection(db,'gymData',name,'items')}
+
+
+function fmtTable(head,rows){return rows.length?`<table><thead><tr>${head.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table>`:'<div class="empty">No records yet.</div>'}
+function total(arr,key='amount'){return arr.reduce((s,x)=>s+Number(x[key]||0),0)}
+function paid(memberId){
+  if(userRole==='staff'){
+    const m=records.members.find(x=>x.id===memberId);
+    return Number(m?.paidTotal||0);
+  }
+  return total(records.payments.filter(p=>p.memberId===memberId));
+}
+function closedDue(memberId){
+  if(userRole==='staff'){
+    const m=records.members.find(x=>x.id===memberId);
+    return Number(m?.waivedTotal||0);
+  }
+  const m=records.members.find(x=>x.id===memberId);
+  if(!m)return 0;
+  return total(records.duesClosures.filter(x=>
+    x.memberId===memberId &&
+    x.membershipStart===m.start &&
+    x.membershipExpiry===m.expiry &&
+    Number(x.feeAtClosure)===Number(m.fee)
+  ));
+}
+function due(m){
+  if(userRole==='staff')return Math.max(0,Number(m.pendingDue??m.fee??0));
+  return Math.max(0,Number(m.fee||0)-paid(m.id)-closedDue(m.id));
+}
+function isActive(m){return m.start<=today()&&m.expiry>=today()}
+function days(date){return Math.ceil((new Date(date+'T00:00:00')-new Date(today()+'T00:00:00'))/86400000)}
+async function fetchAll(){
+ const allowedCollections=userRole==='owner'
+   ? ['members','plans','payments','expenses','duesClosures']
+   : ['members','plans'];
+ for(const k of Object.keys(records))records[k]=[];
+ permanentProfiles=[];
+ for(const k of allowedCollections){
+   const snap=await getDocs(col(k));
+   records[k]=snap.docs.map(d=>({id:d.id,...d.data()}));
+ }
+ if(userRole==='owner'){
+   const profileSnap=await getDocs(col('permanentMembers'));
+   permanentProfiles=profileSnap.docs.map(d=>({id:d.id,...d.data()}));
+ }
+ if(userRole==='owner'&&!records.plans.length){
+   for(const p of defaults)await setDoc(doc(col('plans'),p.id),p);
+   records.plans=defaults;
+ }
+ render();
+}
+function applyRoleVisibility(){
+ const staff=userRole==='staff';
+ const permanentPanel=$('permanentProfilesPanel');
+ if(permanentPanel)permanentPanel.hidden=staff;
+ const fullTimeStaff=staff&&currentStaffProfile?.staffType==='full-time';
+ document.querySelectorAll('#nav [data-page]').forEach(button=>{
+   const page=button.dataset.page;
+   button.hidden=staff&&!['dashboard','plans','pending','renewals',...(fullTimeStaff?['attendance']:[])].includes(page);
+ });
+ ['page-payments','page-expenses','page-reports','page-backup','page-staff'].forEach(id=>{
+   const el=$(id);
+   if(el)el.hidden=staff;
+ });
+ ['exportBtn','addPlan','addPayment','addExpense','downloadBackup','downloadExcel','restoreBtn','restoreFile','saveConfig','addStaff','refreshStaff'].forEach(id=>{
+   const el=$(id);
+   if(el)el.hidden=staff;
+ });
+ const brand=document.querySelector('.brand small');
+ if(brand)brand.textContent='BENZ UNISEX FITNESS STUDIO';
+ const aside=document.querySelector('.asidebottom');
+ if(aside)aside.textContent=staff?'BENZ GYM • STAFF ACCESS':'YOUR FITNESS, YOUR FUTURE • OWNER ACCESS';
+ const periodSection=$('dashboardPeriodSection');
+ if(periodSection)periodSection.hidden=staff;
+ const collectedMetric=$('collectedMetric');
+ if(collectedMetric)collectedMetric.hidden=staff;
+ const financialSnapshot=$('financialSnapshot');
+ if(financialSnapshot)financialSnapshot.hidden=staff;
+ const expiredMetric=$('staffExpiredMetric');
+ if(expiredMetric)expiredMetric.hidden=!staff;
+ const quickActions=$('staffQuickActions');
+ if(quickActions)quickActions.hidden=!staff;
+
+}
+async function syncMemberBalance(memberId){
+ const index=records.members.findIndex(m=>m.id===memberId);
+ if(index<0)return;
+ const member=records.members[index];
+ const paidTotal=total(records.payments.filter(p=>p.memberId===memberId));
+ const waivedTotal=total(records.duesClosures.filter(x=>
+   x.memberId===memberId &&
+   x.membershipStart===(member.start||'') &&
+   x.membershipExpiry===(member.expiry||'') &&
+   Number(x.feeAtClosure)===Number(member.fee||0)
+ ));
+ const updated={
+   ...member,
+   paidTotal,
+   waivedTotal,
+   pendingDue:Math.max(0,Number(member.fee||0)-paidTotal-waivedTotal),
+   updatedAt:new Date().toISOString()
+ };
+ await setDoc(doc(col('members'),memberId),updated);
+ records.members[index]=updated;
+}
+
+function activityActor(prefix){
+ const actorName=userRole==='staff'
+   ?(currentStaffProfile?.name||owner?.displayName||owner?.email||'Staff')
+   :(owner?.displayName||owner?.email||'Owner');
+ return {
+   [prefix+'ByUid']:owner?.uid||'',
+   [prefix+'ByName']:actorName,
+   [prefix+'ByRole']:userRole
+ };
+}
+
+async function saveRecord(name,row){
+ if(userRole==='staff'&&name!=='members')
+   throw Error('Staff cannot save financial or administrative records.');
+ const id=row.id||crypto.randomUUID();
+ if(userRole==='staff'&&records.members.some(x=>x.id===id))
+   throw Error('Staff cannot edit existing members.');
+ const saved={...row,id,updatedAt:new Date().toISOString()};
+ await setDoc(doc(col(name),id),saved);
+ const i=records[name].findIndex(x=>x.id===id);
+ if(i<0)records[name].push(saved);
+ else records[name][i]=saved;
+ if(userRole==='owner'&&['members','payments','duesClosures'].includes(name)){
+   const memberId=name==='members'?id:row.memberId;
+   if(memberId)await syncMemberBalance(memberId);
+ }
+ render();
+}
+
+async function removeRecord(name,id){
+ if(userRole!=='owner')throw Error('Only the Owner can delete records.');
+ const existing=records[name].find(x=>x.id===id);
+ await deleteDoc(doc(col(name),id));
+ records[name]=records[name].filter(x=>x.id!==id);
+ if(['payments','duesClosures'].includes(name)&&existing?.memberId)
+   await syncMemberBalance(existing.memberId);
+ render();
+}
+
+function waLink(phone,message){
+  let n=String(phone||'').replace(/\D/g,'');
+  if(n.length===10)n='91'+n;
+  else if(n.length===11&&n.startsWith('0'))n='91'+n.slice(1);
+  if(n.length<11||n.length>15)return '';
+  return 'https://wa.me/'+n+'?text='+encodeURIComponent(message);
+}
+function waButton(phone,message,label){
+  const url=waLink(phone,message);
+  return url
+    ? `<a class="btn" href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`
+    : '<span class="muted">Add valid phone</span>';
+}
+function welcomeMessage(m){
+  return `Hi ${m.name||'there'}! Welcome to BENZ GYM! 🎉💪\n\nThank you for joining us.\nMembership plan: ${m.planName||'your selected plan'}\nValid until: ${m.expiry||'please confirm with our team'}\n\nYOUR FITNESS, YOUR FUTURE`;
+}
+function duesMessage(m){
+  return `Hi ${m.name||'there'}! 👋 This is a friendly reminder from BENZ GYM that your pending membership payment is ${money(due(m))}. Please clear the outstanding amount at your convenience. Thank you!`;
+}
+function renewalMessage(m){
+  const n=days(m.expiry);
+  const status=n<0?'Your membership expired on '+m.expiry+'.':'Your membership expires on '+m.expiry+'.';
+  return `Hi ${m.name||'there'}! 💪 ${status} Please contact BENZ GYM to renew your membership and continue your fitness journey. Thank you!`;
+}
+
+
+async function closeMemberDue(memberId){
+  if(userRole!=='owner')throw Error('Only the Owner can close a due.');
+  if(!owner||!owner.uid)throw Error('Owner sign-in required.');
+  const member=records.members.find(m=>m.id===memberId);
+  if(!member)throw Error('Member not found.');
+  const amount=due(member);
+  if(!(amount>0))throw Error('This member has no outstanding due to close.');
+  const reason=prompt('Reason for waiving '+money(amount)+' for '+member.name+':');
+  if(reason===null)return;
+  if(!reason.trim())throw Error('A reason is required.');
+  if(!confirm('OWNER APPROVAL\\n\\nWaive '+money(amount)+' for '+member.name+'?\\n\\nReason: '+reason.trim()+'\\n\\nThis is not a cash payment and cannot be undone from this screen.'))return;
+  await saveRecord('duesClosures',{
+    memberId:member.id,
+    membershipStart:member.start||'',
+    membershipExpiry:member.expiry||'',
+    feeAtClosure:Number(member.fee||0),
+    amount,
+    reason:reason.trim(),
+    date:today(),
+    approvedBy:owner.email||'Owner',
+    approvedByUid:owner.uid,
+    approvedAt:new Date().toISOString()
+  });
+}
+
+function render(){
+const ms=records.members,ps=records.payments,ex=records.expenses;
+const d=ms.reduce((sum,m)=>sum+due(m),0);
+const todayDate=today();
+let mode=$('dashboardPeriod')?.value||'monthly';
+let month=$('dashboardMonth')?.value||todayDate.slice(0,7);
+let year=$('dashboardYear')?.value||todayDate.slice(0,4);
+const dateInPeriod=(date,m,y,view)=>String(date||'').slice(0,view==='monthly'?7:4)===(view==='monthly'?m:y);
+const range=(m,y,view)=>{
+ const start=view==='monthly'?m+'-01':y+'-01-01';
+ const end=view==='monthly'?new Date(Number(m.slice(0,4)),Number(m.slice(5,7)),0).toISOString().slice(0,10):y+'-12-31';
+ return {start,end};
+};
+const activeFor=(m,r)=>!!m.start&&!!m.expiry&&m.start<=r.end&&m.expiry>=r.start;
+const selected=(arr,m,y,view)=>arr.filter(x=>dateInPeriod(x.date,m,y,view));
+const psel=selected(ps,month,year,mode), esel=selected(ex,month,year,mode);
+const income=total(psel),expenseTotal=total(esel),periodRange=range(month,year,mode);
+$('totalMembers').textContent=ms.length;
+$('activeMembers').textContent=ms.filter(isActive).length;
+
+
+$('collected').textContent=money(income);
+$('dues').textContent=money(d);
+$('totalExpenses').textContent=money(expenseTotal);
+$('netProfit').textContent=money(income-expenseTotal);
+const normPhone=m=>String(m.phone||'').replace(/\D/g,'').replace(/^0/,'').replace(/^91(?=\d{10}$)/,'');
+
+const hasNewerMembership=m=>Boolean(m.expiry&&ms.some(other=>other.id!==m.id&&normPhone(other)===normPhone(m)&&other.expiry&&other.expiry>m.expiry));
+
+const latestMemberships=ms.filter(m=>m.expiry&&!hasNewerMembership(m));
+const expiredMemberships=latestMemberships.filter(m=>days(m.expiry)>=-20&&days(m.expiry)<0);
+const upcomingMemberships=latestMemberships.filter(m=>days(m.expiry)>=0&&days(m.expiry)<=7);
+
+$('staffExpired').textContent=expiredMemberships.length;
+$('renewals').textContent=expiredMemberships.length;
+$('upcomingRenewals').textContent=upcomingMemberships.length;
+
+const renewalRows=list=>list.map(m=>{
+  const n=days(m.expiry);
+  const status=n<0
+    ? '<span class="pill bad">Expired — follow up</span>'
+    : '<span class="pill ok">Renew soon</span>';
+  return [
+    memberIdentity(m),
+    esc(m.phone),
+    esc(m.expiry),
+    status,
+    money(due(m)),
+    waButton(m.phone,renewalMessage(m),'WhatsApp Renew')+
+    ' <button class="btn gold" data-plan-renew="'+esc(m.id)+'">Plan Renewal</button>'
+  ];
+});
+
+const expiredTable=expiredMemberships.length
+  ? fmtTable(['Member','Phone','Expiry','Status','Pending','Action'],renewalRows(expiredMemberships.sort((a,b)=>String(a.expiry||'').localeCompare(String(b.expiry||'')))))
+  : '<p class="muted">No memberships expired in the last 20 days.</p>';
+
+const upcomingTable=upcomingMemberships.length
+  ? fmtTable(['Member','Phone','Expiry','Status','Pending','Action'],renewalRows(upcomingMemberships.sort((a,b)=>String(a.expiry||'').localeCompare(String(b.expiry||'')))))
+  : '<p class="muted">No memberships expiring in the next 7 days.</p>';
+
+$('renewalsList').innerHTML=
+  '<div class="renewal-section"><h2>Expired — follow up (last 20 days)</h2><div class="renewal-table-wrap">'+expiredTable+'</div></div>'+
+  '<div class="renewal-section"><h2>Upcoming renewals (next 7 days)</h2><div class="renewal-table-wrap">'+upcomingTable+'</div></div>';
+
+const periodLabel=mode==='monthly'?month:year;
+const dashMonth=$('dashboardMonth'),dashYear=$('dashboardYear');
+if(dashMonth&&!dashMonth.value)dashMonth.value=todayDate.slice(0,7);
+if(dashYear&&!dashYear.value)dashYear.value=todayDate.slice(0,4);
+$('recent').innerHTML=fmtTable(['Member','Phone','Expiry','Status'],ms.slice().sort((a,b)=>(b.createdAt||'').localeCompare(a.createdAt||'')).slice(0,6).map(m=>[memberIdentity(m),esc(m.phone),esc(m.expiry),`<span class="pill ${isActive(m)?'ok':'bad'}">${isActive(m)?'Active':'Expired'}</span>`]));
+const q=($('memberSearch')?.value||'').toLowerCase(), filtered=ms.filter(m=>[m.name,m.phone,m.id,m.permanentMemberId].some(v=>String(v||'').toLowerCase().includes(q)));
+$('membersTable').innerHTML=userRole==='staff'
+ ?fmtTable(['Member','Phone','Plan','Start','Expiry','Fee','Pending','Action'],filtered.map(m=>[memberIdentity(m),esc(m.phone),esc(m.planName),esc(m.start),esc(m.expiry),money(m.fee),money(due(m)),waButton(m.phone,welcomeMessage(m),'WhatsApp Welcome')]))
+ :fmtTable(['Member','Phone','Plan','Start','Expiry','Fee','Due','Created By','Last Renewed By','Actions'],filtered.map(m=>[memberIdentity(m),esc(m.phone),esc(m.planName),esc(m.start),esc(m.expiry),money(m.fee),`<b style="color:${due(m)?'var(--gold2)':'var(--green)'}">${money(due(m))}</b>`,esc(m.createdByName||'Not recorded'),m.renewedByName?esc(m.renewedByName)+'<br><small>'+esc(m.renewedAt||'')+'</small>':'Not recorded',`${waButton(m.phone,welcomeMessage(m),'WhatsApp Welcome')} <button class="btn" data-edit-member="${m.id}">Edit</button> <button class="btn danger" data-del-member="${m.id}">Delete</button> <button class="btn gold" data-member-history="${m.id}">History</button>`]));
+const permanentPanel=$('permanentProfilesPanel');
+if(permanentPanel){
+ permanentPanel.hidden=userRole!=='owner';
+ if(userRole==='owner'){
+  const profiles=permanentProfiles.slice().sort((a,b)=>
+   String(a.id||'').localeCompare(String(b.id||''),undefined,{numeric:true})
+  );
+  $('permanentProfilesTable').innerHTML=fmtTable(
+   ['Permanent Member ID','Member Name','Current Phone','Action'],
+   profiles.map(profile=>[
+    '<strong>'+esc(profile.id)+'</strong>',
+    esc(profile.name||'—'),
+    esc(profile.phone||'—'),
+    '<button class="btn gold" data-change-permanent-phone="'+esc(profile.id)+'">Change Phone</button>'
+   ])
+  );
+ }else{
+  $('permanentProfilesTable').innerHTML='';
+ }
+}
+$('plansGrid').innerHTML=records.plans.map(p=>`<div class="card"><div class="eyebrow">${p.months} MONTH${p.months===1?'':'S'}</div><h2>${esc(p.name)}</h2><h2 style="color:var(--gold2)">${money(p.price)}</h2>${userRole==='owner'?`<button class="btn" data-edit-plan="${p.id}">Edit plan</button> <button class="btn danger" data-del-plan="${p.id}">Delete</button>`:''}</div>`).join('');
+const pq=($('paymentSearch')?.value||'').toLowerCase(), fp=ps.filter(p=>(memberName(p.memberId)+' '+p.method+' '+p.date).toLowerCase().includes(pq));
+$('paymentsTable').innerHTML=fmtTable(['Date','Member','Method','Reference','Amount','Action'],fp.map(p=>[esc(p.date),memberIdentity(records.members.find(m=>m.id===p.memberId)),esc(p.method),esc(p.reference||'—'),money(p.amount),`<button class="btn danger" data-del-payment="${p.id}">Delete</button>`]));
+$('duesTable').innerHTML=userRole==='staff'
+ ?fmtTable(['Member','Phone','Fee','Pending','Action'],ms.filter(m=>due(m)>0).map(m=>[memberIdentity(m),esc(m.phone),money(m.fee),`<b style="color:var(--gold2)">${money(due(m))}</b>`,waButton(m.phone,duesMessage(m),'WhatsApp Reminder')]))
+ :fmtTable(['Member','Phone','Fee','Paid','Waived','Pending','Action'],ms.filter(m=>due(m)>0).map(m=>[memberIdentity(m),esc(m.phone),money(m.fee),money(paid(m.id)),money(closedDue(m.id)),`<b style="color:var(--gold2)">${money(due(m))}</b>`,`${waButton(m.phone,duesMessage(m),'WhatsApp Reminder')} <button class="btn" data-pay-member="${m.id}">Record payment</button> <button class="btn danger" data-close-due="${m.id}">Close due</button>`]));
+$('expensesTable').innerHTML=fmtTable(['Date','Category','Description','Amount','Action'],ex.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(x=>[esc(x.date),esc(x.category),esc(x.description||'—'),money(x.amount),`<button class="btn danger" data-del-expense="${x.id}">Delete</button>`]));
+$('reportIncome').textContent=money(income);$('reportExpenses').textContent=money(expenseTotal);$('reportProfit').textContent=money(income-expenseTotal);$('reportDues').textContent=money(d);
+const reportMode=$('reportPeriod')?.value||'monthly',reportMonth=$('reportMonth')?.value||todayDate.slice(0,7),reportYear=$('reportYear')?.value||todayDate.slice(0,4);
+const rp=selected(ps,reportMonth,reportYear,reportMode), re=selected(ex,reportMonth,reportYear,reportMode);
+const ri=total(rp),ro=total(re);
+$('reportIncome').textContent=money(ri);$('reportExpenses').textContent=money(ro);$('reportProfit').textContent=money(ri-ro);
+$('reportTable').innerHTML=fmtTable(['Metric','Value'],[['Period',reportMode==='monthly'?reportMonth:reportYear],['Payments recorded',money(ri)],['Expenses recorded',money(ro)],['Net cash result',money(ri-ro)],['Pending dues — all members',money(d)],['Member count — all time',ms.length],['Active memberships during period',ms.filter(m=>activeFor(m,range(reportMonth,reportYear,reportMode))).length]]);
+if(reportMode==='yearly'){
+ const rows=[];
+ for(let n=1;n<=12;n++){const mo=String(n).padStart(2,'0'),key=reportYear+'-'+mo,a=total(ps.filter(p=>String(p.date||'').slice(0,7)===key)),b=total(ex.filter(x=>String(x.date||'').slice(0,7)===key));rows.push([key,money(a),money(b),money(a-b)])}
+ $('reportTable').innerHTML+='<h3>Monthly breakdown</h3>'+fmtTable(['Month','Payments','Expenses','Net result'],rows);
+}
+const syncControls=(prefix)=>{
+ const modeEl=$(prefix+'Period'),monthEl=$(prefix+'Month'),yearEl=$(prefix+'Year');
+ if(!modeEl||!monthEl||!yearEl)return;
+ const m=monthEl.value||todayDate.slice(0,7),y=yearEl.value||todayDate.slice(0,4);
+ $(prefix+'MonthWrap').style.display=modeEl.value==='monthly'?'':'none';
+ $(prefix+'YearWrap').style.display=modeEl.value==='yearly'?'':'none';
+ if(!modeEl.dataset.bound){
+  modeEl.addEventListener('change',render);
+  monthEl.addEventListener('change',()=>{if(monthEl.value)yearEl.value=monthEl.value.slice(0,4);render()});
+  yearEl.addEventListener('change',()=>{if(/^\d{4}$/.test(yearEl.value)){monthEl.value=yearEl.value+'-'+(monthEl.value.slice(5,7)||todayDate.slice(5,7));render()}});
+  modeEl.dataset.bound='1';
+ }
+ if(!monthEl.value)monthEl.value=m;
+ if(!yearEl.value)yearEl.value=y;
+};
+syncControls('dashboard');syncControls('report');
+}
+async function loadStaffAccounts(){
+ if(userRole!=='owner')throw Error('Only the Owner can view Staff accounts.');
+
+ // Safely migrate the existing Vishal login into the Staff register.
+ const legacyUid='OR5bsPvrmxeB3BorWDluoMkWzea2';
+ const legacyRef=doc(col('staffAccess'),legacyUid);
+ const legacySnap=await getDoc(legacyRef);
+ if(!legacySnap.exists()){
+  const now=new Date().toISOString();
+  await setDoc(legacyRef,{
+   uid:legacyUid,
+   name:'Vishal',
+   email:'vishalivivvitha@gmail.com',
+   active:true,
+   createdAt:now,
+   updatedAt:now
+  });
+ }
+
+ const snap=await getDocs(col('staffAccess'));
+ staffAccounts=snap.docs.map(d=>({uid:d.id,...d.data()})).sort((a,b)=>String(a.name||'').localeCompare(String(b.name||'')));
+ renderStaffAccounts();
+}
+function renderStaffAccounts(){
+ const active=staffAccounts.filter(x=>x.active===true).length;
+ $('staffActiveCount').textContent=active;
+ $('staffTotalCount').textContent=staffAccounts.length;
+ $('addStaff').disabled=active>=4;
+ $('addStaff').title=active>=4?'Deactivate an account before creating another':'Create a Staff login';
+ $('staffTable').innerHTML=staffAccounts.length?fmtTable(
+  ['Name','Email','Staff Type','Status','Created','Actions'],
+  staffAccounts.map(x=>[
+   esc(x.name||'—'),esc(x.email||'—'),
+   x.staffType==='full-time'?'Full-time':x.staffType==='part-time'?'Part-time':'Not set',
+   x.active?'<span class="pill ok">Active</span>':'<span class="pill bad">Inactive</span>',
+   esc(String(x.createdAt||'').slice(0,10)||'—'),
+   `${x.active?`<button class="btn danger" data-staff-toggle="${esc(x.uid)}" data-active="false">Deactivate</button>`:`<button class="btn" data-staff-toggle="${esc(x.uid)}" data-active="true">Activate</button>`}
+    <button class="btn" data-staff-type="${esc(x.uid)}">Edit Staff Type</button>
+    <button class="btn" data-staff-reset="${esc(x.email||'')}">Send reset email</button>`
+  ])
+ ):'<div class="empty">No Staff accounts registered yet.</div>';
+}
+async function createStaffAccount(){
+ if(userRole!=='owner')throw Error('Only the Owner can create Staff accounts.');
+ const active=staffAccounts.filter(x=>x.active===true).length;
+ if(active>=4)throw Error('You already have 4 active Staff accounts. Deactivate one first.');
+ openModal('Create Staff login',
+  f('Staff full name','name')+
+  f('Staff email address','email',{type:'email'})+
+  f('Staff type','staffType',{options:[
+   {value:'full-time',label:'Full-time'},
+   {value:'part-time',label:'Part-time'}
+  ]})+
+  f('Temporary password (minimum 6 characters)','password',{type:'password'}),
+  async d=>{
+   const name=d.name.trim(),email=d.email.trim().toLowerCase(),password=d.password,staffType=d.staffType;
+   if(!name||!email||password.length<6||!['full-time','part-time'].includes(staffType))throw Error('Enter a name, valid email, Staff type and password of at least 6 characters.');
+   const duplicate=staffAccounts.some(x=>String(x.email||'').toLowerCase()===email);
+   if(duplicate)throw Error('This email is already in the Staff register.');
+   if(!staffCreatorAuth){
+    const secondaryApp=initializeApp(config,'benz-staff-creator');
+    staffCreatorAuth=getAuth(secondaryApp);connectAuthEmulator(staffCreatorAuth,'https://9199-cs-27773786078-default.cs-asia-southeast1-cash.cloudshell.dev',{disableWarnings:true});
+   }
+   let credential;
+   try{
+    credential=await createUserWithEmailAndPassword(staffCreatorAuth,email,password);
+   }catch(e){
+    throw Error('Firebase could not create this login: '+e.message);
+   }
+   const uid=credential.user.uid;
+   await signOut(staffCreatorAuth);
+   try{
+    await setDoc(doc(col('staffAccess'),uid),{
+     uid,name,email,staffType,active:true,
+     createdAt:new Date().toISOString(),
+     updatedAt:new Date().toISOString()
+    });
+   }catch(e){
+    throw Error('The Firebase login was created, but saving its Staff access record failed. Do not create it again. Contact the Owner to resolve this account. Details: '+e.message);
+   }
+   await loadStaffAccounts();
+   msg('Staff login created successfully.');
+  }
+ );
+}
+async function editStaffType(uid){
+ if(userRole!=='owner')throw Error('Only the Owner can change Staff Type.');
+ const staff=staffAccounts.find(x=>x.uid===uid);
+ if(!staff)throw Error('Staff account not found.');
+ openModal('Edit Staff Type',
+  f('Staff type','staffType',{value:staff.staffType||'',options:[
+   {value:'',label:'Select Staff Type'},
+   {value:'full-time',label:'Full-time'},
+   {value:'part-time',label:'Part-time'}
+  ]}),
+  async d=>{
+   if(!['full-time','part-time'].includes(d.staffType))throw Error('Please select Full-time or Part-time.');
+   const ref=doc(col('staffAccess'),uid);
+   const snap=await getDoc(ref);
+   if(!snap.exists())throw Error('Staff account not found.');
+   await setDoc(ref,{...snap.data(),staffType:d.staffType,updatedAt:new Date().toISOString()});
+   await loadStaffAccounts();
+   msg('Staff Type updated successfully.');
+  }
+ );
+}
+async function setStaffActive(uid,active){
+ if(userRole!=='owner')throw Error('Only the Owner can change Staff access.');
+ const ref=doc(col('staffAccess'),uid);
+ const snap=await getDoc(ref);
+ if(!snap.exists())throw Error('Staff account not found.');
+ const current=snap.data();
+ if(active&&staffAccounts.filter(x=>x.active===true).length>=4)throw Error('Maximum 4 active Staff accounts reached.');
+ await setDoc(ref,{...current,active,updatedAt:new Date().toISOString()});
+ await loadStaffAccounts();
+ msg(active?'Staff account activated.':'Staff account deactivated. Access to gym records is blocked.');
+}
+
+function attendanceDateValue(value){
+ const date=value?.toDate?value.toDate():new Date(value);
+ return Number.isNaN(date.getTime())?'':chennaiDate(date);
+}
+function attendanceDuration(start,end){
+ const a=start?.toDate?start.toDate():new Date(start);
+ const b=end?(end.toDate?end.toDate():new Date(end)):new Date();
+ const minutes=Math.max(0,Math.floor((b-a)/60000));
+ return {minutes,label:Math.floor(minutes/60)+'h '+(minutes%60)+'m'};
+}
+async function loadAttendance(){
+ if(userRole==='staff'&&currentStaffProfile?.staffType!=='full-time'){
+  throw Error('Attendance is available only to Full-time Staff.');
+ }
+ attendanceLoading=true;
+ const isOwner=userRole==='owner';
+ $('attendanceExport').hidden=!isOwner;
+ $('attendanceExport').disabled=!isOwner;
+ $('attendanceStaffPanel').hidden=isOwner;
+ $('attendanceOwnerPanel').hidden=!isOwner;
+ if(isOwner){
+  if(!$('attendanceDateFilter').value)$('attendanceDateFilter').value=chennaiDate();
+  const [attendanceSnap,staffSnap]=await Promise.all([
+   getDocs(col('attendance')),
+   getDocs(col('staffAccess'))
+  ]);
+  attendanceRecords=attendanceSnap.docs.map(d=>({id:d.id,...d.data()}));
+  staffAccounts=staffSnap.docs.map(d=>({uid:d.id,...d.data()}));
+  const filter=$('attendanceStaffFilter');
+  const selected=attendanceFilterStaff;
+  filter.innerHTML='<option value="all">All Full-time Staff</option>'+staffAccounts.filter(x=>x.staffType==='full-time').map(x=>`<option value="${esc(x.uid)}">${esc(x.name||x.email||x.uid)}</option>`).join('');
+  filter.value=staffAccounts.some(x=>x.uid===selected&&x.staffType==='full-time')?selected:'all';
+  attendanceFilterStaff=filter.value;
+ }else{
+  const snap=await getDocs(query(col('attendance'),where('staffUid','==',owner.uid)));
+  attendanceRecords=snap.docs.map(d=>({id:d.id,...d.data()}));
+ }
+ attendanceLoading=false;
+ renderAttendance();
+}
+function exportAttendanceCSV(){
+ if(userRole!=='owner')throw Error('Only the Owner can export attendance.');
+ const dateFilter=$('attendanceDateFilter').value;
+ const staffFilter=$('attendanceStaffFilter').value;
+ const rows=attendanceRecords.filter(x=>(!dateFilter||x.workDate===dateFilter)&&(staffFilter==='all'||x.staffUid===staffFilter));
+ const quote=value=>'"'+String(value??'').replace(/"/g,'""')+'"';
+ const data=[['Work Date','Staff Name','Staff Email','Punch In','Punch Out','Duration','Status']];
+ rows.forEach(x=>{
+  const duration=attendanceDuration(x.punchInAt,x.punchOutAt);
+  data.push([x.workDate,x.staffName,x.staffEmail,formatChennaiDateTime(x.punchInAt),x.punchOutAt?formatChennaiDateTime(x.punchOutAt):'',duration.label,x.punchOutAt?'Completed':'Open']);
+ });
+ const csv='\\ufeff'+data.map(row=>row.map(quote).join(',')).join('\\r\\n');
+ const blob=new Blob([csv],{type:'text/csv;charset=utf-8;'});
+ const url=URL.createObjectURL(blob);
+ const link=document.createElement('a');
+ link.href=url;
+ link.download='BENZ-GYM-Attendance-'+(dateFilter||'All-Dates')+'.csv';
+ link.click();
+ URL.revokeObjectURL(url);
+ msg('Attendance CSV exported.');
+}
+function renderAttendance(){
+ const isOwner=userRole==='owner';
+ const todayDate=chennaiDate();
+ const ownRecords=attendanceRecords.filter(x=>isOwner||x.staffUid===owner?.uid);
+ const todays=ownRecords.filter(x=>x.workDate===todayDate);
+ const totalMinutes=todays.reduce((sum,x)=>sum+attendanceDuration(x.punchInAt,x.punchOutAt).minutes,0);
+ $('attendanceTotalHours').textContent=Math.floor(totalMinutes/60)+'h '+(totalMinutes%60)+'m';
+ $('attendanceSessionCount').textContent=todays.length+' sessions today';
+ const open=ownRecords.find(x=>!x.punchOutAt);
+ $('attendanceOpenStatus').textContent=open?'Yes':'No';
+ $('attendancePunchIn').disabled=!!open||attendanceLoading;
+ $('attendancePunchOut').disabled=!open||attendanceLoading;
+ $('attendancePunchStatus').textContent=open?'Punched in at '+formatChennaiDateTime(open.punchInAt):'No open session. You can punch in.';
+ const dateFilter=isOwner?$('attendanceDateFilter').value:todayDate;
+ const staffFilter=isOwner?$('attendanceStaffFilter').value:'all';
+ const shown=ownRecords.filter(x=>(!dateFilter||x.workDate===dateFilter)&&(staffFilter==='all'||x.staffUid===staffFilter)).sort((a,b)=>String(b.workDate||'').localeCompare(String(a.workDate||''))||((b.punchInAt?.toMillis?.()||0)-(a.punchInAt?.toMillis?.()||0)));
+ $('attendanceTable').innerHTML=shown.length?fmtTable(
+  isOwner?['Date','Staff','Punch In','Punch Out','Duration','Status','Action']:['Date','Punch In','Punch Out','Duration','Status'],
+  shown.map(x=>{
+   const duration=attendanceDuration(x.punchInAt,x.punchOutAt);
+   const status=x.punchOutAt?'Completed':'Open';
+   const cells=[esc(x.workDate||'—')];
+   if(isOwner)cells.push(esc(x.staffName||staffAccounts.find(a=>a.uid===x.staffUid)?.name||'—'));
+   cells.push(esc(formatChennaiDateTime(x.punchInAt)),esc(x.punchOutAt?formatChennaiDateTime(x.punchOutAt):'—'),esc(duration.label),status==='Open'?'<span class="pill ok">Open</span>':'<span class="pill">Completed</span>');
+   if(isOwner)cells.push(`<button class="btn" data-attendance-edit="${esc(x.id)}">Edit</button>`);
+   return cells;
+  })
+ ):'<div class="empty">No attendance records found.</div>';
+}
+
+
+async function attendancePunchIn(){
+ if(userRole!=='staff'||currentStaffProfile?.staffType!=='full-time')throw Error('Only Full-time Staff can punch in.');
+ const uid=owner.uid;
+ const stateRef=doc(db,'gymData','attendanceState','items',uid);
+ const sessionRef=doc(col('attendance'));
+ await runTransaction(db,async transaction=>{
+  const stateSnap=await transaction.get(stateRef);
+  if(stateSnap.exists()&&stateSnap.data().openSessionId)throw Error('You already have an open session. Punch out first.');
+  transaction.set(sessionRef,{
+   staffUid:uid,
+   staffName:currentStaffProfile.name||owner.displayName||owner.email,
+   staffEmail:owner.email||'',
+   workDate:chennaiDate(),
+   punchInAt:serverTimestamp(),
+   punchOutAt:null,
+   createdAt:serverTimestamp(),
+   updatedAt:serverTimestamp()
+  });
+  transaction.set(stateRef,{
+   staffUid:uid,
+   openSessionId:sessionRef.id,
+   updatedAt:serverTimestamp()
+  });
+ });
+ await loadAttendance();
+ msg('Punch In recorded successfully.');
+}
+async function attendancePunchOut(){
+ if(userRole!=='staff'||currentStaffProfile?.staffType!=='full-time')throw Error('Only Full-time Staff can punch out.');
+ const uid=owner.uid;
+ const stateRef=doc(db,'gymData','attendanceState','items',uid);
+ await runTransaction(db,async transaction=>{
+  const stateSnap=await transaction.get(stateRef);
+  if(!stateSnap.exists()||!stateSnap.data().openSessionId)throw Error('No open attendance session found.');
+  const sessionRef=doc(col('attendance'),stateSnap.data().openSessionId);
+  const sessionSnap=await transaction.get(sessionRef);
+  if(!sessionSnap.exists()||sessionSnap.data().staffUid!==uid||sessionSnap.data().punchOutAt)throw Error('Open attendance session is invalid. Contact the Owner.');
+  transaction.update(sessionRef,{punchOutAt:serverTimestamp(),updatedAt:serverTimestamp()});
+  transaction.update(stateRef,{openSessionId:null,updatedAt:serverTimestamp()});
+ });
+ await loadAttendance();
+ msg('Punch Out recorded successfully.');
+}
+
+
+function toChennaiInput(value){
+ const date=value?.toDate?value.toDate():new Date(value);
+ if(Number.isNaN(date.getTime()))return '';
+ const parts=new Intl.DateTimeFormat('en-CA',{
+  timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit',
+  hour:'2-digit',minute:'2-digit',hourCycle:'h23'
+ }).formatToParts(date);
+ const v=Object.fromEntries(parts.map(x=>[x.type,x.value]));
+ return `${v.year}-${v.month}-${v.day}T${v.hour}:${v.minute}`;
+}
+function chennaiInputToDate(value){
+ const match=/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/.exec(value||'');
+ if(!match)throw Error('Enter a valid Chennai date and time.');
+ const [,y,m,d,h,min]=match.map(Number);
+ const utc=Date.UTC(y,m-1,d,h,min)-330*60000;
+ const result=new Date(utc);
+ if(chennaiDate(result)!==`${String(y).padStart(4,'0')}-${String(m).padStart(2,'0')}-${String(d).padStart(2,'0')}`){
+  throw Error('Invalid date or time.');
+ }
+ return result;
+}
+function editAttendanceRecord(id){
+ if(userRole!=='owner')return msg('Only the Owner can correct attendance.');
+ const record=attendanceRecords.find(x=>x.id===id);
+ if(!record)return msg('Attendance record not found. Refresh and try again.');
+ const fields=
+  f('Punch In (Chennai time)','punchIn',{type:'datetime-local',value:toChennaiInput(record.punchInAt),full:true})+
+  f('Punch Out (leave blank if still open)','punchOut',{type:'datetime-local',value:record.punchOutAt?toChennaiInput(record.punchOutAt):'',required:false,full:true})+
+  f('Correction reason (minimum 5 characters)','reason',{required:true,full:true,placeholder:'Explain why this correction is required.'});
+ openModal('Correct Attendance Record',fields,async values=>{
+  if(userRole!=='owner'||!owner)throw Error('Owner authentication required.');
+  const reason=String(values.reason||'').trim();
+  if(reason.length<5)throw Error('Correction reason must contain at least 5 characters.');
+  const punchInDate=chennaiInputToDate(values.punchIn);
+  const punchOutDate=values.punchOut?chennaiInputToDate(values.punchOut):null;
+  if(chennaiDate(punchInDate)!==record.workDate)throw Error('Punch In date must remain the original work date.');
+  if(Boolean(punchOutDate)!==Boolean(record.punchOutAt))throw Error('Correction cannot change an open session into a completed session, or the reverse.');
+  if(punchOutDate&&punchOutDate<=punchInDate)throw Error('Punch Out must be later than Punch In.');
+  const newPunchIn=Timestamp.fromDate(punchInDate);
+  const newPunchOut=punchOutDate?Timestamp.fromDate(punchOutDate):null;
+  const previousHistory=Array.isArray(record.correctionHistory)?record.correctionHistory:[];
+  const historyEntry={
+   correctedByUid:owner.uid,
+   correctedByEmail:owner.email||'',
+   reason,
+   correctedAt:Timestamp.now(),
+   previousPunchInAt:record.punchInAt,
+   previousPunchOutAt:record.punchOutAt??null,
+   newPunchInAt:newPunchIn,
+   newPunchOutAt:newPunchOut
+  };
+  await updateDoc(doc(col('attendance'),id),{
+   punchInAt:newPunchIn,
+   punchOutAt:newPunchOut,
+   updatedAt:serverTimestamp(),
+   correctionHistory:[...previousHistory,historyEntry]
+  });
+  await loadAttendance();
+  msg('Attendance corrected. Audit history saved.');
+ });
+}
+
+function memberName(id){return records.members.find(m=>m.id===id)?.name||'Unknown'}
+
+function memberIdentity(m){
+ if(!m)return '<span class="member-identity-name">Unknown</span>';
+ const name=String(m.name||'Unknown');
+ const initial=esc(name.trim().charAt(0).toUpperCase()||'?');
+ const photo=m.photoDisplayUrl
+   ? `<img class="member-avatar" src="${esc(m.photoDisplayUrl)}" alt="${esc(name)}" loading="lazy">`
+   : `<span class="member-avatar member-avatar-placeholder">${initial}</span>`;
+ const memberId = m.permanentMemberId
+   ? `<small style="display:block;color:var(--gold2);font-size:11px;font-weight:700">${esc(m.permanentMemberId)}</small>`
+   : '';
+ return `<div class="member-identity">${photo}<span><span class="member-identity-name">${esc(name)}</span>${memberId}</span></div>`;
+}
+function goto(page){
+ const staffPages=['dashboard','plans','pending','renewals'];
+ const fullTimeStaff=userRole==='staff'&&currentStaffProfile?.staffType==='full-time';
+ if(userRole==='staff'&&(!staffPages.includes(page)&&!(page==='attendance'&&fullTimeStaff))){
+   msg('You do not have permission to open this page.');
+   return;
+ }
+ document.querySelectorAll('main [id^="page-"]').forEach(x=>x.classList.add('hidden'));
+ const target=$('page-'+page);
+ if(!target){msg('Page not found.');return}
+ target.classList.remove('hidden');
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
+ const names={dashboard:'Dashboard',members:'Members',plans:'Membership plans',payments:'Payments',pending:'Pending Dues',renewals:'Membership Renewals',expenses:'Expenses',reports:'Profit reports',backup:'Backup & settings',staff:'Staff Management',attendance:'Attendance'};
+ $('pageTitle').textContent=names[page]||'BENZ GYM';
+ render();
+ if(page==='staff'&&userRole==='owner')loadStaffAccounts().catch(e=>msg('Staff list failed: '+e.message));
+ if(page==='attendance')loadAttendance().catch(e=>msg('Attendance loading failed: '+e.message));
+}
+$('nav').onclick=e=>{const b=e.target.closest('[data-page]');if(b)goto(b.dataset.page)};document.body.addEventListener('click',e=>{const b=e.target.closest('[data-goto]');if(b)goto(b.dataset.goto)});
+function f(label,name,opt={}){
+ const fieldId=`field-${name}`;
+ return `<div class="field field-${name} ${opt.full?'full':''} ${opt.required===false?'optional':'required'}"><label for="${fieldId}">${label}</label>${opt.options?`<select id="${fieldId}" name="${name}" ${opt.required===false?"":"required"}>${opt.options.map(o=>`<option value="${esc(o.value)}" ${o.value===opt.value?'selected':''}>${esc(o.label)}</option>`).join('')}</select>`:`<input id="${fieldId}" name="${name}" type="${opt.type||'text'}" value="${esc(opt.value??'')}" ${opt.required===false?'':'required'} ${opt.min!==undefined?`min="${opt.min}"`:''} ${opt.step?`step="${opt.step}"`:''} placeholder="${opt.placeholder||''}">`}</div>`}
+
+function openModal(title,fields,save){
+const renewalModal=String(title).startsWith('Plan Renewal');
+$('modalRoot').innerHTML=`<div class="modalback ${renewalModal?'renewal-modalback':''}"><div class="modal ${renewalModal?'renewal-modal':''}"><div class="modalhead"><h2>${title}</h2><button class="btn" id="modalClose">✕</button></div><form id="editForm"><div class="formgrid ${renewalModal?'renewal-formgrid':''}">${Array.isArray(fields)?fields.join(""):fields}</div><div class="actions" style="justify-content:flex-end;margin-top:18px"><button type="button" class="btn" id="modalCancel">Cancel</button><button class="btn gold">Save</button></div></form></div></div>`;
+$('modalClose').onclick=$('modalCancel').onclick=()=>$('modalRoot').innerHTML='';
+const form=$('editForm');
+const refreshExpiry=()=>{
+  const start=form.elements.namedItem('start');
+  const planId=form.elements.namedItem('planId');
+  const expiry=form.elements.namedItem('expiry');
+  if(!start||!planId||!expiry)return;
+  const plan=records.plans.find(p=>p.id===planId.value);
+  expiry.value=calculateExpiry(start.value,plan?.months||1);
+};
+if(form.elements.namedItem('start')&&form.elements.namedItem('planId')&&form.elements.namedItem('expiry')){
+  form.elements.namedItem('start').addEventListener('change',refreshExpiry);
+  form.elements.namedItem('planId').addEventListener('change',()=>{
+    refreshExpiry();
+    const plan=records.plans.find(p=>p.id===form.elements.namedItem('planId').value);
+    const fee=form.elements.namedItem('fee');
+    if(plan&&fee)fee.value=plan.price;
+  });
+  refreshExpiry();
+}
+form.onsubmit=async e=>{e.preventDefault();try{await save(Object.fromEntries(new FormData(e.target)));$('modalRoot').innerHTML='';msg('Saved');}catch(err){msg('Save failed: '+err.message)}};
+}
+function calculateExpiry(start, months) {
+  if (!start || !Number.isFinite(Number(months)) || Number(months) < 1) return '';
+  const [year, month, day] = start.split('-').map(Number);
+  const target = new Date(Date.UTC(year, month - 1 + Number(months), 1));
+  const lastDay = new Date(Date.UTC(
+    target.getUTCFullYear(), target.getUTCMonth() + 1, 0
+  )).getUTCDate();
+  return new Date(Date.UTC(
+    target.getUTCFullYear(), target.getUTCMonth(), Math.min(day, lastDay)
+  )).toISOString().slice(0, 10);
+}
+
+
+
+
+
+function planRenewal(m){
+  if(!m||!m.id){msg('Member details not found.');return}
+  const planOpts=records.plans.map(p=>({value:p.id,label:p.name+' — '+money(p.price)}));
+  const start=today();
+
+  openModal('Plan Renewal — '+esc(m.name),[
+    f('Member name','memberName',{value:m.name,full:true}),
+    f('Phone','phone',{value:m.phone,full:true}),
+    f('Previous expiry','previousExpiry',{value:m.expiry||'',full:true}),
+    f('New membership plan','planId',{options:planOpts,required:true,full:true}),
+    f('New start date','start',{type:'date',value:start,required:true}),
+    f('New expiry date','expiry',{type:'date',required:true}),
+    f('Renewal fee','fee',{type:'number',required:false,min:0,step:'1',value:records.plans.find(p=>p.id===records.plans[0]?.id)?.price??0,placeholder:'Enter renewal fee',full:true}),
+    f('Notes','notes',{required:false,full:true,placeholder:'Add notes (optional)'})
+  ],async d=>{
+    const plan=records.plans.find(p=>p.id===d.planId);
+    if(!plan)throw Error('Please select a valid membership plan.');
+
+    const fee=Number(d.fee);
+    if(!Number.isFinite(fee)||fee<0)
+      throw Error('Enter a valid renewal fee.');
+
+    const renewMemberCall=httpsCallable(functions,'renewMember');
+    const result=await renewMemberCall({
+      sourceMemberId:m.id,
+      planId:plan.id,
+      start:d.start,
+      expiry:d.expiry,
+      fee,
+      notes:d.notes||''
+    });
+
+    const saved=result.data.membership;
+    records.members.push(saved);
+    render();
+  });
+}
+
+async function changePermanentMemberPhone(permanentMemberId){
+ if(userRole!=='owner'||!owner||owner.uid!=='d19ZegLqjRS8kD9wA7PaMWRJljG2'){
+  throw Error('Only the authorised Owner can change a permanent member phone number.');
+ }
+ const profile=permanentProfiles.find(item=>item.id===permanentMemberId);
+ if(!profile)throw Error('Permanent member profile not found. Refresh and try again.');
+
+ openModal(
+  'Change Phone — '+esc(profile.id),
+  '<div class="notice">Current phone: <strong>'+esc(profile.phone||'Not recorded')+'</strong><br>Only the permanent profile and phone index will be updated. Membership and payment history will remain unchanged.</div>'+
+  f('New phone number','newPhone',{
+   required:true,full:true,value:'',
+   placeholder:'Enter new 10-digit Indian mobile number'
+  }),
+  async d=>{
+   const newPhone=String(d.newPhone||'').trim();
+   if(!newPhone)throw Error('Enter the new phone number.');
+   if(!confirm('Confirm phone change for '+profile.id+'?\\n\\nThe permanent Member ID will remain the same.'))return;
+
+   const updatePhoneCall=httpsCallable(functions,'updatePermanentMemberPhone');
+   const result=await updatePhoneCall({
+    permanentMemberId:profile.id,
+    newPhone
+   });
+
+   if(result.data?.permanentMemberId!==profile.id){
+    throw Error('Unexpected response. Refresh the profile directory before continuing.');
+   }
+
+   await fetchAll();
+   msg('Phone number updated. Permanent Member ID '+profile.id+' retained.');
+  }
+ );
+}
+
+function editMember(m={}) {
+  if(userRole==='staff'&&m.id){
+    msg('Staff can add new members but cannot edit existing members.');
+    return;
+  }
+
+  const isNew=!m.id;
+  const planOpts=records.plans.map(p=>({value:p.id,label:`${p.name} — ${money(p.price)}`}));
+
+  openModal(
+    m.id?'Edit member':'Add member',
+    f('Full name','name',{value:m.name})+
+    f('Phone','phone',{value:m.phone})+
+    f('Email (optional)','email',{type:'email',required:false,value:m.email})+
+    (userRole==='owner'&&isNew
+      ?f('Existing permanent Member ID (optional)','existingPermanentMemberId',{
+        required:false,
+        full:true,
+        value:'',
+        options:[
+          {value:'',label:'Create a new permanent profile'},
+          ...permanentProfiles
+            .slice()
+            .sort((a,b)=>String(a.id).localeCompare(String(b.id),undefined,{numeric:true}))
+            .map(profile=>({
+              value:profile.id,
+              label:profile.id+' — '+(profile.name||'Name unavailable')+' — '+(profile.phone||'No phone')
+            }))
+        ]
+      })
+      :'')+
+    f('Plan','planId',{options:planOpts,value:m.planId||records.plans[0]?.id})+
+    f('Start date','start',{type:'date',value:m.start||today()})+
+    f('Expiry date (automatic)','expiry',{type:'date',value:m.expiry||calculateExpiry(m.start||today(),records.plans.find(x=>x.id===(m.planId||records.plans[0]?.id))?.months||1)})+
+    f('Total fee (₹)','fee',{type:'number',min:0,step:'1',value:m.fee??records.plans[0]?.price??0})+
+    f('Notes','notes',{value:m.notes,required:false,full:true}),
+    async d=>{
+      if(userRole==='staff'&&m.id)
+        throw Error('Staff cannot edit existing members.');
+
+      const p=records.plans.find(x=>x.id===d.planId);
+      if(!p)throw Error('Please select a valid membership plan.');
+
+      const fee=Number(d.fee);
+      if(!Number.isFinite(fee)||fee<0)
+        throw Error('Enter a valid membership fee.');
+
+      const expiry=calculateExpiry(d.start,p.months||1);
+
+      if(isNew){
+        const memberPayload={
+          name:d.name.trim(),
+          phone:d.phone.trim(),
+          email:(d.email||'').trim(),
+          planId:d.planId,
+          start:d.start,
+          expiry,
+          fee,
+          notes:d.notes||''
+        };
+
+        if(userRole==='owner'&&d.existingPermanentMemberId){
+          memberPayload.existingPermanentMemberId=d.existingPermanentMemberId;
+        }
+
+        const createMemberCall=httpsCallable(functions,'createMember');
+        const result=await createMemberCall({member:memberPayload});
+        const saved=result.data.membership;
+
+        records.members.push(saved);
+
+        if(!permanentProfiles.some(profile=>profile.id===result.data.permanentMemberId)){
+          permanentProfiles.push({
+            id:result.data.permanentMemberId,
+            name:saved.name,
+            phone:saved.phone
+          });
+        }
+
+        render();
+      }else{
+        const updatedMember={
+          ...m,
+          id:m.id,
+          name:d.name.trim(),
+          phone:d.phone.trim(),
+          email:(d.email||'').trim(),
+          planId:d.planId,
+          planName:p.name||'Custom',
+          start:d.start,
+          expiry,
+          fee,
+          notes:d.notes||'',
+          createdAt:m.createdAt||new Date().toISOString()
+        };
+
+        await saveRecord('members',updatedMember);
+      }
+    }
+  );
+}
+
+function editPlan(p={}){openModal(p.id?'Edit plan':'Add plan',f('Plan name','name',{value:p.name})+f('Duration in months','months',{type:'number',min:1,value:p.months||1})+f('Price (₹)','price',{type:'number',min:0,step:'1',value:p.price||''}),async d=>saveRecord('plans',{...p,name:d.name.trim(),months:Number(d.months),price:Number(d.price)}))}
+function editPayment(memberId=''){if(!records.members.length){msg('Add a member first');return}openModal('Record payment',f('Member','memberId',{options:records.members.map(m=>({value:m.id,label:`${m.name} — ${m.phone}`})),value:memberId||records.members[0].id})+f('Amount (₹)','amount',{type:'number',min:1,step:'1'})+f('Date','date',{type:'date',value:today()})+f('Method','method',{options:['GPay / UPI','Cash','Bank transfer','Card','Other'].map(x=>({value:x,label:x}))})+f('Reference','reference',{required:false})+f('Notes','notes',{required:false}),async d=>saveRecord('payments',{memberId:d.memberId,amount:Number(d.amount),date:d.date,method:d.method,reference:d.reference,notes:d.notes}))}
+function editExpense(){openModal('Add expense',f('Date','date',{type:'date',value:today()})+f('Category','category',{options:['Rent','Salary','Equipment','Electricity','Maintenance','Marketing','Supplies','Other'].map(x=>({value:x,label:x}))})+f('Amount (₹)','amount',{type:'number',min:1,step:'1'})+f('Description','description',{required:false}),async d=>saveRecord('expenses',{date:d.date,category:d.category,amount:Number(d.amount),description:d.description}))}
+$('quickAdd').onclick=$('addMember').onclick=()=>editMember();$('addPlan').onclick=()=>editPlan();$('addPayment').onclick=()=>editPayment();$('addExpense').onclick=editExpense;$('memberSearch').oninput=render;$('paymentSearch').oninput=render;
+
+function openMemberHistoryPanel(member){
+ if(!member){msg('Member record not found');return}
+
+ const owner=userRole==='owner';
+ const permanentId=member.permanentMemberId||'';
+ const historyRecords=records.members
+  .filter(item=>permanentId
+    ? item.permanentMemberId===permanentId
+    : item.id===member.id)
+  .slice()
+  .sort((a,b)=>
+    String(a.start||'').localeCompare(String(b.start||'')) ||
+    String(a.createdAt||'').localeCompare(String(b.createdAt||''))
+  );
+
+ const membershipIds=new Set(historyRecords.map(item=>item.id));
+ const payments=owner
+  ? records.payments.filter(p=>membershipIds.has(p.memberId))
+  : [];
+
+ const paymentRows=payments.length
+  ? payments.slice()
+    .sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')))
+    .map(p=>{
+      const linked=historyRecords.find(item=>item.id===p.memberId);
+      return '<tr><td>'+esc(p.date||'—')+'</td>'+
+       '<td>'+esc(linked?.planName||'Membership')+'</td>'+
+       '<td>'+esc(p.memberId)+'</td>'+
+       '<td>'+esc(p.method||'—')+'</td>'+
+       '<td>'+money(p.amount)+'</td>'+
+       '<td>'+esc(p.reference||'—')+'</td></tr>';
+    }).join('')
+  : '<tr><td colspan="6">No payment records available.</td></tr>';
+
+ const historyRows=historyRecords.length
+  ? historyRecords.map(item=>{
+      const status=isActive(item)?'Active now':
+       (item.expiry&&item.expiry<today()?'Expired':'Upcoming');
+      const attribution=item.renewedByName
+       ? 'Renewed by '+item.renewedByName
+       : 'Registered by '+(item.createdByName||'Not recorded');
+      return '<tr>'+
+       '<td>'+esc(item.id)+'</td>'+
+       '<td>'+esc(item.planName||'—')+'</td>'+
+       '<td>'+esc(item.start||'—')+'</td>'+
+       '<td>'+esc(item.expiry||'—')+'</td>'+
+       '<td>'+money(item.fee)+'</td>'+
+       '<td>'+esc(status)+'</td>'+
+       '<td>'+esc(attribution)+'</td>'+
+       '<td>'+(item.id===member.id?'Selected':'History')+'</td>'+
+       '</tr>';
+    }).join('')
+  : '<tr><td colspan="8">No membership history found.</td></tr>';
+
+ const paidValue=owner?paid(member.id):Number(member.paidTotal||0);
+ const waivedValue=owner?closedDue(member.id):Number(member.waivedTotal||0);
+ const pendingValue=due(member);
+
+ $('modalRoot').innerHTML=`
+ <div class="modalback benz-history-back" id="benzHistoryBackdrop">
+  <section class="modal benz-history-modal" role="dialog" aria-modal="true" aria-label="Member history">
+   <div class="modalhead">
+    <div><div class="eyebrow">BENZ GYM • PERMANENT MEMBER RECORD</div>
+     <h2>Member Profile &amp; Complete History</h2></div>
+    <button class="btn" id="benzHistoryClose" type="button">✕</button>
+   </div>
+
+   <div class="benz-history-profile">
+    <div class="benz-history-avatar">${esc(String(member.name||'?').trim().charAt(0).toUpperCase())}</div>
+    <div class="benz-history-person">
+     <h2>${esc(member.name||'Unknown member')}</h2>
+     <div class="muted">${esc(member.phone||'No phone recorded')}</div>
+     <div class="eyebrow">PERMANENT MEMBER ID</div>
+     <strong>${esc(permanentId||'Not assigned — legacy record')}</strong>
+     <div class="eyebrow">SELECTED MEMBERSHIP RECORD</div>
+     <strong>${esc(member.id)}</strong>
+    </div>
+    <span class="pill ${isActive(member)?'ok':'bad'}">${isActive(member)?'Active':'Expired'}</span>
+   </div>
+
+   <div class="benz-history-grid">
+    <div class="card"><div class="muted small">Selected membership fee</div><strong>${money(member.fee)}</strong></div>
+    <div class="card"><div class="muted small">Paid on selected record</div><strong>${money(paidValue)}</strong></div>
+    <div class="card"><div class="muted small">Waived on selected record</div><strong>${money(waivedValue)}</strong></div>
+    <div class="card"><div class="muted small">Selected record pending</div><strong class="benz-history-gold">${money(pendingValue)}</strong></div>
+   </div>
+
+   ${permanentId
+    ? `<div class="notice">Showing ${historyRecords.length} membership record(s) linked to permanent Member ID ${esc(permanentId)}. Original membership and renewal records are displayed separately.</div>`
+    : '<div class="notice">Legacy record: no permanent Member ID is assigned. Only this individual membership record can be shown; other historical records cannot safely be linked automatically.</div>'}
+
+   <h3>Complete membership &amp; renewal history</h3>
+   <div class="tablewrap"><table>
+    <thead><tr><th>Record ID</th><th>Plan</th><th>Start</th><th>Expiry</th><th>Fee</th><th>Status</th><th>Attribution</th><th>Type</th></tr></thead>
+    <tbody>${historyRows}</tbody>
+   </table></div>
+
+   <h3>Registration &amp; renewal attribution</h3>
+   <div class="benz-history-attribution">
+    <div><span class="muted small">Originally registered by</span><strong>${esc(historyRecords[0]?.createdByName||member.createdByName||'Not recorded')}</strong></div>
+    <div><span class="muted small">Selected record created by</span><strong>${esc(member.createdByName||'Not recorded')}</strong></div>
+    <div><span class="muted small">Selected record renewed by</span><strong>${esc(member.renewedByName||'Not recorded')}</strong></div>
+   </div>
+
+   ${owner
+    ? `<h3>Payment records across linked memberships</h3>
+       <div class="tablewrap"><table><thead><tr><th>Date</th><th>Plan</th><th>Membership record</th><th>Method</th><th>Amount</th><th>Reference</th></tr></thead><tbody>${paymentRows}</tbody></table></div>`
+    : '<div class="notice">Payment details are restricted to the Owner. Staff can view linked membership and renewal records.</div>'}
+
+   <div class="actions" style="justify-content:flex-end;margin-top:18px">
+    <button class="btn gold" id="benzHistoryDone" type="button">Close</button>
+   </div>
+  </section>
+ </div>`;
+
+ const close=()=>{$('modalRoot').innerHTML=''};
+ $('benzHistoryClose').onclick=close;
+ $('benzHistoryDone').onclick=close;
+ $('benzHistoryBackdrop').addEventListener('click',e=>{
+   if(e.target.id==='benzHistoryBackdrop')close();
+ });
+}
+document.body.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+if(userRole==='staff'&&['data-edit-member','data-edit-plan','data-del-member','data-del-plan','data-pay-member','data-del-payment','data-del-expense'].some(a=>b.hasAttribute(a))){msg('This action is available to the Owner only.');return}
+try{
+if(b.hasAttribute('data-change-permanent-phone')){
+ await changePermanentMemberPhone(b.getAttribute('data-change-permanent-phone'));
+ return;
+}
+if(b.hasAttribute('data-member-history')){const member=records.members.find(x=>x.id===b.getAttribute('data-member-history'));openMemberHistoryPanel(member);return}if(b.hasAttribute('data-plan-renew')){
+    const member=records.members.find(x=>x.id===b.getAttribute('data-plan-renew'));
+    planRenewal(member);
+    return
+  }
+  for(const [attr,collectionName,edit] of [['data-edit-member','members',editMember],['data-edit-plan','plans',editPlan]])if(b.hasAttribute(attr)){const row=records[collectionName].find(x=>x.id===b.getAttribute(attr));edit(row);return}if(b.hasAttribute('data-pay-member')){editPayment(b.dataset.payMember);return}for(const [attr,coll] of [['data-del-member','members'],['data-del-plan','plans'],['data-del-payment','payments'],['data-del-expense','expenses']])if(b.hasAttribute(attr)){if(confirm('Permanently delete this record? This cannot be undone.')){await removeRecord(coll,b.getAttribute(attr));msg('Record deleted')}return}}catch(err){msg(err.message)}});
+function backupObject(){return {app:'BENZ GYM Owner App',schemaVersion:1,exportedAt:new Date().toISOString(),projectId:config.projectId,records}}
+function downloadJSON(){const blob=new Blob([JSON.stringify(backupObject(),null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='benz-gym-backup-'+today()+'.json';a.click();URL.revokeObjectURL(url)}
+
+document.body.addEventListener('click',async e=>{
+  const b=e.target.closest('button[data-close-due]');
+  if(!b)return;
+  try{await closeMemberDue(b.getAttribute('data-close-due'));}
+  catch(err){msg('Dues closure failed: '+err.message);}
+});
+
+$('exportBtn').onclick=$('downloadBackup').onclick=downloadJSON;
+
+async function downloadExcel(){
+  try {
+    if(!records.members.length && !records.payments.length && !records.expenses.length){
+      msg('No member, payment or expense data is loaded. Check the Firebase connection before exporting.');
+      return;
+    }
+
+    if(!window.XLSX){
+      msg('Loading Excel exporter...');
+      await new Promise((resolve,reject)=>{
+        const script=document.createElement('script');
+        script.src='https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js';
+        script.onload=resolve;
+        script.onerror=()=>reject(new Error('Could not load Excel library. Check your internet connection.'));
+        document.head.appendChild(script);
+      });
+    }
+
+    const X=window.XLSX;
+    const planName=m=>m.planName||records.plans.find(p=>p.id===m.planId)?.name||m.plan||'';
+    const memberName=id=>records.members.find(m=>m.id===id)?.name||'Unknown member';
+    const memberPhone=id=>records.members.find(m=>m.id===id)?.phone||'';
+    const paidFor=m=>paid(m.id);
+    const pending=m=>due(m);
+    const daysLeft=m=>m.expiry?days(m.expiry):'';
+    const expiring=records.members.filter(m=>m.expiry&&days(m.expiry)<=7);
+    const active=records.members.filter(isActive).length;
+    const income=total(records.payments);
+    const expenses=total(records.expenses);
+    const pendingTotal=records.members.reduce((sum,m)=>sum+due(m),0);
+
+    const sheets=[
+      ['Members',['ID','Name','Phone','Email','Plan','Start Date','Expiry Date','Fee (INR)','Paid (INR)','Pending (INR)','Status','Notes'],
+        records.members.map(m=>[m.id,m.name||'',m.phone||'',m.email||'',planName(m),m.start||'',m.expiry||'',Number(m.fee||0),paidFor(m),pending(m),!m.expiry?'No expiry':days(m.expiry)<0?'Expired':isActive(m)?'Active':'Upcoming',m.notes||''])],
+      ['Plans',['ID','Plan Name','Duration (Months)','Price (INR)'],
+        records.plans.map(p=>[p.id,p.name||'',Number(p.months||0),Number(p.price||0)])],
+      ['Payments',['ID','Date','Member','Phone','Method','Reference','Amount (INR)','Notes','Member ID'],
+        records.payments.map(p=>[p.id,p.date||'',memberName(p.memberId),memberPhone(p.memberId),p.method||'',p.reference||'',Number(p.amount||0),p.notes||'',p.memberId||''])],
+      ['Pending Dues',['Member ID','Member','Phone','Plan','Fee (INR)','Paid (INR)','Pending (INR)','Expiry Date'],
+        records.members.filter(m=>due(m)>0).map(m=>[m.id,m.name||'',m.phone||'',planName(m),Number(m.fee||0),paidFor(m),pending(m),m.expiry||''])],
+      ['Membership Renewals',['Member ID','Member','Phone','Expiry Date','Days Until Expiry','Status','Pending (INR)'],
+        expiring.sort((a,b)=>String(a.expiry).localeCompare(String(b.expiry))).map(m=>{const n=days(m.expiry);return [m.id,m.name||'',m.phone||'',m.expiry,n,n<0?'Expired':n===0?'Expires today':`Expires in ${n} days`,pending(m)]})],
+      ['Expenses',['ID','Date','Category','Description','Amount (INR)'],
+        records.expenses.map(e=>[e.id,e.date||'',e.category||'',e.description||'',Number(e.amount||0)])],
+      ['Dues Closures',['Date','Member','Member ID','Amount Waived (INR)','Reason','Approved By','Approver UID'],
+        records.duesClosures.map(x=>[x.date||'',memberName(x.memberId),x.memberId||'',Number(x.amount||0),x.reason||'',x.approvedBy||'',x.approvedByUid||''])],
+      ['Financial Summary',['Metric','Value'],
+        [['Exported At',new Date().toLocaleString('en-IN')],['Total Members',records.members.length],['Active Memberships',active],['Total Payments Collected (INR)',income],['Pending Dues (INR)',pendingTotal],['Total Expenses (INR)',expenses],['Net Cash Result (INR)',income-expenses],['Expiring or Expired Memberships',expiring.length],['Expired Memberships',records.members.filter(m=>m.expiry&&days(m.expiry)<0).length]]]
+    ];
+
+    // Fetch all attendance records directly for the Owner's Excel export.
+    if(userRole!=='owner'){
+      msg('Only the Owner can export the complete Excel workbook.');
+      return;
+    }
+
+    const attendanceSnap=await getDocs(col('attendance'));
+    const attendanceRows=attendanceSnap.docs.map(d=>{
+      const x=d.data();
+      const duration=attendanceDuration(x.punchInAt,x.punchOutAt);
+      return [
+        x.workDate||'',
+        x.staffName||'',
+        formatChennaiDateTime(x.punchInAt),
+        x.punchOutAt?formatChennaiDateTime(x.punchOutAt):'',
+        duration.label,
+        x.punchOutAt?'Completed':'Open'
+      ];
+    });
+
+    sheets.push([
+      'Attendance',
+      ['Work Date','Staff','Punch In','Punch Out','Duration','Status'],
+      attendanceRows
+    ]);
+
+    const wb=X.utils.book_new();
+
+    for(const [name,headers,rows] of sheets){
+      const aoa=[headers,...rows];
+      const ws=X.utils.aoa_to_sheet(aoa);
+      const lastCol=headers.length;
+      const lastLetter=X.utils.encode_col(lastCol-1);
+      const lastRow=Math.max(1,rows.length+1);
+
+      // Fit columns to their contents, with a sensible maximum width.
+      ws['!cols']=headers.map((h,c)=>{
+        const values=[h,...rows.map(row=>row[c]??'')];
+        const maxLength=Math.max(...values.map(v=>String(v).length));
+        return {wch:Math.min(34,Math.max(12,maxLength+3))};
+      });
+
+      // Keep headings visible and provide standard Excel filters.
+      ws['!freeze']={xSplit:0,ySplit:1};
+      ws['!autofilter']={ref:'A1:'+lastLetter+lastRow};
+
+      // Plain alignment: headings centered, text left, numbers right.
+      for(let c=0;c<lastCol;c++){
+        const headerRef=X.utils.encode_cell({r:0,c});
+        if(ws[headerRef]){
+          ws[headerRef].s={
+            alignment:{horizontal:'center',vertical:'center',wrapText:true}
+          };
+        }
+      }
+
+      for(let r=1;r<rows.length+1;r++){
+        for(let c=0;c<lastCol;c++){
+          const ref=X.utils.encode_cell({r,c});
+          const cell=ws[ref];
+          if(!cell)continue;
+
+          let horizontal='left';
+          if(cell.t==='n')horizontal='right';
+          if(name==='Attendance' && [0,2,3,4,5].includes(c))horizontal='center';
+
+          cell.s={
+            alignment:{
+              horizontal,
+              vertical:'center',
+              wrapText:false
+            }
+          };
+        }
+      }
+
+      ws['!rows']=[{hpt:24}];
+      X.utils.book_append_sheet(wb,ws,name);
+    }
+
+    wb.Props={
+      Title:'BENZ GYM Business and Attendance Report',
+      Subject:'BENZ GYM data export',
+      Author:'BENZ GYM'
+    };
+
+    X.writeFile(wb,'benz-gym-data-'+today()+'.xlsx');
+    msg('Excel workbook downloaded successfully.');
+  }catch(e){
+    msg('Excel export failed: '+e.message);
+  }
+}
+$('downloadExcel').onclick=downloadExcel;
+
+$('restoreBtn').onclick=async()=>{const file=$('restoreFile').files[0];if(!file)return msg('Choose a backup JSON file first');if(!confirm('Restore will replace all members, plans, payments and expenses in this new app. Continue?'))return;try{const data=JSON.parse(await file.text());if(data.app!=='BENZ GYM Owner App'||!data.records)throw Error('This is not a BENZ GYM backup');for(const k of Object.keys(data.records)){
+  if(!records[k])continue;
+  const incoming=data.records[k]||[];
+  if(k==='duesClosures'){
+    const snap=await getDocs(col(k));
+    const existing=new Set(snap.docs.map(d=>d.id));
+    for(const row of incoming){
+      if(!row.id||existing.has(row.id))continue;
+      await setDoc(doc(col(k),row.id),row);
+      existing.add(row.id);
+    }
+    continue;
+  }
+  const snap=await getDocs(col(k)),batch=writeBatch(db);
+  snap.docs.forEach(d=>batch.delete(d.ref));
+  await batch.commit();
+  for(const row of incoming)await setDoc(doc(col(k),row.id),row);
+}
+await fetchAll();msg('Restore completed')}catch(e){msg('Restore failed: '+e.message)}};
+function showLoginStatus(s){$('loginStatus').textContent=s}
+
+async function addBenzGymPlansOnce(){
+  const plans = [
+    {id:'general-1m',name:'General - 1 Month',months:1,price:1500},
+    {id:'general-3m',name:'General - 3 Months',months:3,price:4000},
+    {id:'general-6m',name:'General - 6 Months',months:6,price:7000},
+    {id:'general-12m',name:'General - 12 Months',months:12,price:10000},
+    {id:'college-1m',name:'College - 1 Month',months:1,price:1200},
+    {id:'college-3m',name:'College - 3 Months',months:3,price:3000},
+    {id:'college-6m',name:'College - 6 Months',months:6,price:6000},
+    {id:'college-12m',name:'College - 12 Months',months:12,price:10000},
+    {id:'school-1m',name:'School - 1 Month',months:1,price:1000},
+    {id:'school-3m',name:'School - 3 Months',months:3,price:2500},
+    {id:'school-6m',name:'School - 6 Months',months:6,price:5000},
+    {id:'school-12m',name:'School - 12 Months',months:12,price:9000},
+    {id:'pt-1m',name:'Personal Training - 1 Month',months:1,price:5000},
+    {id:'pt-3m',name:'Personal Training - 3 Months',months:3,price:12000}
+  ];
+  for (const plan of plans) {
+    await setDoc(doc(col('plans'), plan.id), {...plan, updatedAt:new Date().toISOString()});
+  }
+  await fetchAll();
+  msg('Added or updated 14 BENZ GYM plans.');
+}
+
+async function connect(){config={apiKey:'demo-api-key',authDomain:'localhost',projectId:'demo-benz-gym-permanent-id',appId:'1:000000000000:web:demo'};if(!config){showLoginStatus('First configure Firebase using the setup guide, then reload this page.');return}try{app=initializeApp(config);auth=getAuth(app);connectAuthEmulator(auth,'https://9199-cs-27773786078-default.cs-asia-southeast1-cash.cloudshell.dev',{disableWarnings:true});db=initializeFirestore(app,{host:'8180-cs-27773786078-default.cs-asia-southeast1-cash.cloudshell.dev',ssl:true,experimentalForceLongPolling:true});functions=getFunctions(app,'https://5001-cs-27773786078-default.cs-asia-southeast1-cash.cloudshell.dev');onAuthStateChanged(auth,async u=>{
+ if(!u){
+   owner=null;
+   currentStaffProfile=null;
+   userRole='owner';
+   $('appScreen').classList.add('hidden');
+   $('loginScreen').classList.remove('hidden');
+   return;
+ }
+ if(u.uid==='d19ZegLqjRS8kD9wA7PaMWRJljG2'){
+   userRole='owner';
+ }else{
+   try{
+    const staffDoc=await getDoc(doc(db,'gymData','staffAccess','items',u.uid));
+    if(staffDoc.exists()&&staffDoc.data().active===true){
+     currentStaffProfile={uid:u.uid,...staffDoc.data()};
+     userRole='staff';
+    }else{
+     owner=null;
+     await signOut(auth);
+     showLoginStatus('This account is not authorised or has been deactivated.');
+     return;
+    }
+   }catch(err){
+    owner=null;
+    await signOut(auth);
+    showLoginStatus('Staff access could not be verified. '+err.message);
+    return;
+   }
+ }
+ owner=u;
+ const headerUserName=$('headerUserName');
+ if(headerUserName){
+   const staffName=currentStaffProfile?.name||u.displayName||(u.email||'Staff').split('@')[0];
+   headerUserName.textContent=userRole==='staff'?staffName:'';
+   headerUserName.hidden=userRole!=='staff';
+ }
+ $('loginScreen').classList.add('hidden');
+ $('appScreen').classList.remove('hidden');
+ applyRoleVisibility();
+ $('cloudStatus').textContent='Signed in as '+u.email+' • '+userRole+' access • project '+config.projectId;
+ try{
+   await fetchAll();
+   if(userRole==='staff')goto('dashboard');
+ }catch(err){
+   $('appScreen').classList.add('hidden');
+   $('loginScreen').classList.remove('hidden');
+   showLoginStatus('Database access blocked. Check the Firestore rules. '+err.message);
+   await signOut(auth);
+ }
+})}catch(e){showLoginStatus('Firebase setup error: '+e.message)}}
+const planSeedButton=document.createElement('button');
+planSeedButton.className='btn gold';
+planSeedButton.textContent='Add BENZ GYM price list (14 plans)';
+planSeedButton.onclick=async()=>{if(!auth||!owner)return msg('Please sign in as owner first.');if(!confirm('Add or update the 14 specified plans? Existing unrelated plans and all members/payments will be preserved.'))return;try{await addBenzGymPlansOnce()}catch(e){msg('Plan save failed: '+e.message)}};
+document.querySelector('[data-page="plans"]').addEventListener('click',()=>{const page=document.getElementById('page-plans');if(page&&!page.contains(planSeedButton))page.prepend(planSeedButton)});
+
+$('addStaff').onclick=()=>createStaffAccount();
+$('refreshStaff').onclick=()=>loadStaffAccounts().catch(e=>msg(e.message));
+document.body.addEventListener('click',async e=>{
+ const toggle=e.target.closest('button[data-staff-toggle]');
+ const editType=e.target.closest('button[data-staff-type]');
+ const reset=e.target.closest('button[data-staff-reset]');
+ try{
+  if(toggle){
+   const active=toggle.dataset.active==='true';
+   if(!confirm((active?'Activate':'Deactivate')+' this Staff account?'))return;
+   await setStaffActive(toggle.dataset.staffToggle,active);
+  }else if(editType){
+   await editStaffType(editType.dataset.staffType);
+  }else if(reset){
+   const email=reset.dataset.staffReset;
+   if(!email)return msg('Staff email is missing.');
+   await sendPasswordResetEmail(auth,email);
+   msg('Password-reset email sent to '+email);
+  }
+ }catch(err){msg('Staff action failed: '+err.message)}
+});
+$('attendancePunchIn').onclick=async()=>{try{await attendancePunchIn()}catch(e){msg('Punch In failed: '+e.message)}};
+$('attendancePunchOut').onclick=async()=>{try{await attendancePunchOut()}catch(e){msg('Punch Out failed: '+e.message)}};
+$('attendanceRefresh').onclick=()=>loadAttendance().catch(e=>msg('Attendance refresh failed: '+e.message));
+$('attendanceExport').onclick=()=>{try{exportAttendanceCSV()}catch(e){msg(e.message)}};
+$('attendanceTable').addEventListener('click',e=>{
+ const button=e.target.closest('[data-attendance-edit]');
+ if(!button||userRole!=='owner')return;
+ editAttendanceRecord(button.dataset.attendanceEdit);
+});
+$('attendanceDateFilter').onchange=()=>renderAttendance();
+$('attendanceStaffFilter').onchange=()=>{attendanceFilterStaff=$('attendanceStaffFilter').value;renderAttendance()};
+$('loginBtn').onclick=async()=>{try{if(!auth)throw Error('Configure Firebase first and reload.');await signInWithEmailAndPassword(auth,$('loginEmail').value.trim(),$('loginPassword').value)}catch(e){showLoginStatus('Sign-in failed: '+e.message)}};
+$('saveConfig').onclick=()=>{const c={apiKey:$('cfgApiKey').value.trim(),authDomain:$('cfgAuthDomain').value.trim(),projectId:$('cfgProjectId').value.trim(),appId:$('cfgAppId').value.trim()};if(!c.apiKey||!c.authDomain||!c.projectId||!c.appId)return msg('Fill all four Firebase config fields');localStorage.setItem('benzGymConfig',JSON.stringify(c));location.reload()};
+$('signOut').onclick=()=>auth&&signOut(auth);
+$('headerSignOut').onclick=()=>auth&&signOut(auth);
+let saved=null;try{saved=JSON.parse(localStorage.getItem('benzGymConfig')||'null')}catch(e){localStorage.removeItem('benzGymConfig')}if(saved){$('cfgApiKey').value=saved.apiKey||'';$('cfgAuthDomain').value=saved.authDomain||'';$('cfgProjectId').value=saved.projectId||'';$('cfgAppId').value=saved.appId||''}
+connect();
+</script></body></html>

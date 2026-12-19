@@ -1,0 +1,1010 @@
+{
+  "generatedAt": "2026-11-11T00:09:58.536Z",
+  "readOnly": true,
+  "liveMemberDocuments": 147,
+  "proposedUniqueProfiles": 123,
+  "allocation": [
+    {
+      "permanentMemberId": "BENZ450",
+      "canonicalLegacyId": "007a1b0a-bc18-4c3d-aa65-2704688afa1b",
+      "name": "Suresh babu",
+      "phone": "8778431121",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ451",
+      "canonicalLegacyId": "010b019d-f172-4249-a6b3-98f5ee302616",
+      "name": "Vishwath",
+      "phone": "0000000025",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ452",
+      "canonicalLegacyId": "02d9c885-a79c-4db8-8813-238cf3cf55a2",
+      "name": "Kabilan",
+      "phone": "8189829275",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ453",
+      "canonicalLegacyId": "05948b1f-ad2c-41d8-8a4d-5a49012a5c97",
+      "name": "MAHADEVAN",
+      "phone": "9940775681",
+      "planName": "1st Year Aniversary offer",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ454",
+      "canonicalLegacyId": "06f03d8b-5456-45a4-85bc-e34dd5df2bba",
+      "name": "Prakash",
+      "phone": "7806961967",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ455",
+      "canonicalLegacyId": "076e7757-5c9d-461a-882b-aeac6a04101e",
+      "name": "Sarathi",
+      "phone": "8015489722",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ456",
+      "canonicalLegacyId": "090d9e32-ae97-4cb8-807c-9e92e3147665",
+      "name": "Kathirvel",
+      "phone": "8825806101",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ457",
+      "canonicalLegacyId": "0a6e4b4f-64f6-43a8-8344-76e637ba6266",
+      "name": "Munna",
+      "phone": "7305699593",
+      "planName": "General - 3 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ458",
+      "canonicalLegacyId": "0cc4eb53-ecc1-4469-9e86-c077aa409181",
+      "name": "BHARATHI",
+      "phone": "8925241255",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ459",
+      "canonicalLegacyId": "102367bd-56cf-4b67-b762-805512b84c3d",
+      "name": "Kokila",
+      "phone": "0000000023",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ460",
+      "canonicalLegacyId": "115fe99b-e469-402a-9bf0-84e0f2cced33",
+      "name": "Sutha",
+      "phone": "9345135116",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ461",
+      "canonicalLegacyId": "1501e9b3-d45b-4ea6-9e3a-44906561070d",
+      "name": "Hema",
+      "phone": "0000000012",
+      "planName": "General - 3 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ462",
+      "canonicalLegacyId": "1879d35f-e3b9-404a-8531-25e7b05b8864",
+      "name": "Siddiqu",
+      "phone": "8610327610",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ463",
+      "canonicalLegacyId": "1b0b7a7d-4848-4ffc-8f9b-201d396082c3",
+      "name": "Suriya",
+      "phone": "6381207300",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ464",
+      "canonicalLegacyId": "1d4194cb-950a-450b-9cca-a8662c08bdc1",
+      "name": "Akash",
+      "phone": "7904829868",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ465",
+      "canonicalLegacyId": "1ddd62b7-13c2-4258-9b8a-da0957912ee4",
+      "name": "Roshan",
+      "phone": "6374376210",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ466",
+      "canonicalLegacyId": "1fbbb42d-bfde-448f-8aff-fdd63a1cd037",
+      "name": "Muthu krishnan",
+      "phone": "7402782896",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ467",
+      "canonicalLegacyId": "238d8ec0-4705-4ba8-a16c-bfa05b2a3b0b",
+      "name": "Karthik",
+      "phone": "9042417298",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ468",
+      "canonicalLegacyId": "25134ab3-84b7-4afa-b77d-2b8a8a8f5fb1",
+      "name": "Vishal",
+      "phone": "8294571807",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ469",
+      "canonicalLegacyId": "2564c545-093b-4372-87f3-f6d86c6e1c21",
+      "name": "Sabarishwaran",
+      "phone": "9344290700",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ470",
+      "canonicalLegacyId": "26bb40bf-b4c9-4998-8619-4d55a34250d4",
+      "name": "Gowtham",
+      "phone": "9047638350",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ471",
+      "canonicalLegacyId": "29c6af11-9f4d-4b7f-bcc7-500741bd9fe6",
+      "name": "Divahar",
+      "phone": "9487612650",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ472",
+      "canonicalLegacyId": "2a55592e-ef2d-4ee5-80af-36e674d8d028",
+      "name": "Deepak",
+      "phone": "9842814332",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ473",
+      "canonicalLegacyId": "2c590f9a-a70b-4b7f-92a4-1bc5309d5790",
+      "name": "Siddiqu",
+      "phone": "8610327610",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ474",
+      "canonicalLegacyId": "2c950af7-d8b9-4b5b-92b1-c2e9a303cb6d",
+      "name": "Praveen",
+      "phone": "0000000021",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ475",
+      "canonicalLegacyId": "30755a16-5e0d-409e-b8ba-1460645b604d",
+      "name": "Lokesh",
+      "phone": "0000000020",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ476",
+      "canonicalLegacyId": "31aa19d3-986a-4258-9d95-2953a7a5be03",
+      "name": "Abinaya",
+      "phone": "6374955215",
+      "planName": "General - 3 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ477",
+      "canonicalLegacyId": "336978f6-b511-4e7d-805a-619e06a9ad24",
+      "name": "Rohith kumar",
+      "phone": "9489470538",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ478",
+      "canonicalLegacyId": "33a2ada8-5ccd-4d05-aa09-f6d00c7f8248",
+      "name": "Sri lega",
+      "phone": "9363598749",
+      "planName": "College - 3 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ479",
+      "canonicalLegacyId": "3403dba7-5153-48cd-bedb-394d5d3f8e0e",
+      "name": "Arun",
+      "phone": "9123597113",
+      "planName": "General - 3 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ480",
+      "canonicalLegacyId": "342b22f0-a132-49af-aa3a-eadd8f1211af",
+      "name": "Sahul",
+      "phone": "9750024054 ",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ481",
+      "canonicalLegacyId": "3d52182f-208e-4350-9242-9dc8e3a336ba",
+      "name": "Vel murugan",
+      "phone": "6382219829",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ482",
+      "canonicalLegacyId": "3f64e1ea-0cab-44dd-a057-99894e4c9fcd",
+      "name": "sivasubramanian",
+      "phone": "8940891572",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ483",
+      "canonicalLegacyId": "3f923737-b7b2-492a-ab54-17701c9abfb4",
+      "name": "Rani",
+      "phone": "6383202688",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ484",
+      "canonicalLegacyId": "40a7b537-4acf-4b48-9200-513ee12d1fc7",
+      "name": "Sukesha",
+      "phone": "6369258369",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ485",
+      "canonicalLegacyId": "42b5b5ed-f4de-4eca-90f7-c888e6968008",
+      "name": "Guna",
+      "phone": "6374592906",
+      "planName": "Guna 5 days",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ486",
+      "canonicalLegacyId": "439a5cad-a69f-472e-a31f-ed0fb58f391e",
+      "name": "Ranjith",
+      "phone": "7094496758",
+      "planName": "General - 3 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ487",
+      "canonicalLegacyId": "45521671-aea4-4289-aa36-85a717c96e42",
+      "name": "Hema Chandran",
+      "phone": "8489597544",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ488",
+      "canonicalLegacyId": "45881963-957a-4ce8-b19c-7e40bb1f2ca4",
+      "name": "Barkavi",
+      "phone": "8220281871",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ489",
+      "canonicalLegacyId": "45c894e2-5fd9-439a-bb21-885670559b2c",
+      "name": "Raj",
+      "phone": "6380332467",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ490",
+      "canonicalLegacyId": "480e8e3d-12b6-4468-8487-50e37ebf583a",
+      "name": "Sourab",
+      "phone": "8610109251",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ491",
+      "canonicalLegacyId": "48ac41af-e32c-4889-b761-ff655932e4e9",
+      "name": "Bala",
+      "phone": "9524645932",
+      "planName": "Personal Training - 3 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ492",
+      "canonicalLegacyId": "49010a25-e621-44fe-8467-2d64ef2dd5d6",
+      "name": "Praveen Kumar",
+      "phone": "7708985843",
+      "planName": "General - 12 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ493",
+      "canonicalLegacyId": "4bc53ac3-b507-47fb-b9a6-7694c3a58c63",
+      "name": "Hari Haran",
+      "phone": "9629206936",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ494",
+      "canonicalLegacyId": "4cd62f6d-8a4e-4934-a8a3-162abc48f4df",
+      "name": "Theru Moorthi",
+      "phone": "9042441384",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ495",
+      "canonicalLegacyId": "4d6015ee-d9fd-4667-b68b-d9d438580c67",
+      "name": "Lokesh",
+      "phone": "0000000014",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ496",
+      "canonicalLegacyId": "53d85cac-7569-4d53-9e06-8a432640b7c6",
+      "name": "Vel mani",
+      "phone": "6374126399",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ497",
+      "canonicalLegacyId": "5462be96-3747-4646-ab6d-ae29a6ccab70",
+      "name": "Ram Pandiyan",
+      "phone": "7539989207",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ498",
+      "canonicalLegacyId": "58cbdfb2-09ba-4809-9724-2e996feaba38",
+      "name": "Sivapr asatha",
+      "phone": "6379817264",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ499",
+      "canonicalLegacyId": "58f8bc47-194a-4464-a33f-1a77c2f4e1bf",
+      "name": "Naveen",
+      "phone": "0000000016",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ500",
+      "canonicalLegacyId": "5c86b6cc-449b-46a9-a3ad-94d635cd8ac4",
+      "name": "Raja",
+      "phone": "0000000011",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ501",
+      "canonicalLegacyId": "5cd5eb58-e46b-447c-9a82-be3c049577b2",
+      "name": "Ramesh",
+      "phone": "7019749433",
+      "planName": "General - 3 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ502",
+      "canonicalLegacyId": "5d11f842-dec5-4023-a1ff-e68beb022270",
+      "name": "Katheik",
+      "phone": "6382164764",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ503",
+      "canonicalLegacyId": "5d4a747e-1025-48c5-b28b-96065d544dfa",
+      "name": "Srihari",
+      "phone": "8248120911",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ504",
+      "canonicalLegacyId": "62d35b41-1393-45a4-a9b0-1e163dc1dcd6",
+      "name": "Dinesh",
+      "phone": "9514983202",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ505",
+      "canonicalLegacyId": "6526b03e-8da2-40ef-bd54-dab08b3a4ae0",
+      "name": "Sraban Kumar",
+      "phone": "9777732895",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ506",
+      "canonicalLegacyId": "677a118e-f31d-4639-9045-2937b065e0e0",
+      "name": "Mugamathu aslam",
+      "phone": "9345777369 ",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ507",
+      "canonicalLegacyId": "67dfa853-8081-4f6c-b379-bc3c065ba8f8",
+      "name": "Moorthi",
+      "phone": "8248610121",
+      "planName": "Personal Training - 3 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ508",
+      "canonicalLegacyId": "6a803b1b-4936-4886-9aab-7e6c68584fc5",
+      "name": "Surya",
+      "phone": "0000000015",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ509",
+      "canonicalLegacyId": "6ba3169e-5f5e-4433-be59-78c31b8f7bd2",
+      "name": "Monau nayk",
+      "phone": "6380081866",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ510",
+      "canonicalLegacyId": "6df526ce-93b8-454b-89d5-e3e06184b6da",
+      "name": "Satish Kumar",
+      "phone": "8807333050",
+      "planName": "General - 3 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ511",
+      "canonicalLegacyId": "6f75c77f-1512-4c58-aad8-3c4298db262b",
+      "name": "Naresh",
+      "phone": "6201965798",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ512",
+      "canonicalLegacyId": "701d10cd-b119-4ca9-8a0f-bddb1cde5288",
+      "name": "Manikandan",
+      "phone": "9786662422",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ513",
+      "canonicalLegacyId": "72ad1fbc-c7bb-465b-852d-743fa8c7e6e0",
+      "name": "Varsha",
+      "phone": "0000000017",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ514",
+      "canonicalLegacyId": "73b0eb1f-7957-473b-8522-17bc66153d16",
+      "name": "Srihari",
+      "phone": "9487612650",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ515",
+      "canonicalLegacyId": "7517bb26-d5d8-4593-9c84-dc9c9da600e2",
+      "name": "Vishnu",
+      "phone": "9751919518",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ516",
+      "canonicalLegacyId": "793bc03e-f32f-41ce-bd1b-45bee0ef6604",
+      "name": "Santhana Kumar",
+      "phone": "9360606861",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ517",
+      "canonicalLegacyId": "79c65364-1194-459d-b516-f41b9e453b91",
+      "name": "Jagadishwaran",
+      "phone": "6383202688",
+      "planName": "General - 12 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ518",
+      "canonicalLegacyId": "7ba347df-6968-4889-ba1d-82ae9d2fb73a",
+      "name": "Tirupati",
+      "phone": "9943358061",
+      "planName": "General - 12 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ519",
+      "canonicalLegacyId": "7c9a45e3-b47b-4b0f-9738-4eb0abc1f47d",
+      "name": "Saran",
+      "phone": "9600499471",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ520",
+      "canonicalLegacyId": "7d601fe9-923f-4e2c-815a-741c3ea19688",
+      "name": "Vicky",
+      "phone": "6374143803",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ521",
+      "canonicalLegacyId": "80a46278-be0f-4217-8ccc-f6c069ad0290",
+      "name": "Saravanan",
+      "phone": "9486285840",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ522",
+      "canonicalLegacyId": "82adc95e-fae3-4300-88fa-6424a81b1ceb",
+      "name": "Mohan",
+      "phone": "6374068556",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ523",
+      "canonicalLegacyId": "83782395-1caa-4b63-8faf-6c1fcdad4b10",
+      "name": "Dharun",
+      "phone": "6379762921",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ524",
+      "canonicalLegacyId": "8bb4a1f5-0d66-45a3-8d7e-d5ca3c79860b",
+      "name": "Sridhar",
+      "phone": "8946066779",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ525",
+      "canonicalLegacyId": "8c49cd9d-6887-4dc0-bd86-5f838a2eea9e",
+      "name": "Vishalachi",
+      "phone": "7904951509",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ526",
+      "canonicalLegacyId": "92036d84-876e-4cf7-bf2e-1baa2dacdd2b",
+      "name": "Karupaiya",
+      "phone": "8438655814",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ527",
+      "canonicalLegacyId": "9542b6ce-d924-4e6e-b2c0-b91bf86176f9",
+      "name": "Vivek",
+      "phone": "9360985185",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ528",
+      "canonicalLegacyId": "95bd7319-10dd-4e55-b671-04bd4b87de82",
+      "name": "Divahair",
+      "phone": "9976139623",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ529",
+      "canonicalLegacyId": "973ceedf-ef3b-4934-a3ce-2882f2383663",
+      "name": "Sanjeev Kumar",
+      "phone": "8072275623",
+      "planName": "Personal Training - 3 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ530",
+      "canonicalLegacyId": "97493ce7-15ad-4b2d-9080-ae6340c59910",
+      "name": "Dharan",
+      "phone": "8248043791",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ531",
+      "canonicalLegacyId": "9cf91136-ccae-4800-94a3-6598343d1295",
+      "name": "Mohan",
+      "phone": "6379399223",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ532",
+      "canonicalLegacyId": "9fc80740-ff6a-4e73-b3ac-81128104f848",
+      "name": "Dharaneesh",
+      "phone": "6385287719",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ533",
+      "canonicalLegacyId": "a23ec00f-fca6-48e4-be5d-f2afc2c3a71e",
+      "name": "Roshan fiyas",
+      "phone": "6374376210",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ534",
+      "canonicalLegacyId": "a64dbaa8-8405-4325-8523-1055f9a57b5e",
+      "name": "Surendar",
+      "phone": "8508639111",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ535",
+      "canonicalLegacyId": "a7ef2740-77d7-4695-bf32-3011c3fd5fa4",
+      "name": "Ananthi",
+      "phone": "8760405056",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ536",
+      "canonicalLegacyId": "a7fa0bd2-d282-464a-a252-f665047ed1dd",
+      "name": "Rajash Kumar",
+      "phone": "9342660887",
+      "planName": "1st Year Aniversary offer",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ537",
+      "canonicalLegacyId": "aaf46f5d-61f2-4f40-b41a-f095795ed0a3",
+      "name": "Harish kumar",
+      "phone": "7094836178",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ538",
+      "canonicalLegacyId": "b1ad2191-1db3-406b-9f0a-9c3ab0b443b7",
+      "name": "Jai Sabari",
+      "phone": "9047165756",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ539",
+      "canonicalLegacyId": "b56611ce-4a8e-4cc4-af31-ce03c737f1a3",
+      "name": "Madhesh",
+      "phone": "6383082594",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ540",
+      "canonicalLegacyId": "b66bc810-6ec1-4554-8a90-f36095c51bd2",
+      "name": "Revanth",
+      "phone": "0000000024",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ541",
+      "canonicalLegacyId": "b6987278-47a5-4dd2-be16-30192d838472",
+      "name": "Vijaya",
+      "phone": "6390632539",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ542",
+      "canonicalLegacyId": "ba854194-623f-4707-863c-447c18a8bcfb",
+      "name": "Harish",
+      "phone": "9506458793",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ543",
+      "canonicalLegacyId": "bb2d96b0-4bb4-4493-bf2a-f42f3c10cd3c",
+      "name": "Santhosh",
+      "phone": "9626826340",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ544",
+      "canonicalLegacyId": "bc813788-c99e-4a54-b3a9-580c86a4f32e",
+      "name": "Vetri",
+      "phone": "9524672377",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ545",
+      "canonicalLegacyId": "bcc8c06b-6aa9-4c1a-9dbc-53917e670d71",
+      "name": "Raj Kumar",
+      "phone": "9025749672",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ546",
+      "canonicalLegacyId": "bd553177-61ae-4daf-b958-590523a9e707",
+      "name": "Sanjeev",
+      "phone": "8072275523",
+      "planName": "College - 12 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ547",
+      "canonicalLegacyId": "bfe694f8-78eb-48ff-a6f6-429a24a03573",
+      "name": "Pragadeesh",
+      "phone": "7708715258",
+      "planName": "College - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ548",
+      "canonicalLegacyId": "c0762818-1f4a-44e1-9cd8-afd845555ef4",
+      "name": "Vicky",
+      "phone": "6374143803",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ549",
+      "canonicalLegacyId": "c2bd594b-c40c-4990-9ff9-f3d55399515a",
+      "name": "Mahalakshmi",
+      "phone": "8870419767",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ550",
+      "canonicalLegacyId": "c4969301-7188-4128-ae70-2e9eab749b68",
+      "name": "Prakash",
+      "phone": "8524813243",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ551",
+      "canonicalLegacyId": "c56d65c6-e822-4cdd-8771-f4876fac6679",
+      "name": "Rithvik",
+      "phone": "7200980627",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ552",
+      "canonicalLegacyId": "c622f78d-b3d2-4ff6-9be4-3a0eb97cce7c",
+      "name": "Sabari",
+      "phone": "9047105756",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ553",
+      "canonicalLegacyId": "c64fdd0a-e2f2-43c0-bd2a-2f5e536c9eca",
+      "name": "Niranjani",
+      "phone": "9344984377",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ554",
+      "canonicalLegacyId": "c8819776-fd5e-4960-8620-1208614c71ec",
+      "name": "Kavin Prashanth",
+      "phone": "9363685326",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ555",
+      "canonicalLegacyId": "ccf8a3a2-5445-4dbf-beb4-5b9d43586296",
+      "name": "Nithish",
+      "phone": "7530036970",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ556",
+      "canonicalLegacyId": "cd3ff467-c637-48b6-961b-5b8f17f43430",
+      "name": "Mogan",
+      "phone": "0000000019",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ557",
+      "canonicalLegacyId": "d1474303-4d9a-42fc-91e3-48ffc28863b1",
+      "name": "Sahana",
+      "phone": "8754849998",
+      "planName": "PT 12 session",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ558",
+      "canonicalLegacyId": "d1df270e-776c-4f2f-843e-d3b47a890063",
+      "name": "Deepa",
+      "phone": "8456809593",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ559",
+      "canonicalLegacyId": "d4537c39-a2d9-45a7-8278-833a2815bd57",
+      "name": "Nithish",
+      "phone": "7708501407",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ560",
+      "canonicalLegacyId": "d4efb45a-f12e-4f56-90aa-f599e1d0cb54",
+      "name": "Muthu Kishnan",
+      "phone": "0000000018",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ561",
+      "canonicalLegacyId": "d7abd131-4461-423b-977d-ca22c5df28aa",
+      "name": "Vetrivel",
+      "phone": "9524672377",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ562",
+      "canonicalLegacyId": "dc91b1f0-4217-4df1-bdad-ce740478b3db",
+      "name": "Sathish",
+      "phone": "9787306016",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ563",
+      "canonicalLegacyId": "dfdc9c4d-6a72-4232-9314-af4821b91e78",
+      "name": "Mallaeesh waran",
+      "phone": "9361629338",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ564",
+      "canonicalLegacyId": "e31f3c76-4582-42cf-9d9b-31a7dfbf88de",
+      "name": "Veera Raja",
+      "phone": "8526219567",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ565",
+      "canonicalLegacyId": "e96960b6-d8be-4316-9f5a-0dfac9ab9286",
+      "name": "Barathi",
+      "phone": "9080459880",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ566",
+      "canonicalLegacyId": "ebec039a-04bc-4d18-b189-1998219fa0c3",
+      "name": "Ruban",
+      "phone": "7904739579",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ567",
+      "canonicalLegacyId": "ee572925-6b33-41ed-a011-c85ded096c83",
+      "name": "Ravi",
+      "phone": "0000000016",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ568",
+      "canonicalLegacyId": "ee74dd1f-8fd2-46bc-bc73-d6510a3238e8",
+      "name": "Lokesh",
+      "phone": "6369650959",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ569",
+      "canonicalLegacyId": "ef480f96-8bf8-4165-8c23-7e4315b44d44",
+      "name": "Ganesan",
+      "phone": "9344351457",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ570",
+      "canonicalLegacyId": "ef9bcce8-163c-4876-94f8-74b6ab0f1c85",
+      "name": "Lingesh",
+      "phone": "8508484838",
+      "planName": "Personal Training - 3 Months",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ571",
+      "canonicalLegacyId": "f33f9024-7375-4cfd-a346-4e206baa31be",
+      "name": "Elayaraja",
+      "phone": "0000000026",
+      "planName": "General - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    },
+    {
+      "permanentMemberId": "BENZ572",
+      "canonicalLegacyId": "fb3af808-455a-48c8-bbfa-b86857ad124b",
+      "name": "Selva",
+      "phone": "9360195065",
+      "planName": "School - 1 Month",
+      "note": "Preview only; not written to Firestore"
+    }
+  ],
+  "review": {
+    "duplicateGroups": 23,
+    "invalidPhoneGroups": 0,
+    "extraSamePersonRecords": [
+      [
+        "80226766-4963-46f1-a186-9a05f05d4f45",
+        "973ceedf-ef3b-4934-a3ce-2882f2383663"
+      ]
+    ],
+    "manualKeepSeparate": [
+      "29c6af11-9f4d-4b7f-bcc7-500741bd9fe6",
+      "73b0eb1f-7957-473b-8522-17bc66153d16",
+      "3f923737-b7b2-492a-ab54-17701c9abfb4",
+      "79c65364-1194-459d-b516-f41b9e453b91",
+      "58f8bc47-194a-4464-a33f-1a77c2f4e1bf",
+      "ee572925-6b33-41ed-a011-c85ded096c83"
+    ]
+  }
+}

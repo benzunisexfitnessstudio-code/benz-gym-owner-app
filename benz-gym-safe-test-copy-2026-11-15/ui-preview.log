@@ -1,0 +1,7 @@
+nohup: ignoring input
+127.0.0.1 - - [15/Nov/2026 11:00:53] "GET /?authuser=1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 11:00:53] code 404, message File not found
+127.0.0.1 - - [15/Nov/2026 11:00:53] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 11:11:19] "GET /?authuser=1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 11:12:59] "HEAD /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 11:12:59] "GET /index.html HTTP/1.1" 200 -

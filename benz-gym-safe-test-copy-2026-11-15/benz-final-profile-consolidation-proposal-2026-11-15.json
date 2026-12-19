@@ -1,0 +1,432 @@
+{
+  "report": "BENZ GYM Final Profile Consolidation Proposal",
+  "createdAt": "2026-11-15T18:55:53.310608+00:00",
+  "scope": "LOCAL_REVIEW_PROPOSAL_ONLY",
+  "sourceFiles": {
+    "benz-gym-backup-2026-11-15 (3).json": {
+      "sha256": "738892a5fa0bd997f32c2abd77ef462795fd8da63a10d3628251617a678b28da"
+    },
+    "benz-permanent-member-migration-plan-v3-review.json": {
+      "sha256": "e02841735a26d45976874b61948263c07f373078d48b8a870a3046afe5d2db83"
+    },
+    "benz-migration-exception-audit-2026-11-15.json": {
+      "sha256": "2db90b135e7de568458550a1a256820053700e1a606a0133207989c9dc05896b"
+    },
+    "benz-final-reconciliation-correction-register-2026-11-15.json": {
+      "sha256": "295832fc558f4688633d073517a38b878daf543ab283cbcbc96b723785b25441"
+    }
+  },
+  "sourceBackup": {
+    "exportedAt": "2026-11-15T16:56:18.253Z",
+    "projectId": "benz-gym-owner-app-d9757",
+    "collectionCounts": {
+      "members": 164,
+      "plans": 16,
+      "payments": 178,
+      "expenses": 25,
+      "duesClosures": 14
+    }
+  },
+  "originalV3Counts": {
+    "profiles": 132,
+    "membershipMappings": 164,
+    "summary": {
+      "totalPermanentProfiles": 132,
+      "liveMembershipMappings": 164,
+      "backupOnlyMembershipRecords": 1,
+      "staleMembershipMappings": 0,
+      "newProfiles": 13,
+      "newIdRange": "BENZ569-BENZ581"
+    }
+  },
+  "profileConsolidation": {
+    "canonicalPermanentMemberId": "BENZ556",
+    "relatedPermanentMemberId": "BENZ575",
+    "memberName": "Elayaraja",
+    "samePersonOwnerConfirmed": true,
+    "proposedAction": "Consolidate identity history under BENZ556",
+    "excludeBENZ575AsSeparateProfile": true,
+    "preserveBothMemberships": true,
+    "preserveBothLegacyMembershipIds": true,
+    "preserveBothPaymentReferences": true,
+    "memberships": [
+      {
+        "permanentMemberIdInOriginalV3": "BENZ556",
+        "legacyId": "f33f9024-7375-4cfd-a346-4e206baa31be",
+        "backupRecord": {
+          "id": "f33f9024-7375-4cfd-a346-4e206baa31be",
+          "paidTotal": 1000,
+          "createdAt": "2026-10-13T14:15:32.167Z",
+          "pendingDue": 0,
+          "planId": "school-1m",
+          "expiry": "2026-11-01",
+          "name": "Elayaraja",
+          "fee": 1000,
+          "planName": "School - 1 Month",
+          "notes": "",
+          "updatedAt": "2026-11-11T21:19:00.544Z",
+          "email": "",
+          "start": "2026-10-01",
+          "waivedTotal": 0,
+          "phone": "0000000026"
+        },
+        "originalV3Mapping": {
+          "permanentMemberId": "BENZ556",
+          "legacyId": "f33f9024-7375-4cfd-a346-4e206baa31be",
+          "name": "Elayaraja",
+          "phone": "0000000026",
+          "planName": "General - 1 Month",
+          "start": "2026-10-01",
+          "expiry": "2026-11-01",
+          "fee": 1500,
+          "createdAt": "2026-10-13T14:15:32.167Z",
+          "source": "current_firestore"
+        },
+        "proposedPlanName": "School - 1 Month",
+        "proposedFee": 1000,
+        "paymentRecord": {
+          "id": "37e9c2dc-ba43-4a6a-9ac0-31c0c712b792",
+          "date": "2026-10-11",
+          "updatedAt": "2026-10-13T14:26:25.039Z",
+          "memberId": "f33f9024-7375-4cfd-a346-4e206baa31be",
+          "amount": 1000,
+          "notes": "",
+          "reference": "",
+          "method": "GPay / UPI"
+        }
+      },
+      {
+        "permanentMemberIdInOriginalV3": "BENZ575",
+        "legacyId": "4db31666-72d2-4e0f-98b8-b34971f0e4f0",
+        "backupRecord": {
+          "id": "4db31666-72d2-4e0f-98b8-b34971f0e4f0",
+          "renewedByName": "benzunisexfitnessstudio@gmail.com",
+          "planName": "School - 1 Month",
+          "createdAt": "2026-11-11T20:16:52.056Z",
+          "name": "Elayaraja",
+          "paidTotal": 1000,
+          "planId": "school-1m",
+          "pendingDue": 0,
+          "expiry": "2026-12-01",
+          "renewedByRole": "owner",
+          "createdByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2",
+          "email": "",
+          "updatedAt": "2026-11-11T21:18:55.893Z",
+          "start": "2026-11-01",
+          "phone": "0000000026",
+          "waivedTotal": 0,
+          "createdByRole": "owner",
+          "createdByName": "benzunisexfitnessstudio@gmail.com",
+          "notes": "",
+          "renewedAt": "2026-11-11T20:16:52.056Z",
+          "renewedByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2",
+          "fee": 1000
+        },
+        "originalV3Mapping": {
+          "permanentMemberId": "BENZ575",
+          "legacyId": "4db31666-72d2-4e0f-98b8-b34971f0e4f0",
+          "name": "Elayaraja",
+          "phone": "0000000026",
+          "planName": "School - 1 Month",
+          "start": "2026-11-01",
+          "expiry": "2026-12-01",
+          "fee": 1000,
+          "createdAt": "2026-11-11T20:16:52.056Z",
+          "source": "current_firestore"
+        },
+        "proposedPlanName": "School - 1 Month",
+        "proposedFee": 1000,
+        "paymentRecord": {
+          "id": "a5cbd422-73c0-4520-8e42-3c6815b6646b",
+          "method": "GPay / UPI",
+          "memberId": "4db31666-72d2-4e0f-98b8-b34971f0e4f0",
+          "updatedAt": "2026-11-11T20:17:16.760Z",
+          "notes": "",
+          "amount": 1000,
+          "reference": "",
+          "date": "2026-11-10"
+        }
+      }
+    ],
+    "totalMembershipFees": 2000,
+    "totalPaid": 2000,
+    "totalDue": 0
+  },
+  "mappingCorrectionProposal": {
+    "subject": "BENZ556 October membership",
+    "existingV3Value": {
+      "planName": "General - 1 Month",
+      "fee": 1500
+    },
+    "backupSupportedValue": {
+      "planName": "School - 1 Month",
+      "fee": 1000
+    },
+    "action": "PROPOSE_CORRECTION_ONLY",
+    "appliedToV3": false,
+    "appliedToFirebase": false
+  },
+  "profileExclusionsForProposedCount": [
+    {
+      "permanentMemberId": "BENZ523",
+      "reason": "OWNER_CONFIRMED_DELETED_SEPARATE_PROFILE",
+      "preserveHistoricalMembership": true,
+      "preserveHistoricalPaymentReferences": true,
+      "mergeIntoBENZ470": false,
+      "mergeIntoBENZ522": false
+    },
+    {
+      "permanentMemberId": "BENZ567",
+      "reason": "OWNER_TEST_MEMBERSHIP",
+      "excludeFromGenuineCustomerCount": true,
+      "preserveBackupOnlyMembership": true,
+      "preserveTestingDuesClosure": true,
+      "deleteFinancialRecords": false
+    },
+    {
+      "permanentMemberId": "BENZ575",
+      "reason": "DUPLICATE_IDENTITY_PROFILE_OF_BENZ556",
+      "preserveHistoricalMembership": true,
+      "preservePaymentReferences": true
+    }
+  ],
+  "proposedProfileCount": {
+    "originalV3ProfileCount": 132,
+    "deletedProfileExclusions": 1,
+    "ownerTestProfileExclusions": 1,
+    "duplicateIdentityProfileConsolidations": 1,
+    "provisionalProposedActiveProfileCount": 129,
+    "finalCountVerified": false
+  },
+  "ownerConfirmedIdentityDecisions": [
+    {
+      "permanentMemberId": "BENZ483",
+      "preferredDisplayName": "Thirupathi",
+      "historicalNames": [
+        "Tirupati",
+        "Thirupathi"
+      ],
+      "decision": "OWNER_CONFIRMED_PREFERRED_DISPLAY_NAME",
+      "preserveHistoricalMembershipNames": true,
+      "firebaseModified": false,
+      "liveMemberRecordModified": false,
+      "auditOnly": true,
+      "ownerConfirmed": true
+    },
+    {
+      "permanentMemberId": "BENZ523",
+      "memberName": "Srihari",
+      "historicalPhone": "8248120911",
+      "v3Phone": "9487612650",
+      "decision": "OWNER_CONFIRMED_DELETED_SEPARATE_PROFILE",
+      "profileStatus": "DELETED_BY_OWNER",
+      "preserveHistoricalMembership": true,
+      "preserveHistoricalPaymentReferences": true,
+      "mergeIntoBENZ470": false,
+      "mergeIntoBENZ522": false,
+      "firebaseModified": false,
+      "historicalRecordsModified": false,
+      "auditOnly": true,
+      "ownerConfirmed": true
+    }
+  ],
+  "correctionRegisterDiscrepancies": [
+    {
+      "permanentMemberId": "BENZ463",
+      "field": "name",
+      "v3": "Roshan fiyas",
+      "backup": "Roshan",
+      "decision": "SAME_PERSON_OWNER_CONFIRMED",
+      "action": "Preserve all historical names and memberships"
+    },
+    {
+      "permanentMemberId": "BENZ483",
+      "field": "name",
+      "v3": "Tirupati",
+      "backup": "Thirupathi",
+      "preferredDisplayName": "Thirupathi",
+      "decision": "OWNER_CONFIRMED",
+      "action": "Preserve historical membership names"
+    },
+    {
+      "permanentMemberId": "BENZ488",
+      "field": "name",
+      "v3": "Vetri / Vetrival",
+      "backup": "Vetrivel",
+      "preferredDisplayName": "Vetrivel",
+      "decision": "OWNER_CONFIRMED",
+      "action": "Preserve historical membership names"
+    },
+    {
+      "permanentMemberId": "BENZ492",
+      "field": "name",
+      "v3": "Divahair",
+      "backup": "Divahar",
+      "decision": "SAME_PERSON_OWNER_CONFIRMED",
+      "action": "Preserve historical membership names"
+    },
+    {
+      "permanentMemberId": "BENZ523",
+      "field": "phone",
+      "v3": "9487612650",
+      "backup": "8248120911",
+      "decision": "OWNER_CONFIRMED_DELETED_SEPARATE_PROFILE",
+      "action": "Preserve deleted profile history separately; no merge",
+      "confirmedHistoricalPhone": "8248120911",
+      "preserveHistoricalMembership": true,
+      "preserveHistoricalPaymentReferences": true,
+      "mergeIntoBENZ470": false,
+      "mergeIntoBENZ522": false
+    },
+    {
+      "permanentMemberId": "BENZ556",
+      "field": "planName_and_fee",
+      "v3": {
+        "planName": "General - 1 Month",
+        "fee": 1500
+      },
+      "backup": {
+        "planName": "School - 1 Month",
+        "fee": 1000
+      },
+      "paymentTransactionTotal": 1000,
+      "decision": "BACKUP_SUPPORTED_CORRECTION_PROPOSED",
+      "action": "Review mapping correction; preserve original transaction"
+    },
+    {
+      "permanentMemberId": "BENZ580",
+      "field": "phone",
+      "v3": "8344100062",
+      "backup": "+91 83441 00062",
+      "decision": "FORMATTING_DIFFERENCE",
+      "action": "Preserve original source value; normalize only for matching"
+    }
+  ],
+  "financialExceptionAudit": {
+    "exceptions": {
+      "unmatchedPayments": {
+        "count": 2,
+        "amount": 2200,
+        "identityStatus": "UNRESOLVED",
+        "records": [
+          {
+            "id": "413f1d75-d8ec-4e0d-aa9c-fa1a78828bb8",
+            "method": "GPay / UPI",
+            "notes": "",
+            "reference": "",
+            "memberId": "df49c7a0-2ba4-4293-9ca0-e9f8a2180e8c",
+            "amount": 1200,
+            "date": "2026-10-10",
+            "updatedAt": "2026-10-13T13:55:39.735Z"
+          },
+          {
+            "id": "623f1fa4-9a4b-4ca9-a48c-56815cdcbbc4",
+            "method": "GPay / UPI",
+            "updatedAt": "2026-10-12T20:14:46.470Z",
+            "notes": "",
+            "memberId": "0a9fe3d7-c26d-4795-81cd-d0d52ddec087",
+            "reference": "",
+            "amount": 1000,
+            "date": "2026-09-01"
+          }
+        ]
+      },
+      "unmatchedDuesClosures": {
+        "count": 3,
+        "amount": 2498,
+        "classification": "TESTING",
+        "records": [
+          {
+            "id": "30a0d9e4-b069-4115-b67a-bbcf25a79dd8",
+            "amount": 500,
+            "approvedBy": "benzunisexfitnessstudio@gmail.com",
+            "feeAtClosure": 500,
+            "membershipStart": "2026-11-07",
+            "memberId": "80226766-4963-46f1-a186-9a05f05d4f45",
+            "approvedAt": "2026-11-08T10:31:57.768Z",
+            "date": "2026-11-08",
+            "membershipExpiry": "2026-12-07",
+            "updatedAt": "2026-11-08T10:31:57.768Z",
+            "reason": "Testing",
+            "approvedByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2"
+          },
+          {
+            "id": "f41abc6f-4f18-4abe-9e69-c103f4e56081",
+            "updatedAt": "2026-11-08T10:32:05.928Z",
+            "reason": "Testing",
+            "date": "2026-11-08",
+            "approvedByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2",
+            "membershipExpiry": "2026-12-08",
+            "membershipStart": "2026-11-08",
+            "memberId": "9a3b620a-be0c-4987-b9bc-03951f780dfa",
+            "feeAtClosure": 999,
+            "approvedAt": "2026-11-08T10:32:05.928Z",
+            "approvedBy": "benzunisexfitnessstudio@gmail.com",
+            "amount": 999
+          },
+          {
+            "id": "fdc73645-7d33-465a-92f4-9a85fe8ae7f1",
+            "approvedByUid": "d19ZegLqjRS8kD9wA7PaMWRJljG2",
+            "amount": 999,
+            "feeAtClosure": 999,
+            "membershipStart": "2026-11-08",
+            "memberId": "c81b8b91-53f7-4a0c-a9f9-8ce0af205e49",
+            "approvedBy": "benzunisexfitnessstudio@gmail.com",
+            "updatedAt": "2026-11-08T10:31:45.609Z",
+            "membershipExpiry": "2026-12-08",
+            "date": "2026-11-08",
+            "approvedAt": "2026-11-08T10:31:45.609Z",
+            "reason": "Testing"
+          }
+        ]
+      },
+      "benz567": {
+        "permanentMemberId": "BENZ567",
+        "classification": "OWNER_TEST_MEMBERSHIP",
+        "profileCanonicalLegacyId": "973ceedf-ef3b-4934-a3ce-2882f2383663",
+        "membershipLegacyId": "80226766-4963-46f1-a186-9a05f05d4f45",
+        "liveMappingCount": 0,
+        "preserveOriginalRecords": true,
+        "identityLinkageStatus": "INCONSISTENT_SOURCE_IDS"
+      }
+    },
+    "ownerConfirmedFinancialDecisions": [
+      {
+        "permanentMemberId": "BENZ497",
+        "memberName": "Vicky",
+        "legacyId": "7d601fe9-923f-4e2c-815a-741c3ea19688",
+        "decision": "DUPLICATE_PAYMENT_ENTRY",
+        "duplicateAmount": 1500,
+        "currency": "INR",
+        "paymentTransactionIds": [
+          "3ff67bfc-6867-41cd-bace-7233bd4cdcae",
+          "c366c52b-a511-48dd-8941-5497921060ff"
+        ],
+        "paymentDate": "2026-10-26",
+        "originalTransactionsPreserved": true,
+        "firebaseModified": false,
+        "paymentRecordsModified": false,
+        "refundOrReassignmentPerformed": false,
+        "auditOnly": true,
+        "ownerConfirmed": true
+      }
+    ]
+  },
+  "preservationRequirements": {
+    "originalBackupUnchanged": true,
+    "originalV3Unchanged": true,
+    "originalV2Unchanged": true,
+    "allHistoricalMembershipsPreserved": true,
+    "allOriginalPaymentTransactionsPreserved": true,
+    "noFinancialRecordDeletion": true,
+    "noPaymentReassignment": true
+  },
+  "executionSafeguards": {
+    "reviewOnly": true,
+    "executionApproved": false,
+    "firebaseModified": false,
+    "hostingDeployed": false,
+    "migrationExecuted": false,
+    "productionWritesAuthorized": false
+  }
+}

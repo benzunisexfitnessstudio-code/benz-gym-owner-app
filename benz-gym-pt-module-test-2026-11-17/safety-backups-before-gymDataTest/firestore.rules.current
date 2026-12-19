@@ -1,0 +1,171 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner() {
+      return request.auth != null
+        && request.auth.uid == "pYANDujAOGvM53QupyELPUOkmNBh";
+    }
+
+    function isStaff() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/gymData/staffAccess/items/$(request.auth.uid))
+        && get(/databases/$(database)/documents/gymData/staffAccess/items/$(request.auth.uid)).data.active == true;
+    }
+
+    function isOwnStaff(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function isFullTimeStaff() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/gymData/staffAccess/items/$(request.auth.uid))
+        && get(/databases/$(database)/documents/gymData/staffAccess/items/$(request.auth.uid)).data.active == true
+        && get(/databases/$(database)/documents/gymData/staffAccess/items/$(request.auth.uid)).data.staffType == 'full-time';
+    }
+
+    // Members: Staff can read; only Owner can directly modify.
+    match /gymData/members/items/{memberId} {
+      allow read: if isOwner() || isStaff();
+      allow create, update, delete: if isOwner();
+    }
+
+    // Membership plans: Staff can read; only Owner can manage.
+    match /gymData/plans/items/{planId} {
+      allow read: if isOwner() || isStaff();
+      allow create, update, delete: if isOwner();
+    }
+
+    // Financial records: Owner only.
+    match /gymData/payments/items/{paymentId} {
+      allow read, write: if isOwner();
+    }
+
+    match /gymData/expenses/items/{expenseId} {
+      allow read, write: if isOwner();
+    }
+
+    match /gymData/duesClosures/items/{closureId} {
+      allow read: if isOwner();
+
+      allow create: if isOwner()
+        && request.resource.data.approvedByUid == request.auth.uid
+        && request.resource.data.amount is number
+        && request.resource.data.amount > 0
+        && request.resource.data.reason is string
+        && request.resource.data.reason.size() > 0;
+
+      allow update, delete: if false;
+    }
+
+    // Staff accounts: Owner manages all; each account can read only itself.
+    match /gymData/staffAccess/items/{staffUid} {
+      allow get: if isOwner() || isOwnStaff(staffUid);
+      allow list: if isOwner();
+      allow create, update, delete: if isOwner();
+    }
+
+    // Attendance: Owner can inspect and correct; Staff can read only own records.
+    match /gymData/attendance/items/{sessionId} {
+      allow read: if isOwner()
+        || (isFullTimeStaff() && resource.data.staffUid == request.auth.uid);
+
+      allow create: if isFullTimeStaff()
+        && request.resource.data.staffUid == request.auth.uid
+        && request.resource.data.workDate is string
+        && request.resource.data.punchInAt is timestamp
+        && request.resource.data.punchOutAt == null
+        && request.resource.data.createdAt is timestamp
+        && request.resource.data.updatedAt is timestamp
+        && getAfter(/databases/$(database)/documents/gymData/attendanceState/items/$(request.auth.uid)).data.openSessionId == sessionId;
+
+      allow update: if isOwner()
+        || (
+          isFullTimeStaff()
+          && resource.data.staffUid == request.auth.uid
+          && resource.data.punchOutAt == null
+          && request.resource.data.staffUid == resource.data.staffUid
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['punchOutAt', 'updatedAt'])
+          && request.resource.data.punchOutAt is timestamp
+          && request.resource.data.updatedAt is timestamp
+          && getAfter(/databases/$(database)/documents/gymData/attendanceState/items/$(request.auth.uid)).data.openSessionId == null
+        );
+
+      allow delete: if isOwner();
+    }
+
+    // Attendance state: each Staff member can manage only their own open session.
+    match /gymData/attendanceState/items/{staffUid} {
+      allow read: if isOwner() || (isFullTimeStaff() && isOwnStaff(staffUid));
+
+      allow create: if isFullTimeStaff()
+        && isOwnStaff(staffUid)
+        && request.resource.data.staffUid == request.auth.uid
+        && request.resource.data.openSessionId is string
+        && request.resource.data.updatedAt is timestamp
+        && getAfter(/databases/$(database)/documents/gymData/attendance/items/$(request.resource.data.openSessionId)).data.staffUid == request.auth.uid
+        && getAfter(/databases/$(database)/documents/gymData/attendance/items/$(request.resource.data.openSessionId)).data.punchOutAt == null;
+
+      allow update: if isFullTimeStaff()
+        && isOwnStaff(staffUid)
+        && request.resource.data.staffUid == request.auth.uid
+        && request.resource.data.updatedAt is timestamp
+        && (
+          (
+            request.resource.data.openSessionId is string
+            && getAfter(/databases/$(database)/documents/gymData/attendance/items/$(request.resource.data.openSessionId)).data.staffUid == request.auth.uid
+            && getAfter(/databases/$(database)/documents/gymData/attendance/items/$(request.resource.data.openSessionId)).data.punchOutAt == null
+          )
+          ||
+          (
+            request.resource.data.openSessionId == null
+            && resource.data.openSessionId is string
+            && getAfter(/databases/$(database)/documents/gymData/attendance/items/$(resource.data.openSessionId)).data.staffUid == request.auth.uid
+            && getAfter(/databases/$(database)/documents/gymData/attendance/items/$(resource.data.openSessionId)).data.punchOutAt is timestamp
+          )
+        );
+
+      allow delete: if false;
+    }
+
+    // Permanent IDs and phone matching indexes are server-managed only.
+    match /gymData/permanentMembers/items/{memberId} {
+      allow read, write: if false;
+    }
+
+    match /gymData/memberPhoneIndex/items/{phoneHash} {
+      allow read, write: if false;
+    }
+
+    match /gymData/memberIdCounter/items/{counterId} {
+      allow read, write: if false;
+    }
+
+    // BENZ GYM PERSONAL TRAINING - TEST RULES
+
+    match /gymData/ptPlans/items/{planId} {
+      allow read: if isOwner() || isStaff();
+      allow write: if isOwner();
+    }
+
+    match /gymData/ptMembers/items/{enrolmentId} {
+      allow read: if isOwner()
+        || (isStaff() && resource.data.trainerUid == request.auth.uid);
+      allow write: if false;
+    }
+
+    // PT attendance correction audit: Owner read-only; writes use Admin SDK.
+    match /gymData/ptAttendanceCorrections/items/{correctionId} {
+      allow read: if isOwner();
+      allow write: if false;
+    }
+
+    match /gymData/ptAttendance/items/{attendanceId} {
+      allow read: if isOwner()
+        || (isStaff() && resource.data.trainerUid == request.auth.uid);
+      allow write: if false;
+    }
+
+
+  }
+}

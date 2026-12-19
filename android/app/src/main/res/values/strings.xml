@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BENZ GYM</string>
+    <string name="title_activity_main">BENZ GYM</string>
+    <string name="package_name">com.benzgym.ownerapp</string>
+    <string name="custom_url_scheme">com.benzgym.ownerapp</string>
+</resources>

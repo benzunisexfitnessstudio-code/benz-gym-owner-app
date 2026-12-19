@@ -1,0 +1,262 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner() {
+      return request.auth != null
+        && request.auth.uid == "d19ZegLqjRS8kD9wA7PaMWRJljG2";
+    }
+
+    function isStaff() {
+      return request.auth != null
+        && (
+          request.auth.uid == "OR5bsPvrmxeB3BorWDluoMkWzea2"
+          || (
+            exists(/databases/$(database)/documents/gymData/staffAccess/items/$(request.auth.uid))
+            && get(/databases/$(database)/documents/gymData/staffAccess/items/$(request.auth.uid)).data.active == true
+          )
+        );
+    }
+
+    function isFullTimeStaff() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/gymData/staffAccess/items/$(request.auth.uid))
+        && get(/databases/$(database)/documents/gymData/staffAccess/items/$(request.auth.uid)).data.active == true
+        && get(/databases/$(database)/documents/gymData/staffAccess/items/$(request.auth.uid)).data.staffType == 'full-time';
+    }
+
+    function validStaffMemberCreate(documentId) {
+      let d = request.resource.data;
+
+      return d.keys().hasOnly([
+          'id', 'name', 'phone', 'email',
+          'planId', 'planName', 'start', 'expiry',
+          'fee', 'notes', 'createdAt', 'updatedAt',
+          'paidTotal', 'waivedTotal', 'pendingDue',
+          'photoDriveFileId', 'photoDriveName',
+          'createdByUid', 'createdByName', 'createdByRole',
+          'renewedByUid', 'renewedByName', 'renewedByRole', 'renewedAt'
+        ])
+        && (
+          (!('photoDriveFileId' in d) && !('photoDriveName' in d))
+          ||
+          (
+            ('photoDriveFileId' in d)
+            && ('photoDriveName' in d)
+            && d.photoDriveFileId is string
+            && d.photoDriveFileId.size() > 0
+            && d.photoDriveName is string
+            && d.photoDriveName.size() > 0
+          )
+        )
+        && d.id == documentId
+        && d.name is string
+        && d.name.size() > 0
+        && d.phone is string
+        && d.phone.size() > 0
+        && d.planId is string
+        && d.planName is string
+        && d.start is string
+        && d.expiry is string
+        && d.fee is number
+        && d.fee >= 0
+        && d.createdByUid == request.auth.uid
+        && d.createdByRole == 'staff'
+        && d.createdByName is string
+        && d.createdByName.size() > 0
+        && (
+          (
+            !('renewedByUid' in d)
+            && !('renewedByName' in d)
+            && !('renewedByRole' in d)
+            && !('renewedAt' in d)
+          )
+          ||
+          (
+            ('renewedByUid' in d)
+            && ('renewedByName' in d)
+            && ('renewedByRole' in d)
+            && ('renewedAt' in d)
+            && d.renewedByUid == request.auth.uid
+            && d.renewedByRole == 'staff'
+            && d.renewedByName is string
+            && d.renewedByName.size() > 0
+            && d.renewedAt is string
+            && d.renewedAt.size() > 0
+          )
+        )
+        && d.paidTotal == 0
+        && d.waivedTotal == 0
+        && d.pendingDue == d.fee;
+    }
+
+    function validOpenAttendanceSession(sessionId, staffUid) {
+      let path = /databases/$(database)/documents/gymData/attendance/items/$(sessionId);
+
+      return existsAfter(path)
+        && getAfter(path).data.staffUid == staffUid
+        && getAfter(path).data.punchOutAt == null;
+    }
+
+    function validClosedAttendanceSession(sessionId, staffUid) {
+      let path = /databases/$(database)/documents/gymData/attendance/items/$(sessionId);
+
+      return existsAfter(path)
+        && getAfter(path).data.staffUid == staffUid
+        && getAfter(path).data.punchOutAt == request.time;
+    }
+
+    match /gymData/staffAccess/items/{documentId} {
+      allow read: if isOwner()
+        || (request.auth != null && request.auth.uid == documentId);
+      allow create, update, delete: if isOwner();
+    }
+
+    match /gymData/members/items/{documentId} {
+      allow read: if isOwner() || isStaff();
+
+      allow create: if isOwner()
+        || (isStaff() && validStaffMemberCreate(documentId));
+
+      allow update, delete: if isOwner();
+    }
+
+    match /gymData/plans/items/{documentId} {
+      allow read: if isOwner() || isStaff();
+      allow create, update, delete: if isOwner();
+    }
+
+    match /gymData/payments/items/{documentId} {
+      allow read, create, update, delete: if isOwner();
+    }
+
+    match /gymData/expenses/items/{documentId} {
+      allow read, create, update, delete: if isOwner();
+    }
+
+    match /gymData/duesClosures/items/{documentId} {
+      allow read: if isOwner();
+
+      allow create: if isOwner()
+        && request.resource.data.approvedByUid == request.auth.uid
+        && request.resource.data.amount is number
+        && request.resource.data.amount > 0
+        && request.resource.data.reason is string
+        && request.resource.data.reason.size() > 0;
+
+      allow update, delete: if false;
+    }
+
+    // Staff attendance sessions
+    match /gymData/attendance/items/{sessionId} {
+
+      // Owner can view all attendance.
+      // Staff can view only their own records.
+      allow read: if isOwner()
+        || (isFullTimeStaff()
+          && resource.data.staffUid == request.auth.uid);
+
+      // Staff can create their own new open session.
+      allow create: if isFullTimeStaff()
+        && request.resource.data.keys().hasOnly([
+          'staffUid', 'staffName', 'staffEmail',
+          'workDate', 'punchInAt', 'punchOutAt',
+          'createdAt', 'updatedAt'
+        ])
+        && request.resource.data.staffUid == request.auth.uid
+        && request.resource.data.staffName is string
+        && request.resource.data.staffEmail is string
+        && request.resource.data.workDate is string
+        && request.resource.data.punchInAt == request.time
+        && request.resource.data.punchOutAt == null
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.updatedAt == request.time;
+
+      // Staff can punch out only their own open session.
+      // The same transaction must close their attendance state.
+      allow update: if (
+          isOwner()
+          && request.resource.data.diff(resource.data).affectedKeys()
+              .hasOnly(['punchInAt', 'punchOutAt', 'updatedAt', 'correctionHistory'])
+          && request.resource.data.staffUid == resource.data.staffUid
+          && request.resource.data.workDate == resource.data.workDate
+          && request.resource.data.punchInAt is timestamp
+          && (
+            request.resource.data.punchOutAt == null
+            || (
+              request.resource.data.punchOutAt is timestamp
+              && request.resource.data.punchOutAt > request.resource.data.punchInAt
+            )
+          )
+          && request.resource.data.updatedAt == request.time
+          && request.resource.data.correctionHistory is list
+        )
+        || (
+          isFullTimeStaff()
+          && resource.data.staffUid == request.auth.uid
+          && resource.data.punchOutAt == null
+          && request.resource.data.diff(resource.data).affectedKeys()
+              .hasOnly(['punchOutAt', 'updatedAt'])
+          && request.resource.data.punchOutAt == request.time
+          && request.resource.data.updatedAt == request.time
+          && existsAfter(
+            /databases/$(database)/documents/gymData/attendanceState/items/$(request.auth.uid)
+          )
+          && getAfter(
+            /databases/$(database)/documents/gymData/attendanceState/items/$(request.auth.uid)
+          ).data.openSessionId == null
+        );
+
+      allow delete: if isOwner();
+    }
+
+    // Tracks each staff member's currently open attendance session.
+    match /gymData/attendanceState/items/{staffUid} {
+
+      allow read: if isOwner()
+        || (isFullTimeStaff() && request.auth.uid == staffUid);
+
+      // First Punch In: create state and attendance session together.
+      allow create: if isFullTimeStaff()
+        && request.auth.uid == staffUid
+        && request.resource.data.keys().hasOnly([
+          'staffUid', 'openSessionId', 'updatedAt'
+        ])
+        && request.resource.data.staffUid == staffUid
+        && request.resource.data.openSessionId is string
+        && request.resource.data.updatedAt == request.time
+        && validOpenAttendanceSession(
+          request.resource.data.openSessionId, staffUid
+        );
+
+      // Subsequent Punch In or Punch Out transitions.
+      allow update: if isFullTimeStaff()
+        && request.auth.uid == staffUid
+        && request.resource.data.keys().hasOnly([
+          'staffUid', 'openSessionId', 'updatedAt'
+        ])
+        && request.resource.data.staffUid == staffUid
+        && request.resource.data.updatedAt == request.time
+        && (
+          (
+            resource.data.openSessionId == null
+            && request.resource.data.openSessionId is string
+            && validOpenAttendanceSession(
+              request.resource.data.openSessionId, staffUid
+            )
+          )
+          ||
+          (
+            resource.data.openSessionId is string
+            && request.resource.data.openSessionId == null
+            && validClosedAttendanceSession(
+              resource.data.openSessionId, staffUid
+            )
+          )
+        );
+
+      allow delete: if isOwner();
+    }
+  }
+}

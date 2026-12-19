@@ -1,0 +1,221 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner() {
+      return request.auth != null
+        && request.auth.uid == "d19ZegLqjRS8kD9wA7PaMWRJljG2";
+    }
+
+    function staffRef() {
+      return /databases/$(database)/documents/gymData/staffAccess/items/$(request.auth.uid);
+    }
+
+    function isFullTimeStaff() {
+      return request.auth != null
+        && exists(staffRef())
+        && get(staffRef()).data.active == true
+        && get(staffRef()).data.staffType == 'full-time';
+    }
+
+    function isStaff() {
+      return request.auth != null
+        && exists(staffRef())
+        && get(staffRef()).data.active == true;
+    }
+
+    function validStaffMemberCreate(documentId) {
+      let d = request.resource.data;
+      return isStaff()
+        && d.keys().hasOnly([
+          'id', 'name', 'phone', 'email',
+          'planId', 'planName', 'start', 'expiry',
+          'fee', 'notes', 'createdAt', 'updatedAt',
+          'paidTotal', 'waivedTotal', 'pendingDue'
+        ])
+        && d.id == documentId
+        && d.name is string && d.name.size() > 0
+        && d.phone is string && d.phone.size() > 0
+        && d.planId is string
+        && d.planName is string
+        && d.start is string
+        && d.expiry is string
+        && d.fee is number && d.fee >= 0
+        && d.paidTotal == 0
+        && d.waivedTotal == 0
+        && d.pendingDue == d.fee;
+    }
+
+    function attendanceRef(sessionId) {
+      return /databases/$(database)/documents/gymData/attendance/items/$(sessionId);
+    }
+
+    function attendanceStateRef() {
+      return /databases/$(database)/documents/gymData/attendanceState/items/$(request.auth.uid);
+    }
+
+    function validAttendanceCreate(documentId) {
+      let d = request.resource.data;
+      let staff = get(staffRef()).data;
+
+      return isFullTimeStaff()
+        && d.keys().hasOnly([
+          'staffUid', 'staffName', 'staffEmail',
+          'workDate', 'punchInAt', 'punchOutAt',
+          'createdAt', 'updatedAt'
+        ])
+        && d.keys().hasAll([
+          'staffUid', 'staffName', 'staffEmail',
+          'workDate', 'punchInAt', 'punchOutAt',
+          'createdAt', 'updatedAt'
+        ])
+        && d.staffUid == request.auth.uid
+        && d.staffName == staff.name
+        && d.staffEmail == staff.email
+        && d.workDate is string
+        && d.workDate.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+        && documentId.size() > 0
+        && d.punchInAt == request.time
+        && d.punchOutAt == null
+        && d.createdAt == request.time
+        && d.updatedAt == request.time
+        && (!exists(attendanceStateRef())
+            || get(attendanceStateRef()).data.openSessionId == null)
+        && existsAfter(attendanceStateRef())
+        && getAfter(attendanceStateRef()).data.staffUid == request.auth.uid
+        && getAfter(attendanceStateRef()).data.openSessionId == documentId
+        && getAfter(attendanceStateRef()).data.updatedAt == request.time;
+    }
+
+    function validStaffPunchOut(documentId) {
+      return isFullTimeStaff()
+        && resource.data.staffUid == request.auth.uid
+        && resource.data.punchOutAt == null
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['punchOutAt', 'updatedAt'])
+        && request.resource.data.punchOutAt == request.time
+        && request.resource.data.updatedAt == request.time
+        && exists(attendanceStateRef())
+        && get(attendanceStateRef()).data.openSessionId == documentId
+        && getAfter(attendanceStateRef()).data.openSessionId == null
+        && getAfter(attendanceStateRef()).data.staffUid == request.auth.uid
+        && getAfter(attendanceStateRef()).data.updatedAt == request.time;
+    }
+
+    function validStateOpen(documentId) {
+      let d = request.resource.data;
+
+      return isFullTimeStaff()
+        && documentId == request.auth.uid
+        && d.keys().hasOnly(['staffUid', 'openSessionId', 'updatedAt'])
+        && d.keys().hasAll(['staffUid', 'openSessionId', 'updatedAt'])
+        && d.staffUid == request.auth.uid
+        && d.openSessionId is string
+        && d.openSessionId.size() > 0
+        && d.updatedAt == request.time
+        && (!exists(attendanceStateRef())
+            || get(attendanceStateRef()).data.openSessionId == null)
+        && existsAfter(attendanceRef(d.openSessionId))
+        && getAfter(attendanceRef(d.openSessionId)).data.staffUid == request.auth.uid
+        && getAfter(attendanceRef(d.openSessionId)).data.punchOutAt == null;
+    }
+
+    function validStateClose(documentId) {
+      let oldSessionId = resource.data.openSessionId;
+
+      return isFullTimeStaff()
+        && documentId == request.auth.uid
+        && oldSessionId is string
+        && request.resource.data.keys().hasOnly(['staffUid', 'openSessionId', 'updatedAt'])
+        && request.resource.data.staffUid == request.auth.uid
+        && request.resource.data.openSessionId == null
+        && request.resource.data.updatedAt == request.time
+        && exists(attendanceRef(oldSessionId))
+        && get(attendanceRef(oldSessionId)).data.staffUid == request.auth.uid
+        && get(attendanceRef(oldSessionId)).data.punchOutAt == null
+        && existsAfter(attendanceRef(oldSessionId))
+        && getAfter(attendanceRef(oldSessionId)).data.punchOutAt == request.time;
+    }
+
+    function validOwnerAttendanceCorrection() {
+      let oldHistory = resource.data.get('correctionHistory', []);
+      let newHistory = request.resource.data.get('correctionHistory', []);
+
+      return isOwner()
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['punchInAt', 'punchOutAt', 'updatedAt', 'correctionHistory'])
+        && oldHistory is list
+        && newHistory is list
+        && newHistory.size() > 0
+        && newHistory.size() == oldHistory.size() + 1
+        && newHistory.hasAll(oldHistory)
+        && newHistory[newHistory.size() - 1].correctedByUid == request.auth.uid
+        && newHistory[newHistory.size() - 1].correctedByEmail == request.auth.token.email
+        && newHistory[newHistory.size() - 1].reason is string
+        && newHistory[newHistory.size() - 1].reason.size() >= 5
+        && newHistory[newHistory.size() - 1].correctedAt is timestamp
+        && newHistory[newHistory.size() - 1].previousPunchInAt == resource.data.punchInAt
+        && newHistory[newHistory.size() - 1].previousPunchOutAt == resource.data.punchOutAt
+        && newHistory[newHistory.size() - 1].newPunchInAt == request.resource.data.punchInAt
+        && newHistory[newHistory.size() - 1].newPunchOutAt == request.resource.data.punchOutAt
+        && request.resource.data.punchInAt is timestamp
+        && (request.resource.data.punchOutAt == null
+            || request.resource.data.punchOutAt is timestamp)
+        && request.resource.data.updatedAt == request.time;
+    }
+
+    match /gymData/members/items/{documentId} {
+      allow read: if isOwner() || isStaff();
+      allow create: if isOwner() || validStaffMemberCreate(documentId);
+      allow update, delete: if isOwner();
+    }
+
+    match /gymData/plans/items/{documentId} {
+      allow read: if isOwner() || isStaff();
+      allow create, update, delete: if isOwner();
+    }
+
+    match /gymData/payments/items/{documentId} {
+      allow read, create, update, delete: if isOwner();
+    }
+
+    match /gymData/expenses/items/{documentId} {
+      allow read, create, update, delete: if isOwner();
+    }
+
+    match /gymData/duesClosures/items/{documentId} {
+      allow read: if isOwner();
+      allow create: if isOwner()
+        && request.resource.data.approvedByUid == request.auth.uid
+        && request.resource.data.amount is number
+        && request.resource.data.amount > 0
+        && request.resource.data.reason is string
+        && request.resource.data.reason.size() > 0;
+      allow update, delete: if false;
+    }
+
+    match /gymData/staffAccess/items/{documentId} {
+      allow read: if isOwner()
+        || (request.auth != null && request.auth.uid == documentId);
+      allow create, update, delete: if isOwner();
+    }
+
+    match /gymData/attendanceState/items/{documentId} {
+      allow read: if isOwner()
+        || (isFullTimeStaff() && request.auth.uid == documentId);
+      allow create: if validStateOpen(documentId);
+      allow update: if validStateOpen(documentId)
+        || validStateClose(documentId);
+      allow delete: if isOwner();
+    }
+
+    match /gymData/attendance/items/{documentId} {
+      allow read: if isOwner()
+        || (isFullTimeStaff() && resource.data.staffUid == request.auth.uid);
+      allow create: if isOwner() || validAttendanceCreate(documentId);
+      allow update: if validOwnerAttendanceCorrection()
+        || validStaffPunchOut(documentId);
+      allow delete: if isOwner();
+    }
+  }
+}

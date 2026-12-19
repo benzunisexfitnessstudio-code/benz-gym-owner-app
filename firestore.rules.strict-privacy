@@ -1,0 +1,46 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner() {
+      return request.auth != null
+        && request.auth.uid == "d19ZegLqjRS8kD9wA7PaMWRJljG2";
+    }
+
+    function isTrainer() {
+      return request.auth != null
+        && request.auth.uid == "sBP9JUIFCzaHizqPgBUd0yeDuPq1";
+    }
+
+    match /gymData/{collectionName}/items/{documentId} {
+      allow read, create, update, delete: if isOwner()
+        && collectionName in [
+          'members', 'plans', 'payments', 'expenses'
+        ];
+
+      allow read: if isTrainer()
+        && collectionName in ['members', 'plans'];
+
+      allow create: if isTrainer()
+        && collectionName == 'members';
+    }
+
+    match /gymData/duesClosures/items/{documentId} {
+      allow read: if isOwner();
+
+      allow create: if isOwner()
+        && request.resource.data.approvedByUid == request.auth.uid
+        && request.resource.data.amount is number
+        && request.resource.data.amount > 0
+        && request.resource.data.reason is string
+        && request.resource.data.reason.size() > 0;
+
+      allow update, delete: if false;
+    }
+
+    match /gymData/duesSummaries/items/{documentId} {
+      allow read: if isOwner() || isTrainer();
+      allow write: if false;
+    }
+  }
+}

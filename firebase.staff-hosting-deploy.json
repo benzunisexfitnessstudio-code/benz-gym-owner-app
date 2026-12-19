@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "public": "public-staff-deploy",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "cleanUrls": false
+  }
+}

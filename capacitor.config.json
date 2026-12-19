@@ -1,0 +1,12 @@
+{
+  "appId": "com.benzgym.ownerapp",
+  "appName": "BENZ GYM",
+  "webDir": "public-staff-management-deploy",
+  "server": {
+    "url": "https://benz-gym-owner-app-d9757.web.app",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

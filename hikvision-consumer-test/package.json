@@ -1,0 +1,13 @@
+{
+  "name": "benz-hikvision-attendance-consumer-test",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Isolated BENZ GYM Hikvision attendance consumer; test project only",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js", "test": "node --test" },
+  "engines": { "node": "22" },
+  "dependencies": {
+    "@google-cloud/pubsub": "^4.11.0",
+    "firebase-admin": "^14.5.1"
+  }
+}

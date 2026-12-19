@@ -1,0 +1,315 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner() {
+      return request.auth != null
+        && request.auth.uid == "d19ZegLqjRS8kD9wA7PaMWRJljG2";
+    }
+
+    function staffPath(uid) {
+      return /databases/$(database)/documents/gymData/staffAccess/items/$(uid);
+    }
+
+    function isActiveStaff() {
+      return request.auth != null
+        && exists(staffPath(request.auth.uid))
+        && get(staffPath(request.auth.uid)).data.active == true;
+    }
+
+    function isManager() {
+      return isActiveStaff()
+        && get(staffPath(request.auth.uid)).data.get('role', null) == 'manager';
+    }
+
+    function isStaff() {
+      return isActiveStaff();
+    }
+
+    function isFullManagerEmail() {
+      return request.auth != null
+        && request.auth.token.email == "vishalivivvitha@gmail.com";
+    }
+
+    function isOwnerOrManager() {
+      return isOwner() || isFullManagerEmail() || isManager();
+    }
+
+    function isOwnStaff(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function isFullTimeStaff() {
+      return isActiveStaff()
+        && get(staffPath(request.auth.uid)).data.staffType == 'full-time'
+        && (!get(staffPath(request.auth.uid)).data.keys().hasAny(['role'])
+          || get(staffPath(request.auth.uid)).data.role != 'manager');
+    }
+
+    function managerCanManageStaff(staffUid) {
+      return isManager()
+        && staffUid != request.auth.uid
+        && staffUid != "d19ZegLqjRS8kD9wA7PaMWRJljG2";
+    }
+
+    match /gymData/members/items/{memberId} {
+      allow read: if isOwnerOrManager() || isStaff();
+      allow create: if isOwner() || isFullManagerEmail();
+      allow update: if (
+        isOwnerOrManager()
+        && request.resource.data.get('permanentMemberId', null)
+          == resource.data.get('permanentMemberId', null)
+      ) || (
+        isStaff()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          'renewalRemark', 'renewalRemarkBy', 'renewalRemarkAt', 'renewalReviewStatus'
+        ])
+        && request.resource.data.get('renewalReviewStatus', 'pending_review') in ['pending_review', 'none']
+      );
+      allow delete: if isOwner() || isFullManagerEmail();
+    }
+
+    match /gymData/plans/items/{planId} {
+      allow read: if isOwnerOrManager() || isStaff();
+      allow create, update, delete: if isOwnerOrManager();
+    }
+
+    match /gymData/payments/items/{paymentId} {
+      allow read, write: if isOwnerOrManager();
+    }
+
+    match /gymData/expenses/items/{expenseId} {
+      allow read, write: if isOwnerOrManager();
+    }
+
+    match /gymData/duesClosures/items/{closureId} {
+      allow read: if isOwnerOrManager();
+
+      allow create: if isOwnerOrManager()
+        && request.resource.data.approvedByUid == request.auth.uid
+        && request.resource.data.amount is number
+        && request.resource.data.amount > 0
+        && request.resource.data.reason is string
+        && request.resource.data.reason.size() > 0;
+
+      allow update, delete: if false;
+    }
+
+    match /gymData/staffAccess/items/{staffUid} {
+      allow get: if isOwnerOrManager() || isOwnStaff(staffUid);
+      allow list: if isOwnerOrManager();
+
+      allow create: if isOwner()
+        || (
+          managerCanManageStaff(staffUid)
+          && request.resource.data.uid == staffUid
+          && request.resource.data.role == 'staff'
+        );
+
+      allow update: if isOwner()
+        || (
+          managerCanManageStaff(staffUid)
+          && (!resource.data.keys().hasAny(['role'])
+            || resource.data.role == 'staff')
+          && (!request.resource.data.keys().hasAny(['role'])
+            || request.resource.data.role == 'staff')
+          && request.resource.data.uid == resource.data.uid
+          && request.resource.data.diff(resource.data).affectedKeys()
+            .hasOnly(['active', 'staffType', 'updatedAt'])
+        );
+
+      allow delete: if isOwner();
+    }
+
+    match /gymData/attendance/items/{sessionId} {
+      allow read: if isOwnerOrManager()
+        || (isFullTimeStaff() && resource.data.staffUid == request.auth.uid);
+
+      allow create: if (
+          isOwnerOrManager()
+          && request.resource.data.staffUid is string
+          && request.resource.data.workDate is string
+          && request.resource.data.punchInAt is timestamp
+          && (request.resource.data.punchOutAt == null || request.resource.data.punchOutAt is timestamp)
+          && request.resource.data.createdAt is timestamp
+          && request.resource.data.updatedAt is timestamp
+        )
+        || (
+          isFullTimeStaff()
+          && request.resource.data.staffUid == request.auth.uid
+          && request.resource.data.workDate is string
+          && request.resource.data.punchInAt is timestamp
+          && request.resource.data.punchOutAt == null
+          && request.resource.data.createdAt is timestamp
+          && request.resource.data.updatedAt is timestamp
+          && getAfter(/databases/$(database)/documents/gymData/attendanceState/items/$(request.auth.uid)).data.openSessionId == sessionId
+        );
+
+      allow update: if isOwnerOrManager()
+        || (
+          isFullTimeStaff()
+          && resource.data.staffUid == request.auth.uid
+          && resource.data.punchOutAt == null
+          && request.resource.data.staffUid == resource.data.staffUid
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['punchOutAt', 'updatedAt'])
+          && request.resource.data.punchOutAt is timestamp
+          && request.resource.data.updatedAt is timestamp
+          && getAfter(/databases/$(database)/documents/gymData/attendanceState/items/$(request.auth.uid)).data.openSessionId == null
+        );
+
+      allow delete: if isOwnerOrManager();
+    }
+
+    match /gymData/attendanceState/items/{staffUid} {
+      allow read: if isOwnerOrManager() || (isFullTimeStaff() && isOwnStaff(staffUid));
+
+      allow create: if isFullTimeStaff()
+        && isOwnStaff(staffUid)
+        && request.resource.data.staffUid == request.auth.uid
+        && request.resource.data.openSessionId is string
+        && request.resource.data.updatedAt is timestamp
+        && getAfter(/databases/$(database)/documents/gymData/attendance/items/$(request.resource.data.openSessionId)).data.staffUid == request.auth.uid
+        && getAfter(/databases/$(database)/documents/gymData/attendance/items/$(request.resource.data.openSessionId)).data.punchOutAt == null;
+
+      allow update: if (
+          isOwnerOrManager()
+          && request.resource.data.staffUid == resource.data.staffUid
+          && request.resource.data.openSessionId == null
+          && request.resource.data.updatedAt is timestamp
+        )
+        || (
+          isFullTimeStaff()
+          && isOwnStaff(staffUid)
+          && request.resource.data.staffUid == request.auth.uid
+          && request.resource.data.updatedAt is timestamp
+          && (
+            (
+              request.resource.data.openSessionId is string
+              && getAfter(/databases/$(database)/documents/gymData/attendance/items/$(request.resource.data.openSessionId)).data.staffUid == request.auth.uid
+              && getAfter(/databases/$(database)/documents/gymData/attendance/items/$(request.resource.data.openSessionId)).data.punchOutAt == null
+            )
+            ||
+            (
+              request.resource.data.openSessionId == null
+              && resource.data.openSessionId is string
+              && getAfter(/databases/$(database)/documents/gymData/attendance/items/$(resource.data.openSessionId)).data.staffUid == request.auth.uid
+              && getAfter(/databases/$(database)/documents/gymData/attendance/items/$(resource.data.openSessionId)).data.punchOutAt is timestamp
+            )
+          )
+        );
+
+      allow delete: if false;
+    }
+
+    // Permanent IDs and phone matching indexes are server-managed only.
+    match /gymData/permanentMembers/items/{memberId} {
+      allow read, write: if false;
+    }
+
+    match /gymData/memberPhoneIndex/items/{phoneHash} {
+      allow read, write: if false;
+    }
+
+    match /gymData/memberIdCounter/items/{counterId} {
+      allow read, write: if false;
+    }
+
+    match /gymData/assessments/items/{membershipId} {
+      allow read: if isOwnerOrManager() || isStaff();
+      allow write: if false;
+    }
+
+    match /gymData/assessmentAudit/items/{auditId} {
+      allow read: if isOwnerOrManager();
+      allow write: if false;
+    }
+
+    // BENZ GYM ENQUIRIES - SERVER-ONLY ACCESS
+    match /gymData/enquiries/items/{enquiryId} {
+      allow read, write: if false;
+    }
+
+    match /gymData/enquiryFollowups/items/{followupId} {
+      allow read, write: if false;
+    }
+
+    match /gymData/expiredMemberChatAlerts/items/{alertId} {
+      allow read, create, update: if isOwnerOrManager();
+      allow delete: if isOwner();
+    }
+
+    match /gymData/memberAttendance/items/{recordId} {
+      allow read: if isOwnerOrManager();
+      allow delete: if isOwner();
+      allow create, update: if false;
+    }
+
+    match /gymData/memberAttendanceQuarantine/items/{eventId} {
+      allow read: if isOwner();
+      allow write: if false;
+    }
+
+    match /gymData/handoverLedger/items/{entryId} {
+      allow read: if isOwner()
+        || ((isStaff() || isOwnerOrManager()) && resource.data.submittedByUid == request.auth.uid);
+
+      allow create: if (isStaff() || isOwnerOrManager())
+        && request.resource.data.submittedByUid == request.auth.uid
+        && request.resource.data.mode in ['Cash', 'GPay']
+        && request.resource.data.amount is number
+        && request.resource.data.amount > 0
+        && request.resource.data.status == 'pending';
+
+      allow update: if isOwner();
+      allow delete: if isOwner();
+    }
+
+    match /gymMonitoring/{document=**} {
+      allow read, write: if false;
+    }
+
+    // Staff received payment entries: Staff can create & read; Owner/Manager can read, verify & delete.
+    match /gymData/staffReceivedEntries/items/{entryId} {
+      allow read: if isOwnerOrManager() || isStaff();
+
+      allow create: if (isStaff() || isOwnerOrManager())
+        && request.resource.data.submittedByUid == request.auth.uid
+        && request.resource.data.status == 'Pending'
+        && request.resource.data.amount is number
+        && request.resource.data.amount > 0;
+
+      allow update, delete: if isOwnerOrManager();
+    }
+
+    // Direct 1-on-1 chats in gymData/directChatMessages/items/{msgId}
+    match /gymData/directChatMessages/items/{msgId} {
+      allow read: if request.auth != null && (
+        isOwnerOrManager() ||
+        resource.data.threadId == ('dm_' + request.auth.uid)
+      );
+      allow create: if request.auth != null
+        && request.resource.data.senderUid == request.auth.uid
+        && request.resource.data.text is string
+        && request.resource.data.text.size() > 0
+        && request.resource.data.text.size() <= 2000
+        && (!('attachment' in request.resource.data) || request.resource.data.attachment == null || isOwnerOrManager())
+        && (
+          (request.resource.data.threadId == 'owner_manager' && isOwnerOrManager()) ||
+          (isOwnerOrManager() && request.resource.data.threadId is string && request.resource.data.threadId.size() > 3 && request.resource.data.threadId[0:3] == 'dm_') ||
+          (request.resource.data.threadId == ('dm_' + request.auth.uid))
+        );
+      allow update: if isOwnerOrManager()
+        && request.resource.data.text is string
+        && request.resource.data.text.size() > 0
+        && request.resource.data.text.size() <= 2000;
+      allow delete: if isOwnerOrManager();
+    }
+
+    // Assigned tasks from BENZ AI Task Assistant (Owner/Manager create & manage; assigned staff read & update remarks)
+    match /gymData/assignedTasks/items/{batchId} {
+      allow create, delete: if isOwnerOrManager();
+      allow read: if isOwnerOrManager() || isStaff();
+      allow update: if isOwnerOrManager() || isStaff();
+    }
+  }
+}

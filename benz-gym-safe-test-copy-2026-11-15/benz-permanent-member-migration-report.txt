@@ -1,0 +1,28 @@
+BENZ GYM PERMANENT MEMBER MIGRATION PLAN
+READ-ONLY — NO FIRESTORE WRITES
+
+Generated: 2026-11-14T20:52:28.556713+00:00
+Genuine profiles: 118
+Genuine live memberships: 146
+Testing memberships: 2
+Backup-only memberships: 1
+Current live memberships accounted for: 147
+Unique legacy membership IDs: 148
+Payments preserved: 163
+Dues closures preserved: 5
+
+VALIDATION RESULTS:
+PASS: 118 genuine profiles
+PASS: 146 genuine live memberships
+PASS: 2 BENZ567 testing memberships
+PASS: 1 backup-only membership
+PASS: BENZ567 excluded from genuine profiles
+PASS: BENZ568 retained as genuine
+PASS: 119 permanent profiles accounted for
+PASS: 147 current live memberships accounted for
+PASS: 148 unique legacy membership IDs
+PASS: No duplicate legacy membership IDs
+PASS: No missing live membership
+PASS: All original financial records preserved
+
+OVERALL: PASS

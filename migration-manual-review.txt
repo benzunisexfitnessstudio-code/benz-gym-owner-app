@@ -1,0 +1,867 @@
+BENZ GYM — DUPLICATE MIGRATION MANUAL REVIEW
+READ ONLY — NO FIRESTORE CHANGES
+
+==================================================
+GROUP 1 | PHONE: 9524672377
+==================================================
+
+MEMBER: Vetrival
+ID: 12606ceb-6c33-4c9a-b656-5b9fc18278b6
+PLAN: General - 1 Month
+START: 2026-09-10 | EXPIRY: 2026-10-10
+FEE: 1500
+CREATED AT: 2026-10-12T22:32:51.005Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-10 | ₹1500 | Cash | Ref:  | Notes:  | ID: 18c0a0ae-6758-45a8-beda-f4e0c4313d76
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Vetri
+ID: bc813788-c99e-4a54-b3a9-580c86a4f32e
+PLAN: General - 1 Month
+START: 2026-08-07 | EXPIRY: 2026-09-07
+FEE: 1500
+CREATED AT: 2026-10-13T11:03:10.953Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-08-08 | ₹1500 | Cash | Ref:  | Notes:  | ID: 670f36aa-da6e-4dbb-aeec-530ec34d7ca6
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Vetrivel
+ID: d7abd131-4461-423b-977d-ca22c5df28aa
+PLAN: General - 1 Month
+START: 2026-10-10 | EXPIRY: 2026-11-10
+FEE: 1500
+CREATED AT: 2026-10-13T14:20:19.118Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-10 | ₹1500 | Cash | Ref:  | Notes:  | ID: 383017a7-d7d7-4656-98d4-9398279b6672
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 2 | PHONE: 8610327610
+==================================================
+
+MEMBER: Siddiqu
+ID: 1879d35f-e3b9-404a-8531-25e7b05b8864
+PLAN: General - 1 Month
+START: 2026-08-07 | EXPIRY: 2026-09-07
+FEE: 1500
+CREATED AT: 2026-10-13T12:51:27.863Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-08-11 | ₹1500 | GPay / UPI | Ref:  | Notes:  | ID: 39efbdc1-ff20-4595-8728-1431adb6be32
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Siddiqu
+ID: 2c590f9a-a70b-4b7f-92a4-1bc5309d5790
+PLAN: General - 1 Month
+START: 2026-10-07 | EXPIRY: 2026-11-07
+FEE: 1500
+CREATED AT: 2026-10-13T13:48:32.014Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-08 | ₹1500 | GPay / UPI | Ref:  | Notes:  | ID: 2a602a78-fe17-48bc-add2-83091bf4793f
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Siddiqu
+ID: 64210bbf-7aa0-43ee-9b56-2a095d01c03f
+PLAN: General - 1 Month
+START: 2026-09-07 | EXPIRY: 2026-10-07
+FEE: 1500
+CREATED AT: 2026-10-12T21:03:46.836Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-07 | ₹1500 | Cash | Ref:  | Notes:  | ID: aae13c0b-6f26-49f5-94b5-4a3a60ea8bff
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 3 | PHONE: 6374376210
+==================================================
+
+MEMBER: Roshan
+ID: 1ddd62b7-13c2-4258-9b8a-da0957912ee4
+PLAN: College - 1 Month
+START: 2026-08-01 | EXPIRY: 2026-09-01
+FEE: 1200
+CREATED AT: 2026-10-13T10:51:13.320Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-08-01 | ₹1200 | Cash | Ref:  | Notes:  | ID: 74ec8cc5-dbcb-445f-a814-dbbd5dacb848
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Roshan fiyas
+ID: a23ec00f-fca6-48e4-be5d-f2afc2c3a71e
+PLAN: College - 1 Month
+START: 2026-10-01 | EXPIRY: 2026-11-01
+FEE: 1200
+CREATED AT: 2026-10-12T18:24:41.741Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-06 | ₹1200 | GPay / UPI | Ref:  | Notes:  | ID: 800f5bf8-fafa-4a44-8e2f-80d93a43acb3
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Roshan
+ID: e5bd9e23-5ece-4952-acfd-5a60b685944e
+PLAN: College - 1 Month
+START: 2026-09-01 | EXPIRY: 2026-10-01
+FEE: 1200
+CREATED AT: 2026-10-12T20:17:57.406Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-01 | ₹1200 | Cash | Ref:  | Notes:  | ID: 18d9acc7-c28c-4ce1-b904-3855cbc8ce53
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 4 | PHONE: 6374592906
+==================================================
+
+MEMBER: Guna
+ID: 214a526a-67ed-4d6e-8e8e-e839ad5c7fc7
+PLAN: Guna 5 days
+START: 2026-09-03 | EXPIRY: 2026-10-03
+FEE: 500
+CREATED AT: 2026-10-13T13:22:21.919Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-03 | ₹500 | GPay / UPI | Ref:  | Notes:  | ID: 2ba5b6b2-5986-443c-b2e9-e6e8035d1dd9
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Guna
+ID: 42b5b5ed-f4de-4eca-90f7-c888e6968008
+PLAN: Guna 5 days
+START: 2026-08-08 | EXPIRY: 2026-09-08
+FEE: 500
+CREATED AT: 2026-10-13T12:31:46.128Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-08-08 | ₹500 | GPay / UPI | Ref:  | Notes:  | ID: ffe7dce8-f144-4426-bd23-ba614f322f17
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 5 | PHONE: 8294571807
+==================================================
+
+MEMBER: Vishal
+ID: 25134ab3-84b7-4afa-b77d-2b8a8a8f5fb1
+PLAN: General - 1 Month
+START: 2026-07-02 | EXPIRY: 2026-08-02
+FEE: 1500
+CREATED AT: 2026-10-13T12:34:39.248Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-08-10 | ₹1500 | Cash | Ref:  | Notes:  | ID: 87342d61-cd66-49b2-8a8a-74f579195d8f
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Vishal
+ID: 3d4ea254-223a-41ad-a79c-38ad8d3fbe37
+PLAN: General - 1 Month
+START: 2026-08-02 | EXPIRY: 2026-09-02
+FEE: 1500
+CREATED AT: 2026-10-13T07:09:51.207Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-17 | ₹1500 | GPay / UPI | Ref:  | Notes:  | ID: b8b75dcb-5525-45b0-911f-79de8e0d3b31
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Vishal
+ID: 76776722-c41c-45c6-bf8f-ca95a8ab33f5
+PLAN: General - 1 Month
+START: 2026-09-02 | EXPIRY: 2026-10-02
+FEE: 1500
+CREATED AT: 2026-10-13T14:18:35.830Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-10 | ₹1500 | Cash | Ref:  | Notes:  | ID: 5ae63091-c0f1-4028-ae32-bdd794e2bcec
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Vishal
+ID: 9e0390ff-ae84-4f3a-b8d4-60972137e0fc
+PLAN: General - 1 Month
+START: 2026-10-02 | EXPIRY: 2026-11-02
+FEE: 1500
+CREATED AT: 2026-10-13T14:18:59.078Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-12 | ₹1500 | Cash | Ref:  | Notes:  | ID: e014364c-9337-411e-a53f-c0c4e21ff26e
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 6 | PHONE: 9487612650
+==================================================
+
+MEMBER: Divahar
+ID: 29c6af11-9f4d-4b7f-bcc7-500741bd9fe6
+PLAN: School - 1 Month
+START: 2026-08-07 | EXPIRY: 2026-09-07
+FEE: 1000
+CREATED AT: 2026-10-13T11:13:20.881Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-08-08 | ₹1000 | Cash | Ref:  | Notes:  | ID: 8cb8bd1f-72db-4f0c-8525-57f8e5092287
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Srihari
+ID: 73b0eb1f-7957-473b-8522-17bc66153d16
+PLAN: School - 1 Month
+START: 2026-08-08 | EXPIRY: 2026-09-08
+FEE: 1000
+CREATED AT: 2026-10-13T12:30:49.016Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-08-07 | ₹1000 | GPay / UPI | Ref:  | Notes:  | ID: 30031d61-916c-4236-b1e0-0fab7553a886
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 7 | PHONE: 9842814332
+==================================================
+
+MEMBER: Deepak
+ID: 2a55592e-ef2d-4ee5-80af-36e674d8d028
+PLAN: College - 1 Month
+START: 2026-07-22 | EXPIRY: 2026-08-22
+FEE: 1200
+CREATED AT: 2026-10-13T13:07:32.431Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-08-25 | ₹1200 | Cash | Ref:  | Notes:  | ID: 70d5248e-d70f-414b-9b51-ebcdaab30fcf
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Deepak
+ID: 78be0e80-1e5b-4b75-97f3-056382303d81
+PLAN: College - 1 Month
+START: 2026-08-22 | EXPIRY: 2026-09-22
+FEE: 1200
+CREATED AT: 2026-10-12T15:57:51.817Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-01 | ₹1200 | Cash | Ref:  | Notes:  | ID: b4102108-374a-4037-965e-0ceb1edfed89
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 8 | PHONE: 9363598749
+==================================================
+
+MEMBER: Sri lega
+ID: 33a2ada8-5ccd-4d05-aa09-f6d00c7f8248
+PLAN: College - 3 Months
+START: 2026-08-01 | EXPIRY: 2026-11-01
+FEE: 3000
+CREATED AT: 2026-10-13T11:05:20.193Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-08-08 | ₹3000 | Cash | Ref:  | Notes:  | ID: 0386ccf6-591c-4dc7-ac0d-f43a931736f0
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Sri lega
+ID: dfcd79b6-ef77-40ea-afe2-8e39e1359044
+PLAN: College - 12 Months
+START: 2026-10-01 | EXPIRY: 2027-10-01
+FEE: 9000
+CREATED AT: 2026-10-14T14:01:46.521Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-14 | ₹9000 | GPay / UPI | Ref:  | Notes:  | ID: 2e59f146-8832-4ede-a5aa-db4c27f34f35
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 9 | PHONE: 9600499471
+==================================================
+
+MEMBER: Saran
+ID: 3a28f243-53f2-4aff-8666-ba2994dab10e
+PLAN: General - 1 Month
+START: 2026-09-29 | EXPIRY: 2026-10-29
+FEE: 1500
+CREATED AT: 2026-10-12T18:18:11.348Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-03 | ₹1500 | GPay / UPI | Ref:  | Notes:  | ID: 29e127a8-bfea-4d3d-b598-94f8c1a2393c
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Saran
+ID: 7c9a45e3-b47b-4b0f-9738-4eb0abc1f47d
+PLAN: General - 1 Month
+START: 2026-07-29 | EXPIRY: 2026-08-29
+FEE: 1500
+CREATED AT: 2026-10-13T11:14:47.224Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-08-08 | ₹1500 | GPay / UPI | Ref:  | Notes:  | ID: e83d2002-2136-43ba-bc25-7122a71bfd70
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Saran
+ID: 87011891-8e63-4a09-9b9a-63fb8e7623d6
+PLAN: General - 1 Month
+START: 2026-08-28 | EXPIRY: 2026-09-28
+FEE: 1500
+CREATED AT: 2026-10-12T22:27:40.517Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-09 | ₹1500 | Cash | Ref:  | Notes:  | ID: 04be8f83-f2d5-450b-bf5e-045773ca3bea
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 10 | PHONE: 9524645932
+==================================================
+
+MEMBER: Bala
+ID: 3b5929b9-7e5f-4d9e-b13d-860663583a59
+PLAN: General - 3 Months
+START: 2026-09-01 | EXPIRY: 2026-12-01
+FEE: 4000
+CREATED AT: 2026-10-12T20:28:38.085Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-08 | ₹4000 | GPay / UPI | Ref:  | Notes:  | ID: a03d954e-8464-4048-880d-a080e7abe2f5
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Bala
+ID: 48ac41af-e32c-4889-b761-ff655932e4e9
+PLAN: Personal Training - 3 Months
+START: 2026-09-01 | EXPIRY: 2026-12-01
+FEE: 12000
+CREATED AT: 2026-10-12T20:28:22.373Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (2):
+  2026-09-08 | ₹2000 | GPay / UPI | Ref:  | Notes:  | ID: 528f0778-f06a-423d-864a-86d70bd561a9
+  2026-09-01 | ₹10000 | GPay / UPI | Ref:  | Notes:  | ID: 756e60fc-8589-4d13-ab86-801ce5270e95
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 11 | PHONE: 6383202688
+==================================================
+
+MEMBER: Rani
+ID: 3f923737-b7b2-492a-ab54-17701c9abfb4
+PLAN: General - 1 Month
+START: 2026-09-03 | EXPIRY: 2026-10-03
+FEE: 1500
+CREATED AT: 2026-10-13T13:23:06.871Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (2):
+  2026-09-03 | ₹500 | GPay / UPI | Ref:  | Notes:  | ID: 6cdb8376-1a4d-41d7-87f9-186fda485d30
+  2026-09-30 | ₹1000 | Cash | Ref:  | Notes: Refund Rani 1000 | ID: 9c9459f3-2381-4947-b6e3-ae2ad5c94a20
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Jagadishwaran
+ID: 79c65364-1194-459d-b516-f41b9e453b91
+PLAN: General - 12 Months
+START: 2026-09-15 | EXPIRY: 2027-09-15
+FEE: 10000
+CREATED AT: 2026-10-13T06:56:27.583Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-15 | ₹10000 | Cash | Ref:  | Notes:  | ID: 06194fee-0caa-459e-af7e-ff599de9867e
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 12 | PHONE: 9361629338
+==================================================
+
+MEMBER: Mallaeesh waran
+ID: 42931929-89bd-4491-8821-30844eb9181c
+PLAN: School - 1 Month
+START: 2026-09-20 | EXPIRY: 2026-10-20
+FEE: 1000
+CREATED AT: 2026-10-13T07:19:50.375Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-22 | ₹1000 | Cash | Ref:  | Notes:  | ID: f7eff32c-3e88-4e47-ad5d-7a3093f87b7d
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Mallaeesh waran
+ID: dfdc9c4d-6a72-4232-9314-af4821b91e78
+PLAN: School - 1 Month
+START: 2026-08-20 | EXPIRY: 2026-09-20
+FEE: 1000
+CREATED AT: 2026-10-12T20:13:17.510Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-01 | ₹1000 | Cash | Ref:  | Notes:  | ID: 2a35c260-e183-4a50-89e8-6b5a1dbc2982
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 13 | PHONE: 8220281871
+==================================================
+
+MEMBER: Barkavi
+ID: 45881963-957a-4ce8-b19c-7e40bb1f2ca4
+PLAN: General - 1 Month
+START: 2026-09-09 | EXPIRY: 2026-10-09
+FEE: 1500
+CREATED AT: 2026-10-12T22:26:55.150Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-08 | ₹1500 | GPay / UPI | Ref:  | Notes:  | ID: 04553cd3-772d-46a4-8bcb-8d5e1560faaf
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Barkavi
+ID: c5bd072b-26ad-4c2c-b34a-0e94b5be94ef
+PLAN: General - 1 Month
+START: 2026-10-10 | EXPIRY: 2026-11-10
+FEE: 1500
+CREATED AT: 2026-10-13T13:57:11.447Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-10 | ₹1500 | GPay / UPI | Ref:  | Notes:  | ID: 2d1808a5-52d9-4767-bcc7-afbcbf5bb5d9
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 14 | PHONE: 7200980627
+==================================================
+
+MEMBER: Rithvik
+ID: 4ee71e2d-69d6-4814-80e0-c69b91f52746
+PLAN: School - 1 Month
+START: 2026-09-22 | EXPIRY: 2026-10-22
+FEE: 1000
+CREATED AT: 2026-10-13T08:03:51.246Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-28 | ₹1000 | Cash | Ref:  | Notes:  | ID: 6bb461f6-1aed-4a1e-b5c7-9a02ec8ad5ce
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Rithvik
+ID: c56d65c6-e822-4cdd-8771-f4876fac6679
+PLAN: General - 1 Month
+START: 2026-08-21 | EXPIRY: 2026-09-21
+FEE: 1500
+CREATED AT: 2026-10-13T13:06:21.383Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-08-21 | ₹1500 | Cash | Ref:  | Notes:  | ID: d2e23cea-86f7-4c72-a03e-03cef9aa8ef8
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 15 | PHONE: 0000000016
+==================================================
+
+MEMBER: Naveen
+ID: 58f8bc47-194a-4464-a33f-1a77c2f4e1bf
+PLAN: General - 1 Month
+START: 2026-08-12 | EXPIRY: 2026-09-12
+FEE: 1500
+CREATED AT: 2026-10-13T12:52:46.087Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-08-12 | ₹1500 | Cash | Ref:  | Notes:  | ID: dde9dd1d-b6f1-4c50-a778-0e58bef9a15d
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Ravi
+ID: ee572925-6b33-41ed-a011-c85ded096c83
+PLAN: General - 1 Month
+START: 2026-09-17 | EXPIRY: 2026-10-17
+FEE: 1500
+CREATED AT: 2026-10-13T07:03:53.231Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-17 | ₹800 | Cash | Ref:  | Notes:  | ID: 7d574deb-ff45-477b-8806-50d654473620
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 16 | PHONE: 8248043791
+==================================================
+
+MEMBER: Dharan
+ID: 62f70bc5-b89a-4ac1-b2b7-51d02ac8a47b
+PLAN: School - 1 Month
+START: 2026-10-10 | EXPIRY: 2026-11-10
+FEE: 1000
+CREATED AT: 2026-10-13T14:08:02.494Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-08 | ₹1000 | GPay / UPI | Ref:  | Notes:  | ID: cc91bdab-5c63-4f37-8977-1f9ab520f2e1
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Dharan
+ID: 97493ce7-15ad-4b2d-9080-ae6340c59910
+PLAN: School - 1 Month
+START: 2026-09-10 | EXPIRY: 2026-10-10
+FEE: 1000
+CREATED AT: 2026-10-12T22:36:14.029Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-10 | ₹500 | GPay / UPI | Ref:  | Notes:  | ID: ad3d8d0d-68d2-487c-a3ac-31f974ace173
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 17 | PHONE: 8946066779
+==================================================
+
+MEMBER: Sridhar
+ID: 65676785-c62b-44f3-819e-f68c8f1e9a48
+PLAN: College - 1 Month
+START: 2026-10-10 | EXPIRY: 2026-11-10
+FEE: 1200
+CREATED AT: 2026-10-13T14:28:15.150Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-10 | ₹1200 | Cash | Ref:  | Notes:  | ID: a6156ba3-5b3d-4ea6-b4c4-bcbad49c0a81
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Sridhar
+ID: 8bb4a1f5-0d66-45a3-8d7e-d5ca3c79860b
+PLAN: College - 1 Month
+START: 2026-09-10 | EXPIRY: 2026-10-10
+FEE: 1200
+CREATED AT: 2026-10-13T14:34:25.470Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-10 | ₹1200 | GPay / UPI | Ref:  | Notes:  | ID: d7f54dfd-9f45-4d0f-b5f0-c1f3622d3f69
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 18 | PHONE: 8526219567
+==================================================
+
+MEMBER: Veera Raja
+ID: 664933e5-2f42-4d6f-81c1-2802614d0750
+PLAN: General - 1 Month
+START: 2026-09-21 | EXPIRY: 2026-10-21
+FEE: 1500
+CREATED AT: 2026-10-13T13:39:52.415Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-29 | ₹1500 | GPay / UPI | Ref:  | Notes:  | ID: 6e4e060a-b2fc-4a77-a32d-17ecc12e1530
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Veera raja
+ID: 868fdec9-78a1-4591-9de3-a4dc29b8c8ae
+PLAN: General - 1 Month
+START: 2026-08-21 | EXPIRY: 2026-09-21
+FEE: 1500
+CREATED AT: 2026-10-13T13:15:02.943Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (2):
+  2026-08-27 | ₹1000 | GPay / UPI | Ref:  | Notes:  | ID: a72a1f91-a2f6-4404-980e-f322b9b23db6
+  2026-10-05 | ₹500 | GPay / UPI | Ref:  | Notes:  | ID: bc5ab34f-af01-4bd8-92a4-33a2a06b4771
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Veera Raja
+ID: e31f3c76-4582-42cf-9d9b-31a7dfbf88de
+PLAN: General - 1 Month
+START: 2026-07-21 | EXPIRY: 2026-08-21
+FEE: 1500
+CREATED AT: 2026-10-13T13:28:34.119Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (2):
+  2026-07-21 | ₹1000 | GPay / UPI | Ref:  | Notes:  | ID: 70c4c75a-571c-42d4-8eb9-3cb2258fc8c8
+  2026-10-05 | ₹500 | GPay / UPI | Ref:  | Notes:  | ID: 9f4f0c9a-a8a1-4ebc-ab40-14d0f5a1432b
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 19 | PHONE: 8248610121
+==================================================
+
+MEMBER: Moorthi
+ID: 67dfa853-8081-4f6c-b379-bc3c065ba8f8
+PLAN: Personal Training - 3 Months
+START: 2026-09-09 | EXPIRY: 2026-12-09
+FEE: 12000
+CREATED AT: 2026-10-12T21:32:18.439Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-30 | ₹12000 | Cash | Ref:  | Notes:  | ID: 4e178b96-4c6a-43cb-98b4-06433d2fe241
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Moorthi
+ID: a2a69946-a2a3-4d98-a67b-b0d47effcdf6
+PLAN: General - 12 Months
+START: 2026-09-09 | EXPIRY: 2027-09-09
+FEE: 10000
+CREATED AT: 2026-10-12T21:32:37.279Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-30 | ₹10000 | Cash | Ref:  | Notes:  | ID: 69d8debd-5305-4605-be5a-6b074941cc50
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 20 | PHONE: 6374143803
+==================================================
+
+MEMBER: Vicky
+ID: 7d601fe9-923f-4e2c-815a-741c3ea19688
+PLAN: General - 1 Month
+START: 2026-10-15 | EXPIRY: 2026-11-15
+FEE: 1500
+CREATED AT: 2026-10-27T17:47:14.472Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (2):
+  2026-10-26 | ₹1500 | GPay / UPI | Ref:  | Notes:  | ID: 3ff67bfc-6867-41cd-bace-7233bd4cdcae
+  2026-10-26 | ₹1500 | GPay / UPI | Ref:  | Notes:  | ID: c366c52b-a511-48dd-8941-5497921060ff
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Vicky
+ID: c0762818-1f4a-44e1-9cd8-afd845555ef4
+PLAN: General - 1 Month
+START: 2026-09-15 | EXPIRY: 2026-10-15
+FEE: 1500
+CREATED AT: 2026-10-13T07:00:13.519Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-15 | ₹1500 | Cash | Ref:  | Notes:  | ID: 50acfcc4-09c5-4065-a7e7-caa1d477fb8a
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 21 | PHONE: 6374068556
+==================================================
+
+MEMBER: Mohan
+ID: 82adc95e-fae3-4300-88fa-6424a81b1ceb
+PLAN: School - 1 Month
+START: 2026-09-10 | EXPIRY: 2026-10-10
+FEE: 1000
+CREATED AT: 2026-10-13T06:55:33.935Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-14 | ₹1000 | GPay / UPI | Ref:  | Notes:  | ID: d9c8f7d5-8514-4eec-866e-5e9580639ee0
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Mohan
+ID: b67b0062-b010-40d9-973f-fe2be9a377d6
+PLAN: School - 1 Month
+START: 2026-10-10 | EXPIRY: 2026-11-10
+FEE: 1000
+CREATED AT: 2026-10-13T13:50:44.223Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-09 | ₹1000 | GPay / UPI | Ref:  | Notes:  | ID: 7ca56ba0-b839-4162-a726-086b778610a4
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 22 | PHONE: 8754849998
+==================================================
+
+MEMBER: Sahana
+ID: 930af93d-8ccf-436f-ab0c-6003fa4dddf5
+PLAN: General - 1 Month
+START: 2026-09-04 | EXPIRY: 2026-10-04
+FEE: 1500
+CREATED AT: 2026-10-12T20:57:30.709Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-04 | ₹1500 | GPay / UPI | Ref:  | Notes:  | ID: bdcffd2a-738d-4a9f-9301-9fc57c07b3c2
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Sahana
+ID: d1474303-4d9a-42fc-91e3-48ffc28863b1
+PLAN: PT 12 session
+START: 2026-09-04 | EXPIRY: 2026-10-04
+FEE: 3000
+CREATED AT: 2026-10-12T20:56:55.189Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-09-04 | ₹3000 | GPay / UPI | Ref:  | Notes:  | ID: 67ca2c6a-1177-4297-a890-d317921cad48
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Sahana
+ID: e89a78e6-aed5-4774-a7cf-0d9bb1125e72
+PLAN: General - 1 Month
+START: 2026-10-05 | EXPIRY: 2026-11-05
+FEE: 1500
+CREATED AT: 2026-10-12T21:06:55.796Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-07 | ₹1500 | Cash | Ref:  | Notes:  | ID: 2ab73cbd-4d4d-482e-a7b6-b68f2a29eaf0
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+GROUP 23 | PHONE: 8456809593
+==================================================
+
+MEMBER: Deepa
+ID: b0d9b328-d96e-4511-ae84-4a799e32452f
+PLAN: General - 1 Month
+START: 2026-10-20 | EXPIRY: 2026-11-20
+FEE: 1500
+CREATED AT: 2026-10-27T17:04:47.530Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-10-20 | ₹1500 | GPay / UPI | Ref:  | Notes:  | ID: b0ef318d-a384-45d0-a305-05d90a121c72
+DUES CLOSURES (0):
+  None linked to this member
+
+MEMBER: Deepa
+ID: d1df270e-776c-4f2f-843e-d3b47a890063
+PLAN: General - 1 Month
+START: 2026-08-10 | EXPIRY: 2026-09-10
+FEE: 1500
+CREATED AT: 2026-10-13T12:35:27.999Z
+CREATED BY:  | UID:  | ROLE: 
+RENEWED BY:  | UID:  | ROLE: 
+CACHED PAID:  | CACHED DUE: 
+PAYMENTS (1):
+  2026-08-10 | ₹1500 | GPay / UPI | Ref:  | Notes:  | ID: 0d6470db-46b6-400e-8c82-8f0310934ad9
+DUES CLOSURES (0):
+  None linked to this member
+
+==================================================
+ALL FIVE DUES-CLOSURE RECORDS
+==================================================
+{"id":"30a0d9e4-b069-4115-b67a-bbcf25a79dd8","memberId":"80226766-4963-46f1-a186-9a05f05d4f45","membershipStart":"2026-11-07","membershipExpiry":"2026-12-07","feeAtClosure":500,"amount":500,"reason":"Testing","date":"2026-11-08","approvedBy":"benzunisexfitnessstudio@gmail.com","approvedByUid":"d19ZegLqjRS8kD9wA7PaMWRJljG2","approvedAt":"2026-11-08T10:31:57.768Z","updatedAt":"2026-11-08T10:31:57.768Z"}
+{"id":"72ee33b9-50a2-48ce-94be-8ddc2bbf09a9","memberId":"439a5cad-a69f-472e-a31f-ed0fb58f391e","membershipStart":"2026-09-15","membershipExpiry":"2026-12-15","feeAtClosure":4000,"amount":2000,"reason":"noting coming","date":"2026-11-08","approvedBy":"benzunisexfitnessstudio@gmail.com","approvedByUid":"d19ZegLqjRS8kD9wA7PaMWRJljG2","approvedAt":"2026-11-08T10:32:38.944Z","updatedAt":"2026-11-08T10:32:38.944Z"}
+{"id":"a7aa27fd-7285-4f44-9556-fba52cc84609","memberId":"0a6e4b4f-64f6-43a8-8344-76e637ba6266","membershipStart":"2026-09-01","membershipExpiry":"2026-12-01","feeAtClosure":4000,"amount":2000,"reason":"Not coming","date":"2026-11-08","approvedBy":"benzunisexfitnessstudio@gmail.com","approvedByUid":"d19ZegLqjRS8kD9wA7PaMWRJljG2","approvedAt":"2026-11-08T10:20:15.496Z","updatedAt":"2026-11-08T10:20:15.496Z"}
+{"id":"f41abc6f-4f18-4abe-9e69-c103f4e56081","memberId":"9a3b620a-be0c-4987-b9bc-03951f780dfa","membershipStart":"2026-11-08","membershipExpiry":"2026-12-08","feeAtClosure":999,"amount":999,"reason":"Testing","date":"2026-11-08","approvedBy":"benzunisexfitnessstudio@gmail.com","approvedByUid":"d19ZegLqjRS8kD9wA7PaMWRJljG2","approvedAt":"2026-11-08T10:32:05.928Z","updatedAt":"2026-11-08T10:32:05.928Z"}
+{"id":"fdc73645-7d33-465a-92f4-9a85fe8ae7f1","memberId":"c81b8b91-53f7-4a0c-a9f9-8ce0af205e49","membershipStart":"2026-11-08","membershipExpiry":"2026-12-08","feeAtClosure":999,"amount":999,"reason":"Testing","date":"2026-11-08","approvedBy":"benzunisexfitnessstudio@gmail.com","approvedByUid":"d19ZegLqjRS8kD9wA7PaMWRJljG2","approvedAt":"2026-11-08T10:31:45.609Z","updatedAt":"2026-11-08T10:31:45.609Z"}
+
+Membership history documents found: 0
+END OF READ-ONLY REVIEW

@@ -1,0 +1,55 @@
+{
+  "planType": "BENZ GYM permanent member identity reconciliation",
+  "createdAt": "2026-11-14T23:46:10.949166+00:00",
+  "scope": "safe-copy planning only",
+  "executionApproved": false,
+  "liveFirebaseWrites": false,
+  "canonicalPermanentMemberId": "BENZ567",
+  "canonicalIdentity": "Sanjeev Kumar / Call Me Sanz / Sanjeev",
+  "retiredDuplicatePermanentMemberIds": [
+    "BENZ568"
+  ],
+  "decision": "Owner confirmed all three names refer to the same person.",
+  "records": [
+    {
+      "legacyId": "80226766-4963-46f1-a186-9a05f05d4f45",
+      "name": "Call Me Sanz",
+      "source": "old_backup_only",
+      "currentStatus": "backup-only",
+      "plannedTreatment": "Preserve as historical record under BENZ567"
+    },
+    {
+      "legacyId": "973ceedf-ef3b-4934-a3ce-2882f2383663",
+      "name": "Sanjeev Kumar",
+      "source": "current_firestore",
+      "currentStatus": "stale-prior-mapping",
+      "plannedTreatment": "Associate with canonical identity BENZ567 after source verification"
+    },
+    {
+      "legacyId": "bd553177-61ae-4daf-b958-590523a9e707",
+      "name": "Sanjeev",
+      "source": "current_firestore",
+      "currentStatus": "stale-prior-mapping",
+      "plannedTreatment": "Associate with canonical identity BENZ567 after source verification"
+    }
+  ],
+  "preservationRules": [
+    "Do not delete historical records.",
+    "Do not reuse BENZ568 for another person.",
+    "Do not change payment records or dues-closure records.",
+    "Do not change balances, fees, membership dates or plan details.",
+    "Do not write to production Firebase during planning."
+  ],
+  "sourceProfileChecks": {
+    "BENZ567": {
+      "name": "Sanjeev Kumar",
+      "phone": "8072275623",
+      "membershipRecordCount": 1
+    },
+    "BENZ568": {
+      "name": "Sanjeev",
+      "phone": "8072275523",
+      "membershipRecordCount": 0
+    }
+  }
+}

@@ -1,0 +1,83 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner() {
+      return request.auth != null
+        && request.auth.uid == "d19ZegLqjRS8kD9wA7PaMWRJljG2";
+    }
+
+    function isStaff() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/gymData/staffAccess/items/$(request.auth.uid))
+        && get(/databases/$(database)/documents/gymData/staffAccess/items/$(request.auth.uid)).data.active == true;
+    }
+
+    function validStaffMemberCreate(documentId) {
+      let d = request.resource.data;
+
+      return d.keys().hasOnly([
+          'id', 'name', 'phone', 'email',
+          'planId', 'planName', 'start', 'expiry',
+          'fee', 'notes', 'createdAt', 'updatedAt',
+          'paidTotal', 'waivedTotal', 'pendingDue'
+        ])
+        && d.id == documentId
+        && d.name is string
+        && d.name.size() > 0
+        && d.phone is string
+        && d.phone.size() > 0
+        && d.planId is string
+        && d.planName is string
+        && d.start is string
+        && d.expiry is string
+        && d.fee is number
+        && d.fee >= 0
+        && d.paidTotal == 0
+        && d.waivedTotal == 0
+        && d.pendingDue == d.fee;
+    }
+
+
+    match /gymData/staffAccess/items/{documentId} {
+      allow read: if isOwner()
+        || (request.auth != null && request.auth.uid == documentId);
+      allow create, update, delete: if isOwner();
+    }
+
+    match /gymData/members/items/{documentId} {
+      allow read: if isOwner() || isStaff();
+
+      allow create: if isOwner()
+        || (isStaff() && validStaffMemberCreate(documentId));
+
+      allow update, delete: if isOwner();
+    }
+
+    match /gymData/plans/items/{documentId} {
+      allow read: if isOwner() || isStaff();
+      allow create, update, delete: if isOwner();
+    }
+
+    match /gymData/payments/items/{documentId} {
+      allow read, create, update, delete: if isOwner();
+    }
+
+    match /gymData/expenses/items/{documentId} {
+      allow read, create, update, delete: if isOwner();
+    }
+
+    match /gymData/duesClosures/items/{documentId} {
+      allow read: if isOwner();
+
+      allow create: if isOwner()
+        && request.resource.data.approvedByUid == request.auth.uid
+        && request.resource.data.amount is number
+        && request.resource.data.amount > 0
+        && request.resource.data.reason is string
+        && request.resource.data.reason.size() > 0;
+
+      allow update, delete: if false;
+    }
+  }
+}

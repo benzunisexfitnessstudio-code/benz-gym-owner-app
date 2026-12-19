@@ -1,0 +1,43 @@
+{
+  "package": "BENZ-GYM-MIGRATION-REVIEW-PACKAGE-2026-11-16",
+  "createdAtUTC": "2026-11-15T19:15:42.909513+00:00",
+  "scope": "LOCAL REVIEW ONLY",
+  "independentMappingAudit": "25/25 passed",
+  "sourceHashes": {
+    "benz-gym-backup-2026-11-15 (3).json": "738892a5fa0bd997f32c2abd77ef462795fd8da63a10d3628251617a678b28da",
+    "benz-permanent-member-migration-plan-v3-review.json": "e02841735a26d45976874b61948263c07f373078d48b8a870a3046afe5d2db83",
+    "benz-mapping-transformation-proposal-2026-11-16-corrected.json": "e5a939898a0684a080ebf3630a73df475d87855bfc774109a37061474a0bdaae",
+    "BENZ-GYM-FINAL-MIGRATION-READINESS-REPORT-2026-11-15.json": "fa38a03c458ae7c0d2c350cfc7d79624e3c17cd8cbd46c4630c27f0edbb33f5c"
+  },
+  "proposalCopy": {
+    "path": "source-proposals/benz-mapping-transformation-proposal-2026-11-16-corrected.json",
+    "sha256": "e5a939898a0684a080ebf3630a73df475d87855bfc774109a37061474a0bdaae"
+  },
+  "counts": {
+    "originalProfiles": 132,
+    "provisionalProfiles": 129,
+    "memberships": 164,
+    "mappings": 164,
+    "payments": 178,
+    "paymentTotalINR": 348399,
+    "closures": 14,
+    "closureTotalINR": 14198,
+    "expenses": 25,
+    "expenseTotalINR": 284347,
+    "unmatchedPayments": 2,
+    "unmatchedPaymentTotalINR": 2200,
+    "unmatchedClosures": 3,
+    "unmatchedClosureTotalINR": 2498
+  },
+  "safety": {
+    "reviewOnly": true,
+    "executionApproved": false,
+    "firebaseModified": false,
+    "firestoreModified": false,
+    "hostingDeployed": false,
+    "migrationExecuted": false,
+    "productionBackupCreated": false,
+    "productionRollbackTested": false
+  },
+  "warning": "Mapping proposal is not a Firestore import payload."
+}

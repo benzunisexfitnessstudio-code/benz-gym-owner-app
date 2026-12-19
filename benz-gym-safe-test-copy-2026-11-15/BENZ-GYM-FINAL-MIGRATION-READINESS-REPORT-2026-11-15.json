@@ -1,0 +1,105 @@
+{
+  "title": "BENZ GYM Final Migration Readiness Report",
+  "reportDate": "2026-11-15",
+  "generatedAtUTC": "2026-11-15T19:05:04.245768+00:00",
+  "scope": "LOCAL SAFE TEST COPY ONLY",
+  "projectId": "benz-gym-owner-app-d9757",
+  "sourceFiles": {
+    "backup": {
+      "filename": "benz-gym-backup-2026-11-15 (3).json",
+      "sha256": "738892a5fa0bd997f32c2abd77ef462795fd8da63a10d3628251617a678b28da"
+    },
+    "v3": {
+      "filename": "benz-permanent-member-migration-plan-v3-review.json",
+      "sha256": "e02841735a26d45976874b61948263c07f373078d48b8a870a3046afe5d2db83"
+    },
+    "correction_register": {
+      "filename": "benz-final-reconciliation-correction-register-2026-11-15.json",
+      "sha256": "295832fc558f4688633d073517a38b878daf543ab283cbcbc96b723785b25441"
+    },
+    "exception_audit": {
+      "filename": "benz-migration-exception-audit-2026-11-15.json",
+      "sha256": "2db90b135e7de568458550a1a256820053700e1a606a0133207989c9dc05896b"
+    },
+    "consolidation_proposal": {
+      "filename": "benz-final-profile-consolidation-proposal-2026-11-15.json",
+      "sha256": "7ae4626676a5a116c65b9340bc8e58035bf8bb49ad67c4269747a555b6df3586"
+    }
+  },
+  "profileReconciliation": {
+    "originalV3Profiles": 132,
+    "deletedProfileExclusion": "BENZ523",
+    "ownerTestProfileExclusion": "BENZ567",
+    "duplicateIdentityConsolidation": {
+      "from": "BENZ575",
+      "to": "BENZ556"
+    },
+    "provisionalProfileCount": 129,
+    "finalCountVerified": false,
+    "profileAndMappingFilesModified": false
+  },
+  "membershipReconciliation": {
+    "backupMemberships": 164,
+    "v3Mappings": 164,
+    "uniqueBackupMembershipIDs": 164,
+    "uniqueV3MappingIDs": 164,
+    "membershipPaymentBalanceAudit": "164/164 matched",
+    "mappingCorrectionsRemainReviewOnly": true
+  },
+  "financialSummary": {
+    "membershipCount": 164,
+    "membershipFeesINR": 377097,
+    "recordedPaidINR": 346199,
+    "pendingINR": 20699,
+    "waivedINR": 11700,
+    "paymentTransactionCount": 178,
+    "uniquePaymentIDs": 178,
+    "paymentTotalINR": 348399,
+    "expenseCount": 25,
+    "expenseTotalINR": 284347,
+    "duesClosureCount": 14,
+    "uniqueDuesClosureIDs": 14,
+    "duesClosureTotalINR": 14198
+  },
+  "financialExceptions": {
+    "unmatchedPayments": 2,
+    "unmatchedPaymentAmountINR": 2200,
+    "unmatchedDuesClosures": 3,
+    "unmatchedDuesClosureAmountINR": 2498,
+    "vickyOwnerConfirmedDuplicatePaymentINR": 1500,
+    "originalTransactionsMustBePreserved": true,
+    "mahadevanOverpaymentINR": 1
+  },
+  "ownerConfirmedDecisions": [
+    "BENZ523: deleted separate profile; preserve historical records; do not merge",
+    "BENZ567: owner test profile; exclude from genuine customer count; preserve historical references",
+    "BENZ556: canonical Elayaraja profile",
+    "BENZ575: same person as BENZ556; preserve November membership and payment",
+    "BENZ463: Roshan and Roshan Fiyas are same person; preserve all three membership periods",
+    "BENZ488: preferred display name Vetrivel; preserve all historical names and memberships",
+    "BENZ492 and BENZ522: separate people",
+    "BENZ497: second ₹1,500 payment entry classified by owner as duplicate; preserve both transactions",
+    "BENZ483: preferred display name Thirupathi; preserve historical membership names"
+  ],
+  "outstandingBlockers": [
+    "Verify the final profile count against the complete migration transformation logic",
+    "Review all proposed mapping and profile corrections",
+    "Retain and document two unmatched payments totalling ₹2,200",
+    "Retain and document three unmatched testing closures totalling ₹2,498",
+    "Validate BENZ556 October membership plan and fee correction against backup",
+    "Complete final source integrity and rollback verification"
+  ],
+  "safety": {
+    "reviewOnly": true,
+    "executionApproved": false,
+    "firebaseModified": false,
+    "firestoreModified": false,
+    "hostingDeployed": false,
+    "migrationExecuted": false,
+    "originalBackupModified": false,
+    "v3Modified": false,
+    "financialRecordsDeleted": false,
+    "financialRecordsReassigned": false
+  },
+  "readiness": "NOT APPROVED FOR MIGRATION - REVIEW BLOCKERS REMAIN"
+}

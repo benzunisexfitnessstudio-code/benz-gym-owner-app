@@ -1,0 +1,18 @@
+{
+  "project": "benz-gym-owner-app-d9757",
+  "source_sha256": "fb6541192a9c8513e130320736db9dd9d74cf220d22d7bd342b3ac598899f83f",
+  "rules_sha256": "dd7697a7fec73aafaa69af585e69d9520e35e23dff9492ee55756d21b21c8ea4",
+  "new_collections": [
+    "advanceCredits",
+    "duesClosures"
+  ],
+  "requirements": [
+    "Preserve existing member, plan, payment, expense and authentication data",
+    "Track advance receipts and remaining credit separately",
+    "Count each received rupee as income exactly once",
+    "Require owner approval and a reason for dues closure",
+    "Keep inactive member history and balances",
+    "Include new records in JSON backup and Excel export",
+    "Do not deploy or delete existing cloud data"
+  ]
+}
