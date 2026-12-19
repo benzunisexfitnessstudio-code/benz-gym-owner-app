@@ -7697,8 +7697,29 @@ function monitoringFormatSessionStatus(row){
 }
 
 let monitoringIdleWatchdog=null;
+
+function benzIsAutoLogoutExempt(){
+  try {
+    if (typeof isDedicatedOwnerBypass === 'function' && isDedicatedOwnerBypass()) return true;
+    if (typeof isFullManager !== 'undefined' && isFullManager) return true;
+    const role = String((typeof userRole !== 'undefined' ? userRole : window.userRole) || '').toLowerCase();
+    if (role === 'owner' || role === 'manager') return true;
+    if (document.body && document.body.classList.contains('benz-full-manager')) return true;
+    const em = String(auth?.currentUser?.email || currentStaffProfile?.email || '').toLowerCase().trim();
+    if (em === 'benzunisexfitnessstudio@gmail.com' || em === 'vishalivivvitha@gmail.com') return true;
+    if (typeof FULL_MANAGER_EMAILS !== 'undefined' && Array.isArray(FULL_MANAGER_EMAILS) && FULL_MANAGER_EMAILS.includes(em)) return true;
+  } catch (_) {}
+  return false;
+}
+function benzIsCapacitorNativeApp(){
+  try {
+    if (window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform()) return true;
+  } catch (_) {}
+  return /Capacitor/i.test(navigator.userAgent || '');
+}
+
 async function monitoringTriggerInactivityLogout(){
-  if(isDedicatedOwnerBypass()){monitoringClearTimers();return;}
+  if(benzIsAutoLogoutExempt()){monitoringClearTimers();return;}
   if(!auth?.currentUser)return;
   if(staffInactivityTimer){clearTimeout(staffInactivityTimer);staffInactivityTimer=null;}
   if(monitoringIdleWatchdog){clearInterval(monitoringIdleWatchdog);monitoringIdleWatchdog=null;}
@@ -7717,14 +7738,14 @@ async function monitoringTriggerInactivityLogout(){
   }
 }
 function monitoringCheckIdleExpiry(){
-  if(isDedicatedOwnerBypass())return;
+  if(benzIsAutoLogoutExempt())return;
   if(!auth?.currentUser)return;
   if((Date.now()-monitoringLastActivityAt)>=300000){
     monitoringTriggerInactivityLogout();
   }
 }
 function monitoringResetStaffTimeout(){
-  if(isDedicatedOwnerBypass()){if(staffInactivityTimer){clearTimeout(staffInactivityTimer);staffInactivityTimer=null;}return;}
+  if(benzIsAutoLogoutExempt()){if(staffInactivityTimer){clearTimeout(staffInactivityTimer);staffInactivityTimer=null;}return;}
   // Auto-close after 5 minutes (300000ms) of inactivity for all active app roles.
   if(staffInactivityTimer)clearTimeout(staffInactivityTimer);
   staffInactivityTimer=setTimeout(monitoringTriggerInactivityLogout,300000);
@@ -8004,6 +8025,15 @@ onAuthStateChanged(auth,async u=>{
     if(staffDoc.exists()&&staffDoc.data().active===true){
      currentStaffProfile={uid:u.uid,...staffDoc.data()};
      userRole='staff';
+     /* BENZ_MOBILE_STAFF_BLOCK */
+     if(benzIsCapacitorNativeApp()){
+      owner=null;
+      currentStaffProfile=null;
+      monitoringClearTimers();
+      await signOut(auth);
+      showLoginStatus('Mobile app access is restricted to Owner and Manager only.');
+      return;
+     }
     }else{
      owner=null;
      await signOut(auth);
